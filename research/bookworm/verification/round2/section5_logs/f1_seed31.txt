@@ -1,0 +1,7 @@
+   1000 bad 0 5s
+   2000 bad 0 9s
+   3000 bad 0 12s
+   4000 bad 0 15s
+   5000 bad 0 20s
+   6000 bad 0 25s
+(f1) adversarial, bases 2..40, seed 31: 6000 instances (2157 yes); mismatches of mine/fast with ref_impl.Tower: 0; 4844 of them also checked against the definition, mismatches 0

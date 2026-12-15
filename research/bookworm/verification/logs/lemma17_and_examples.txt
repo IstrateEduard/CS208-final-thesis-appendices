@@ -1,0 +1,10 @@
+(1) Lemma 17 case analysis vs the Section 6.2 edge rule by enumeration, bases 2-7: 7956 (column, carry-in, carry-out) triples, 0 disagreements 
+(2) counterexamples to the printed level-2 algorithm (true answer no, printed answer yes):
+    the note's example, 10_ + 10_ = 2_0                                    solutions (all blanks free): 10; definition: False; Section-4 algorithm: False; printed: True
+    same with the hundreds digit of the sum a TYPE-2 blank, 10_ + 10_ = [2]_0 solutions (all blanks free): 10; definition: False; Section-4 algorithm: False; printed: True
+    same with a type-2 blank in an addend, [1]0_ + 10_ = 2_0               solutions (all blanks free): 10; definition: False; Section-4 algorithm: False; printed: True
+    base 2, two columns, 01 + 0_ = __                                      solutions (all blanks free):  2; definition: False; Section-4 algorithm: False; printed: True
+    base 10, two columns, 0_ + 0_ = _0                                     solutions (all blanks free): 10; definition: False; Section-4 algorithm: False; printed: True
+    base 2, two columns, top a written 0/1, at least one type-2 blank: 54 counterexamples; one with fewest blanks: base 2 | 0 0 _  +  0 0 _  =  0 _ _2   (leftmost column is the boundary column C_{m+1})
+    base 3, two columns, top a written 0/1, at least one type-2 blank: 180 counterexamples; one with fewest blanks: base 3 | 0 0 1  +  0 _ _  =  0 _2 _   (leftmost column is the boundary column C_{m+1})
+(3) Section 6.1 reachability on the note's example: True (it has 10 solutions, so as a test for 'has a UNIQUE solution' the printed argument of Lemma 13 answers wrongly)

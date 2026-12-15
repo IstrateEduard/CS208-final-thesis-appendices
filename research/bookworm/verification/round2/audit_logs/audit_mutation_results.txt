@@ -1,0 +1,56 @@
+M0_control                   | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M0_control                   | fast_unit                    | not detected (ran to the end,    0.8s, 3 lines)
+M0_control                   | exhaustive_small             | not detected (ran to the end,   22.5s, 13 lines)
+M0_control                   | crosscheck 2000 1            | not detected (ran to the end,   30.6s, 6 lines)
+M0_control                   | crosscheck 2000 7 planted    | not detected (ran to the end,   18.3s, 6 lines)
+M0_control                   | fast_crosscheck 400 3        | not detected (ran to the end,  114.5s, 24 lines)
+
+M1_accepting_cap1            | smoke                        | DETECTED after    0.0s | Traceback (most recent call last):
+M1_accepting_cap1            | fast_unit                    | not detected (ran to the end,    0.8s, 3 lines)
+M1_accepting_cap1            | exhaustive_small             | DETECTED after    0.1s | MISMATCH solve 3 (2, ((('d', 0), ('b', 1), ('b', 2)),), ('d', 0))
+M1_accepting_cap1            | crosscheck 2000 1            | DETECTED after   18.0s | MISMATCH solve vs definition 3 (7, ((('d', 2), ('b', 1), ('d', 1)), (('d', 2), ('b', 1), ('b', 2))), ('b', 1))
+M1_accepting_cap1            | crosscheck 2000 7 planted    | DETECTED after   10.2s | MISMATCH solve vs definition 3 (4, ((('d', 0), ('b', 1), ('d', 1)), (('d', 0), ('b', 3), ('d', 1)), (('b', 2), ('b', 1), ('d', 2)), (('d', 2), ('d', 3
+M1_accepting_cap1            | fast_crosscheck 400 3        | DETECTED after    0.1s | PART 1 MISMATCH 3 (2, ((('d', 0), ('b', 1), ('b', 2)),), ('d', 0))
+
+M2_step1_ignores_count       | smoke                        | DETECTED after    0.0s | Traceback (most recent call last):
+M2_step1_ignores_count       | fast_unit                    | not detected (ran to the end,    0.9s, 3 lines)
+M2_step1_ignores_count       | exhaustive_small             | DETECTED after    0.0s | MISMATCH solve 2 (2, ((('d', 0), ('b', 1), ('b', 1)),), ('d', 0))
+M2_step1_ignores_count       | crosscheck 2000 1            | DETECTED after    5.8s | MISMATCH solve vs definition 2 (2, ((('d', 0), ('b', 2), ('d', 1)), (('b', 1), ('b', 1), ('b', 1))), ('d', 0))
+M2_step1_ignores_count       | crosscheck 2000 7 planted    | DETECTED after    3.5s | MISMATCH solve vs definition 2 (5, ((('b', 1), ('b', 1), ('d', 0)), (('b', 1), ('b', 1), ('d', 4)), (('d', 2), ('d', 3), ('d', 0)), (('d', 0), ('d', 2
+M2_step1_ignores_count       | fast_crosscheck 400 3        | DETECTED after   32.8s | PART 3 MISMATCH 2 (47, ((('b', 2), ('b', 1), ('b', 1)), (('b', 1), ('d', 41), ('d', 27))), ('d', 1))
+
+M3_lift_wrong_sign           | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M3_lift_wrong_sign           | fast_unit                    | DETECTED after    0.2s | Traceback (most recent call last):
+M3_lift_wrong_sign           | exhaustive_small             | not detected (ran to the end,   22.5s, 13 lines)
+M3_lift_wrong_sign           | crosscheck 2000 1            | DETECTED after    1.3s | MISMATCH solve_fast vs definition 1 (9, ((('d', 4), ('b', 1), ('d', 1)), (('d', 8), ('b', 1), ('b', 1))), ('d', 0))
+M3_lift_wrong_sign           | crosscheck 2000 7 planted    | DETECTED after    3.6s | MISMATCH solve_fast vs definition 2 (6, ((('b', 1), ('b', 2), ('b', 1)), (('b', 2), ('b', 2), ('b', 1))), ('d', 0))
+M3_lift_wrong_sign           | fast_crosscheck 400 3        | DETECTED after   13.5s | PART 2 MISMATCH 1 (4, ((('b', 1), ('d', 1), ('d', 3)), (('d', 0), ('b', 1), ('d', 3)), (('d', 2), ('b', 1), ('d', 1)), (('b', 1), ('d', 3), ('b', 1)))
+
+M4_capped_hits_boundary      | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M4_capped_hits_boundary      | fast_unit                    | DETECTED after    0.1s | Traceback (most recent call last):
+M4_capped_hits_boundary      | exhaustive_small             | DETECTED after    0.2s | MISMATCH solve_fast 2 (3, ((('d', 0), ('d', 1), ('b', 1)),), ('d', 0))
+M4_capped_hits_boundary      | crosscheck 2000 1            | DETECTED after    5.3s | MISMATCH solve_fast vs definition 2 (4, ((('b', 2), ('d', 0), ('b', 2)), (('b', 2), ('d', 3), ('d', 0))), ('b', 1))
+M4_capped_hits_boundary      | crosscheck 2000 7 planted    | DETECTED after    3.1s | MISMATCH solve_fast vs definition 2 (5, ((('d', 2), ('b', 2), ('d', 0)), (('d', 2), ('d', 2), ('b', 2)), (('d', 4), ('b', 1), ('d', 3)), (('d', 2), ('
+M4_capped_hits_boundary      | fast_crosscheck 400 3        | DETECTED after    0.1s | PART 1 MISMATCH 2 (3, ((('d', 0), ('d', 1), ('b', 1)),), ('d', 0))
+
+M5_witness_wrong_digits      | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M5_witness_wrong_digits      | fast_unit                    | not detected (ran to the end,    0.8s, 3 lines)
+M5_witness_wrong_digits      | exhaustive_small             | not detected (ran to the end,   18.7s, 13 lines)
+M5_witness_wrong_digits      | crosscheck 2000 1            | DETECTED after    4.6s | BAD FILLING 2 (4, ((('b', 2), ('d', 0), ('b', 2)), (('b', 2), ('d', 3), ('d', 0))), ('b', 1)) {(0, 2): 3, (0, 0): 0, (1, 0): 0}
+M5_witness_wrong_digits      | crosscheck 2000 7 planted    | DETECTED after    2.8s | BAD FILLING 2 (4, ((('d', 0), ('b', 2), ('b', 2)), (('b', 2), ('b', 2), ('d', 0))), ('d', 1)) {(0, 2): 3, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+M5_witness_wrong_digits      | fast_crosscheck 400 3        | DETECTED after   12.1s | PART 2 BAD FILLING 2 (4, ((('b', 2), ('d', 0), ('d', 0)), (('d', 0), ('b', 2), ('d', 2))), ('d', 0)) {(0, 0): 0, (1, 1): 0}
+
+M6_cap3_in_lift              | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M6_cap3_in_lift              | fast_unit                    | DETECTED after    0.3s | Traceback (most recent call last):
+M6_cap3_in_lift              | exhaustive_small             | not detected (ran to the end,   18.4s, 13 lines)
+M6_cap3_in_lift              | crosscheck 2000 1            | not detected (ran to the end,   28.1s, 6 lines)
+M6_cap3_in_lift              | crosscheck 2000 7 planted    | not detected (ran to the end,   22.4s, 6 lines)
+M6_cap3_in_lift              | fast_crosscheck 400 3        | not detected (ran to the end,  120.6s, 24 lines)
+
+M7_base_pieces_offbyone      | smoke                        | not detected (ran to the end,    0.0s, 11 lines)
+M7_base_pieces_offbyone      | fast_unit                    | DETECTED after    0.2s | Traceback (most recent call last):
+M7_base_pieces_offbyone      | exhaustive_small             | DETECTED after    0.1s | MISMATCH solve_fast 1 (2, ((('d', 1), ('d', 1), ('d', 0)),), ('d', 1))
+M7_base_pieces_offbyone      | crosscheck 2000 1            | DETECTED after    0.1s | MISMATCH solve_fast vs definition 1 (2, ((('b', 1), ('b', 1), ('b', 1)), (('b', 1), ('b', 1), ('b', 1)), (('b', 1), ('b', 1), ('b', 1)), (('b', 1), ('
+M7_base_pieces_offbyone      | crosscheck 2000 7 planted    | DETECTED after    0.1s | MISMATCH solve_fast vs definition 1 (3, ((('d', 2), ('d', 0), ('d', 2)), (('d', 2), ('d', 2), ('d', 1))), ('d', 1))
+M7_base_pieces_offbyone      | fast_crosscheck 400 3        | DETECTED after    0.0s | PART 1 MISMATCH 1 (2, ((('d', 1), ('d', 1), ('d', 0)),), ('d', 1))
+

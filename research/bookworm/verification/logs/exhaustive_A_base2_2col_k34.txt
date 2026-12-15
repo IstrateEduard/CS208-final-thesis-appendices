@@ -1,0 +1,3 @@
+base 2, 2 column(s), level 3: 78125 instances (45164 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 15s
+base 2, 2 column(s), level 4: 279936 instances (133739 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 78s
+TOTAL instances 358061, total mismatches 0

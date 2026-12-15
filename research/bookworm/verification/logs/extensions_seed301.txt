@@ -1,0 +1,7 @@
+more addends r=3: 500 instances (251 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 392, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 2s
+more addends r=4: 500 instances (247 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 347, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 7s
+exactly t=2: 500 instances (88 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 427, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 0s
+exactly t=3: 500 instances (86 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 434, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 0s
+restricted cells: 500 instances (183 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 433, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 0s
+all three together (r=3, t=2, restricted): 500 instances (83 yes), levels 1-4, bases 2-6, 1-3 columns; literal enumeration on 378, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; 0s
+TOTAL mismatches 0 (seed 301)

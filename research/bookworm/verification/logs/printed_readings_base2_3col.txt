@@ -1,0 +1,12 @@
+base 2, 3 column(s), level 2, top a written 0/1: 524288 instances
+   R1: wrong yes 14692, wrong no 0
+   R2: wrong yes 82572, wrong no 0
+   R3: wrong yes 6910, wrong no 97554
+   R4: wrong yes 0, wrong no 109684
+   R5: wrong yes 0, wrong no 108345
+      first wrong yes of R1: base 2 | 0 0 1 0  +  0 0 _ 0  =  0 _ _ 0   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R2: base 2 | 0 0 1 0  +  0 0 _ 0  =  0 _ _ 0   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R3: base 2 | 0 0 1 0  +  0 0 _ 0  =  0 _2 _ 0   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R3: base 2 | 0 0 1 0  +  0 _ _ 0  =  0 _ _ 0   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R4: base 2 | 0 0 1 0  +  0 0 _ 0  =  0 _2 _ 0   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R5: base 2 | 0 1 0 0  +  0 _ 0 0  =  0 _ 0 0   (leftmost column is the boundary column C_{m+1})

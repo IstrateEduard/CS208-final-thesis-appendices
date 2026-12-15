@@ -1,0 +1,4 @@
+A. all blanks in the sum row (addends written; every level pattern; every addend digit): 13859 instances (13859 yes), 27718 returned fillings checked, 1980 also compared with ref_impl; DISAGREEMENTS: 0   (5s)
+B. every cell blank (every level pattern): 19630 instances (5264 yes), 10528 returned fillings checked, 393 also compared with ref_impl; DISAGREEMENTS: 0   (13s)
+C. a single level-4 blank among written digits (and with one extra level-1 blank): 34093 instances (7662 yes), 15324 returned fillings checked, 2736 also compared with ref_impl; DISAGREEMENTS: 0   (9s)
+TOTAL DISAGREEMENTS: 0

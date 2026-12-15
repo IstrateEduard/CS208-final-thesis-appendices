@@ -1,0 +1,314 @@
+3c3
+< Draft v0.3, 24 November 2026.
+---
+> Draft v0.4, 25 November 2026.
+5,9c5,11
+< **Status.** Algorithms and proofs written by an AI assistant (Claude). Both algorithms were
+< compared with the definition on every small instance and on large random samples
+< (Section 9). Two rounds of review by AI agents (four adversarial referees and a literature
+< check) found no error in the proofs; their corrections are worked into this version
+< (Section 10). **Not yet checked by a human expert.**
+---
+> **Status.** Algorithms and proofs written by an AI assistant (Claude); "I" in this note is
+> that assistant. Both algorithms were compared with the definition on all instances of several
+> small families and on large random samples (Section 9). Three rounds of review by AI agents
+> (six adversarial referees and a literature check) found no error in the proofs or in the
+> programs; their corrections are worked into this version (Section 10). The corrections made
+> after the last round were tested but not reviewed again. **Not yet checked by a human
+> expert.**
+63,64c65,66
+< time", with O(n) per column test, for level 2; earlier texts by some of its authors
+< (Section 7) state O(m log n).
+---
+> time", with O(n) per column test, for level 2. Of the earlier texts (Section 7), the thesis
+> of one of its authors states O(m log n) and the report of three of them linear time in m.
+100,101c102,104
+<   second part was pointed out by a reviewer). What this note adds is explicit algorithms
+<   with explicit and small bounds, programs, and tests.
+---
+>   second part was pointed out by a reviewer). What this note adds is explicit algorithms,
+>   an explicit bound for the algorithm of Section 4 (72 n^3 m for k = 2), a treatment of
+>   large bases with at most 469 pieces per column, programs, and tests.
+107a111,113
+> * The programs are practical up to level 3. From level 4 on they are fast only when few
+>   columns have a blank of the top level; otherwise the number of states they keep grows
+>   into the thousands and beyond (Section 8).
+266c272,274
+< integers.
+---
+> integers. Two letters change their meaning here: from Section 5.2 on, b is a value of a
+> behaviour (in 5.1 it is still a digit), and in Lemma 5 and its proof t is an integer, not the
+> top cell.
+283c291,292
+< blanks filled by w are A cells of the addends (A <= 2) and S cells of the sum (S <= 1), put
+---
+> blanks filled by w are r+ cells of the addends (r+ <= 2) and r- cells of the sum (r- <= 1),
+> put
+285c294
+<     r = A + S,      dmin = -(n-1) S,      dmax = (n-1) A.                                 (2)
+---
+>     r = (r+) + (r-),      dmin = -(n-1) (r-),      dmax = (n-1) (r+).                     (2)
+405,411c414,426
+< **Size of the numbers.** Every beta_j is constant on x <= -2n and on x >= 2n. The signed sum
+< of all blanks of a column lies between -(n-1) and 2(n-1); so for x <= -2n every filling of
+< the blanks of levels up to j gives e <= -2, for x >= 2n every one gives e >= n+1, and in both
+< cases no filling reaches one of the four numbers -1, 0, n-1, n, whatever x is. Hence, if
+< neighbouring pieces with equal values are merged (the program does this), all end points of
+< pieces lie between -2n and 2n, and the numbers lo_p - dmax, ..., hi_p - dmin + 1 formed in
+< the proof of Lemma 6 lie between -4n and 4n.
+---
+> **Size of the numbers.** Every beta_j is constant on x <= -2n and on x >= 2n. To see this,
+> let [Dmin_j, Dmax_j] be the range of the signed sum of all blanks of levels 1 to j of the
+> column (Dmin_0 = Dmax_0 = 0). By induction on j, beta_j is constant on the set of x with
+> x + Dmax_j <= -2, and on the set of x with x + Dmin_j >= n + 1. For j = 0 this says that
+> chi(x) = none for x <= -2 and for x >= n + 1. For the step, let x + Dmax_j <= -2 and let w be
+> a local filling at level j. Then x' = x + d(w) satisfies x' + Dmax_{j-1} <= x + Dmax_j <= -2,
+> so beta_{j-1}(x') is the constant value of beta_{j-1} on its set, the same for all such x
+> and w; hence beta_j(x) depends only on the number of local fillings, not on x. The other
+> side is the same with Dmin. Since a column has at most two addend cells and one sum cell,
+> -(n-1) <= Dmin_j and Dmax_j <= 2(n-1), so the two sets contain all x <= -2n and all
+> x >= 2n. Consequently, if neighbouring pieces with equal values are merged (the program does
+> this), all end points of pieces lie between -2n and 2n, and the numbers lo_p - dmax, ...,
+> hi_p - dmin + 1 formed from merged pieces in the proof of Lemma 6 lie between -4n and 4n.
+418c433,434
+<    Lemma 6 (for k = 1: the value beta_1(x_i));
+---
+>    Lemma 6, merging neighbouring pieces with equal values after each level (for k = 1: the
+>    value beta_1(x_i));
+431c447,448
+< minus x_i. For k = 1 remember one predecessor per carry: if beta_1(x_i) is positive on the
+---
+> minus x_i. (The program chooses these digits already when it forms the element, which comes
+> to the same.) For k = 1 remember one predecessor per carry: if beta_1(x_i) is positive on the
+447,448c464,466
+< Everything in this section is about algorithms as they are printed, read literally. The
+< results they are meant to prove are true (Section 6.3).
+---
+> Everything in this section is about algorithms as they are printed, read literally. I
+> believe that the results they are meant to prove are true, at least in the paper's model
+> (Section 6.3).
+527,531c545,551
+< 0 or 1): the algorithm printed in the paper
+< answers "yes" wrongly on 106 of the 8,192 base-2 instances with two columns, on 159 of 14,186
+< random instances and on 302 of 14,424 erased additions (1.1 to 2.1 percent), and never
+< answers "no" wrongly. The thesis algorithm errs in both directions: 18 wrong "yes" and 795
+< wrong "no"; 46 and 493; 89 and 510 on the same three sets.
+---
+> 0 or 1), four sets have more than one column: all 8,192 base-2 instances with two columns,
+> all 31,250 base-3 instances with two columns, 14,186 random instances and 14,424 erased
+> additions. On these the algorithm printed in the paper answers "yes" wrongly 106, 306, 159
+> and 302 times (1.0 to 2.1 percent) and never answers "no" wrongly. The thesis algorithm errs
+> in both directions: 18 wrong "yes" and 795 wrong "no"; 54 and 1,248; 46 and 493; 89 and 510.
+> On the five families with a single column (1,746 instances) the paper's algorithm makes no
+> error and the thesis algorithm answers "no" wrongly 30 times.
+541,542c561,563
+< solution. The counting argument that is needed is in the earlier report and thesis
+< (Section 7), so this is a gap in the printed proof and not a missing result.
+---
+> solution. The counting argument that is needed is in the earlier thesis, and the result is
+> stated in the earlier report (Section 7), so this is a gap in the printed proof and not a
+> missing result.
+544,545c565,569
+< The statements themselves hold: level 1 with counting, and level 2 in polynomial time, in
+< the paper's model even with O(m) arithmetic operations (Theorem A with k = 2). No longer
+---
+> I believe the statements themselves hold in the paper's model: level 1 with counting (the
+> earlier work), and level 2 in polynomial time, even with O(m) arithmetic operations (Theorem
+> A with k = 2, which no human has checked). For the thesis's own model, which forbids leading
+> zeros, this note gives polynomial time in n and m through the algorithm of Section 4 with
+> restricted cells (Section 8), but not the bound O(m log n) that the thesis states. No longer
+567,571c591,597
+<   column; the alphabet then does not depend on n, "digit below n" and the column equation can
+<   be checked bit by bit with bounded memory, and the same theorem gives a linear-time
+<   algorithm in m log n for every fixed k. The reviewer checked this by program with one
+<   transition table for all bases (12,800 instances, bases 2 to 40, levels 1 to 3, no
+<   mismatch); it has had no human check. The capped counters of Section 4 are the standard way
+---
+>   column and a mark at the end of each column; the alphabet then does not depend on n,
+>   "digit below n" and the column equation can be checked bit by bit with bounded memory, and
+>   the same theorem gives a linear-time algorithm in m log n for every fixed k. The reviewer
+>   checked this by program with one transition table for all bases (12,800 instances with
+>   bases 2 to 40 and levels 1 to 3, level 3 only up to base 12; 9,500 of them compared with
+>   the definition and 3,300 with the program of Section 4; no mismatch); it has had no human
+>   check. The capped counters of Section 4 are the standard way
+574,581c600,610
+<   for fixed k could have been predicted; what the classical theorem does not give is the
+<   algorithm itself, its small number of states and pieces, or any usable bound.
+< * **Uniqueness quantifiers elsewhere.** The case k = 2 of the paper's level-k SAT theorem is
+<   the completeness of EXISTS EXISTS! 3SAT for the second level of the polynomial hierarchy,
+<   which the compendium of Schaefer and Umans (entry L21) attributes to Marx (published 2008);
+<   the paper proves it without this reference. "Add clues to make the solution unique"
+<   problems were studied as the fewest clues problem by Demaine, Ma, Schvartzman, Waingarten
+<   and Aaronson.
+---
+>   for fixed k could have been predicted. The classical theorem is effective, so it also
+>   yields an algorithm and a bound; what it does not give without further work is the concrete
+>   machines of Section 4, the bounds for k = 2 and 3, or the treatment of large bases by
+>   intervals.
+> * **Uniqueness quantifiers elsewhere.** The case k = 2 of the paper's level-k SAT theorem
+>   follows from the completeness of EXISTS EXISTS! 3SAT for the second level of the polynomial
+>   hierarchy, which the compendium of Schaefer and Umans (entry L21) attributes to Marx
+>   (published 2008); the paper proves its theorem without this reference. "Add clues to make
+>   the solution unique" problems were studied as the fewest clues problem by Demaine, Ma,
+>   Schvartzman, Waingarten and Aaronson; the thesis (its Section 5.3) already suggests that
+>   the double restoration can be seen as such a problem.
+587,591c616
+< Theorem A contains the same state counts and, in addition, the factor from Lemma 6. In
+< practice only the states that actually occur are built: in the runs of Section 9 the sets
+< R_i had at most 35 elements, except on the dense huge-base instances (Part 5 of
+< `fast_crosscheck.py`), where the largest were 36 at level 3, 153 at level 4 and 79 at
+< level 5.
+---
+> Theorem A contains the same state counts and, in addition, the factor from Lemma 6.
+592a618,645
+> In practice only the states that actually occur are built, and how many occur depends
+> strongly on the instance.
+> 
+> * On the random instances of Section 9 the sets R_i stay small: at most 35 elements, and on
+>   the dense huge-base instances with at most 12 columns (Part 5 of `fast_crosscheck.py`) at
+>   most 36, 153 and 79 at levels 3, 4 and 5. These are the maxima of one sample; a referee's
+>   larger sample of the same kind gave 37, 313 and 944.
+> * When every column has a blank of the top level, the sets grow with the number of columns
+>   from level 4 on. This was found by a round-3 referee and is reproduced by
+>   `bookworm/experiments/state_growth.py`: erased additions in base 10 and in base 10^18 in
+>   which every column has one level-k blank and each other cell is a blank of a random level
+>   with probability 1/2, three instances per size. At level 2 the largest set has 6 elements
+>   and at level 3 at most 54, for up to 4,000 columns. At level 4 it has 30 to 230 elements
+>   for 125 columns and 2,190 to 4,329 for 4,000 columns, and the time per column grows about
+>   tenfold over that range (the slowest instance with 4,000 columns took 10 s in base 10 and
+>   14 s in base 10^18). At level 5 it reached 34,562 elements for 250 columns and 158,949 for
+>   500 columns (slowest instances: 36 s and 166 s). The referee measured
+>   7,237 and 13,008 elements on two level-4 instances with 16,000 columns, the second with a
+>   memory peak of 2.2 GB.
+> 
+> So the programs are practical for levels up to 3, and from level 4 on only for instances
+> with few blanks of the top level; for the others the linear bound of Theorem A is of
+> theoretical interest. Whether the sets level off for longer instances is not known. A
+> possible remedy, not tried: merge states that can no longer lead to "exactly one". For
+> example, a level-1 state in which no counter equals 1 can never become accepting (sums of
+> products of numbers from {0, 2} are 0 or at least 2), so the four such states could be made
+> one; Q_1 would have 6 states instead of 9, and the higher machines would shrink with it.
+> 
+596,598c649,651
+< * **More addends.** With a addends the carry lies in {0, ..., a-1}; Q_1 becomes
+<   {0,1,2}^a, n^3 becomes n^(a+1), and enough boundary columns must be added to absorb the
+<   last carry. Polynomial for fixed a and k.
+---
+> * **More addends.** With p addends the carry lies in {0, ..., p-1}; Q_1 becomes
+>   {0,1,2}^p, n^3 becomes n^(p+1), and enough boundary columns must be added to absorb the
+>   last carry. Polynomial for fixed p and k.
+601,602c654,655
+< * **"Exactly t" instead of "exactly one"** (the paper's Open Question 1 mentions "exactly
+<   two"): use counters capped at t + 1 and accept when the count is t. Identity (1) holds for
+---
+> * **"Exactly h" instead of "exactly one"** (the paper's Open Question 1 mentions "exactly
+>   two"): use counters capped at h + 1 and accept when the count is h. Identity (1) holds for
+609c662
+< * Whether Section 5 extends to the three extensions above. For "exactly t" the same proof
+---
+> * Whether Section 5 extends to the three extensions above. For "exactly h" the same proof
+618,619c671,673
+< algorithm, literal reading) and `bookworm/fast.py` (`solve_fast`: Section 5). Outputs:
+< `evidence/bookworm/`.
+---
+> algorithm, literal reading) and `bookworm/fast.py` (`solve_fast`: Section 5). Both solvers
+> refuse malformed input (a base below 2, a written digit that is not a digit of the base, a
+> blank of a level above k) with an error. Outputs: `evidence/bookworm/`.
+623,625c677,679
+< | Hand-checkable puzzles at levels 1 to 3, and the six examples of Section 6, with the definition, both algorithms and both published algorithms | `bookworm/tests/smoke.py`, `smoke.txt` | pass |
+< | The two lemmas behind Section 5 against direct enumeration of digits: Lemma 5 for bases 2 to 6 and all shapes of blank cells; the behaviours beta_1 to beta_4 of every pattern of cells for bases 2 to 9 | `bookworm/tests/fast_unit.py`, `fast_unit.txt` | 208,680 and 160,000 cases, all equal; pieces per column at most 9, 13, 17, 21, 25, 27, 29, 29 for bases 2 to 9 |
+< | **Every** instance of these families: base 2 with one column (levels 1 to 4) and two columns (levels 1 to 3); bases 3, 4, 5 with one column (levels 1 to 3); base 8 with one column and written digits 0, 1, 7 (levels 1 to 3). Top cell: written 0, written 1, or a blank. Both algorithms against the definition | `bookworm/experiments/exhaustive_small.py`, `exhaustive_small.txt` | 110,032 instances, 0 mismatches for either algorithm |
+---
+> | Hand-checkable puzzles at levels 1 to 3, the five examples of Section 6 and one of the round-1 referee's, with the definition, both algorithms and both published algorithms; four malformed inputs must be refused | `bookworm/tests/smoke.py`, `smoke.txt` | pass |
+> | The two lemmas behind Section 5 against direct enumeration of digits: Lemma 5 for bases 2 to 6 and all shapes of blank cells; the behaviours beta_1 to beta_4 of every pattern of cells for bases 2 to 9, taken from the function that the solver itself uses and compared with the definition computed with the test's own signs; the contribution of the written digits | `bookworm/tests/fast_unit.py`, `fast_unit.txt` | 208,680 and 160,000 cases, all equal; pieces per column at most 9, 13, 17, 21, 25, 27, 29, 29 for bases 2 to 9; 3,480 columns for the written digits |
+> | **Every** instance of these families: base 2 with one column (levels 1 to 4) and two columns (levels 1 to 3); base 3 with one column (levels 1 to 3) and two columns (levels 1 and 2); bases 4 and 5 with one column (levels 1 to 3); base 8 with one column and written digits 0, 1, 7 (levels 1 to 3). Top cell: written 0, written 1, or a blank. Both algorithms against the definition, and every filling returned with a yes-answer checked against the definition | `bookworm/experiments/exhaustive_small.py`, `exhaustive_small.txt` | 184,820 instances, 0 mismatches for either algorithm; 208,116 returned fillings, all correct |
+632,633c686,688
+< | Growth of the Section 4 algorithm with the number of columns: erased base-10 additions with 50 to 1,600 columns at level 2 and 25 to 400 at level 3, base 4 with 10 to 80 columns at level 4 | `bookworm/experiments/scaling.py`, `scaling.txt` | time proportional to the number of columns (about 0.9 s for 1,600 columns at level 2, in Python); the set of states kept never exceeded 16 |
+< | Planted errors: five small changes to `bookworm/fast.py`, one at a time, in a scratch copy | run by hand on 24 Nov 2026 (the audit of Section 10 did a similar test with six) | the four that change answers (two wrong signs, an off-by-one, a dropped case) are each caught by `fast_unit.py`, `smoke.py` and `exhaustive_small.py`; the fifth (cap 3 instead of 2) is not a bug, since any cap of at least 2 is correct |
+---
+> | Growth of the Section 4 algorithm with the number of columns: erased base-10 additions with 50 to 1,600 columns at level 2 and 25 to 400 at level 3, base 4 with 10 to 80 columns at level 4 | `bookworm/experiments/scaling.py`, `scaling.txt` | time proportional to the number of columns (under 1 s for 1,600 columns at level 2, in Python); the set of states kept never exceeded 16. These instances have few blanks of the top level; see the next row |
+> | Size of the sets R_i when every column has a blank of the top level: erased additions in base 10 and base 10^18 with 125 to 4,000 columns, levels 2 to 5, three instances per size, algorithm of Section 5 | `bookworm/experiments/state_growth.py`, `state_growth.txt` | level 2: 6 elements; level 3: at most 54; level 4: up to 4,329 at 4,000 columns (slowest instance 14 s); level 5: up to 158,949 at 500 columns (slowest instance 166 s). See Section 8 |
+> | Planted errors: 22 single-line changes to `bookworm/fast.py` that make it wrong (20 designed by the round-3 referee, 2 by the author), each applied to a scratch copy and run against the three scripts of rows 1 to 3; also two changes that alter no answer, and the unchanged program | `bookworm/experiments/planted_errors.py`, `planted_errors.txt` | every one of the 22 is noticed by at least one script: `fast_unit.py` notices 20 (not the two changes outside the code of Lemmas 5 and 6), `exhaustive_small.py` 20 (not two dropped cut points of Lemma 6), `smoke.py` 15. The unchanged program passes. Before rows 2 and 3 were extended on the referee's advice, three of these changes passed both `smoke.py` and the whole exhaustive run |
+635,638c690,697
+< What the checks do not cover. For bases above 60 the only comparison is between two programs
+< that implement the same Section 5 (written by different AI agents); no program that follows
+< the definition can run there. Levels above 5 were not run. The extensions of Section 8 are
+< not in these scripts. The evidence for Section 5 rests mainly on rows 2 and 4 to 7.
+---
+> What the checks do not cover. For bases above 60 with more than a few blanks, no program
+> that follows the definition or tries all digits can run; there the comparison is between two
+> programs that implement the same Section 5, written by different AI agents. (With at most
+> three blanks the round-2 audit compared with the definition for bases up to 300.) Levels
+> above 5 are not in these scripts; a referee ran 14,000 instances at levels 6 and 7. The
+> extensions of Section 8 are not in these scripts. The safeguard for Section 5 is the unit
+> test of the two lemmas (row 2) together with the random comparisons (rows 4 to 7); the
+> exhaustive run alone would miss some faults (last row).
+657c716
+< | earlier-work referee (`round2/priorwork_report.md`) | Sections 2, 6, 7 and the references, against the paper, the thesis and the report (Japanese read from extracted text); own transcription of the thesis algorithm | "Correct with minor fixes." Quotations verbatim; all examples right; the project's transcription of the thesis algorithm agrees with an independent one on 564,108 instances. Two major corrections of text: the classical theorem on regular languages also covers a base that is part of the input (Section 7), and the example for the thesis algorithm's wrong "no" should not depend on the reading of its pruning rule (Section 6.2). Several attributions made more precise |
+---
+> | earlier-work referee (`round2/priorwork_report.md`) | Sections 2, 6, 7 and the references, against the paper, the thesis and the report (Japanese read from extracted text); own transcription of the thesis algorithm | "Correct with fixes." Quotations verbatim; all examples right; the project's transcription of the thesis algorithm agrees with an independent one on 564,108 instances. Two major corrections of text: the classical theorem on regular languages also covers a base that is part of the input (Section 7), and the example for the thesis algorithm's wrong "no" should not depend on the reading of its pruning rule (Section 6.2). Several attributions made more precise |
+660c719
+< Version 0.3 takes up all of these: the code of `bookworm/fast.py` was rewritten (integers
+---
+> Version 0.3 took up these points: the code of `bookworm/fast.py` was rewritten (integers
+662c721,722
+< Sections 2, 5.4, 5.5, 6, 7, 8 and 9 were corrected.
+---
+> Sections 2, 5.4, 5.5, 6, 7, 8 and 9 were corrected. Round 3 found that a few of the 47 points
+> had been corrected only in part (wording); these are corrected in version 0.4.
+664,672c724,729
+< **Round 3 (the changes of version 0.3).** Two more referees, one for the rewritten code and
+< one for the corrected text and numbers. Their first run was cut off by a usage limit before
+< they wrote their reports. The programs and outputs they left (in
+< `research/bookworm/verification/round3/`) showed one defect, which is fixed: the level-1
+< branch of `solve` in `bookworm/restoration.py` still copied the growing filling at every
+< column (232 s for 80,000 columns; 1.4 s after the fix). The round was started again late on
+< 24 November 2026 and was still running when this paragraph was written. Until its reports
+< are in, the changes of version 0.3 have been checked only by the experiments of Section 9
+< and by the partial outputs of the first run.
+---
+> **Round 3 (version 0.3: the rewritten code, the corrected text, the numbers).** The first
+> run of this round was cut off by a usage limit before the referees had written their
+> reports. The programs and outputs it left showed one defect, which was fixed before the
+> second run: the level-1 branch of `solve` in `bookworm/restoration.py` still copied the
+> growing filling at every column (232 s for 80,000 columns; 1.4 s after the fix). The table
+> describes the second run.
+674,678c731,734
+< **Still open after review.** No human expert has read the proofs. The authors have not been
+< asked whether they know the answer or the flaws. DBLP and Google Scholar could not be
+< searched. The Japanese texts were read by AI only, from extracted text. The remark that the
+< classical theorem covers a base in the input is a reviewer's argument, checked by program for
+< levels 1 to 3 only.
+---
+> | Reviewer | Scope | Outcome |
+> |---|---|---|
+> | code referee (`round3/code_report.md`) | `bookworm/fast.py` and `solve` read against Section 5, statement by statement; own tests and those begun in the first run; running time and memory | "Correct with minor fixes." No error in either program. No disagreement on 3,060,065 exhaustively enumerated instances (45 families; 1,285,125 of them run again after the fix above), on 152,000 random instances in five kinds of test (against the definition; against a digit-trying program for bases 11 to 80; against the round-2 referee's implementation for bases up to above 2^2000) or on 14,000 instances at levels 6 and 7; every filling returned was accepted by a checker that is not `bookworm/fast.py`. The paragraph on the size of the numbers holds for the program (the largest number it forms is 2n + 1). Findings: with a blank of the top level in every column the sets R_i grow into the thousands at level 4 and the tens of thousands at level 5 (Section 8); malformed input was not refused; the cache of `bookworm/fast.py` is keyed by whole columns, which wastes memory |
+> | text referee (`round3/text_report.md`) | all 47 points of round 2 against version 0.3; every new or rewritten statement against the paper, the thesis, the report and the reference records; every number against the evidence files; the README and the AI log of the project | "Correct with minor fixes." No error in any theorem or proof; the new paragraph on the size of the numbers is correct (the induction was to be written out). All numbers equal their sources; all examples and the counts of Section 6.3 reproduced. 20 minor or wording points. The main one: the planted-error test was described too favourably. Of 20 planted changes of the referee's own, three faults in the code for Lemma 6 passed both the smoke test and the whole exhaustive run, which then had two columns only for base 2 |
+679a736,762
+> Version 0.4 takes up these points.
+> 
+> * Programs. Malformed input is refused. The exhaustive run has a new family (base 3 with two
+>   columns) and checks every returned filling. The unit test takes the behaviours from the
+>   solver's own function and uses its own signs. The planted-error test is a script with a
+>   saved output (`planted_errors.py`). The growth of the sets R_i is measured
+>   (`state_growth.py`). All experiments of Section 9 were run again after the last change.
+> * The round-3 code referee's own test programs (`code_test_random.py`,
+>   `code_test_exhaustive.py`, `code_test_level67.py` and `code_static_probe.py` in `round3/`)
+>   were also run again, by the author, on the final programs. Apart from timings the outputs
+>   equal the referee's logs line by line: 152,000 random instances, 1,285,125 exhaustively
+>   enumerated ones and 14,000 at levels 6 and 7, no disagreement. The one difference is
+>   intended: the last line of the probe expects the old error for a blank above level k, and
+>   the programs now refuse such input with a different error. Outputs:
+>   `evidence/bookworm/referee_tests_rerun/`.
+> * Text. Sections 1, 2, 5.4, 5.5, 6, 7, 8, 9 and this section.
+> * Not taken up. The cache key in `bookworm/fast.py` (it costs memory, not correctness). Some
+>   letters still have two meanings; the head of Section 5 now says which.
+> 
+> **Still open after review.** No human expert has read the proofs. The changes of version 0.4
+> were tested but not reviewed again. The authors have not been asked whether they know the
+> answer or the flaws. DBLP and Google Scholar could not be searched. The Japanese texts were
+> read by AI only, from extracted text. The remark that the classical theorem covers a base in
+> the input is a reviewer's argument, checked by program for levels 1 to 3 only. For large
+> bases with many blanks the programs can only be compared with each other and with the
+> referees' implementations of the same Section 5.
+> 

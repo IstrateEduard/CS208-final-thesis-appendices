@@ -1,0 +1,40 @@
+===== crosscheck.py 20000 1
+level 1: 20000 instances, yes (solve_fast) 10668; top written 0/1: 14266; top written >=2: 2241; no blank at all: 1165; has a level-1 blank: 18835; most pieces 13; largest R_i (solve_fast) 1
+level 2: 20000 instances, yes (solve_fast) 8359; top written 0/1: 14186; top written >=2: 2359; no blank at all: 1179; has a level-2 blank: 15482; most pieces 13; largest R_i (solve_fast) 6
+level 3: 20000 instances, yes (solve_fast) 7054; top written 0/1: 14222; top written >=2: 2354; no blank at all: 1224; has a level-3 blank: 12625; most pieces 25; largest R_i (solve_fast) 16
+level 4: 5000 instances, yes (solve_fast) 1638; top written 0/1: 3562; top written >=2: 561; no blank at all: 322; has a level-4 blank: 2653; most pieces 29; largest R_i (solve_fast) 16
+bases: {2: 8706, 3: 8725, 4: 7950, 5: 7293, 6: 7218, 7: 6543, 8: 6469, 9: 6486, 10: 5610}
+columns: {1: 20026, 2: 18794, 3: 14688, 4: 11492}
+tops: {'written 0/1': 46236, 'written >=2': 7515, 'blank': 11249}
+number of blanks (8 = 8 or more): {0: 3890, 1: 9790, 2: 13482, 3: 12709, 4: 10365, 5: 7538, 6: 3801, 7: 1593, 8: 1832}
+overall most pieces: 29  overall largest R_i: 16
+===== crosscheck.py 20000 7 planted
+level 1: 20000 instances, yes (solve_fast) 20000; top written 0/1: 14419; top written >=2: 0; no blank at all: 954; has a level-1 blank: 19046; most pieces 13; largest R_i (solve_fast) 1
+level 2: 20000 instances, yes (solve_fast) 16736; top written 0/1: 14424; top written >=2: 0; no blank at all: 1034; has a level-2 blank: 15677; most pieces 13; largest R_i (solve_fast) 6
+level 3: 20000 instances, yes (solve_fast) 14605; top written 0/1: 14384; top written >=2: 0; no blank at all: 1017; has a level-3 blank: 12927; most pieces 25; largest R_i (solve_fast) 19
+level 4: 5000 instances, yes (solve_fast) 3369; top written 0/1: 3659; top written >=2: 0; no blank at all: 253; has a level-4 blank: 2673; most pieces 29; largest R_i (solve_fast) 16
+bases: {2: 8857, 3: 8874, 4: 7907, 5: 7184, 6: 7196, 7: 6531, 8: 6429, 9: 6479, 10: 5543}
+columns: {1: 20070, 2: 18667, 3: 14850, 4: 11413}
+tops: {'written 0/1': 46886, 'blank': 18114}
+number of blanks (8 = 8 or more): {0: 3258, 1: 9138, 2: 13363, 3: 13297, 4: 10640, 5: 7744, 6: 3887, 7: 1789, 8: 1884}
+overall most pieces: 29  overall largest R_i: 19
+===== fast_crosscheck.py 10000 3, Part 2
+level 1: 10000 instances, yes (solve_fast) 7918; top written 0/1: 7252; top written >=2: 371; no blank at all: 482; has a level-1 blank: 9518; most pieces 13; largest R_i (solve_fast) 1
+level 2: 10000 instances, yes (solve_fast) 6627; top written 0/1: 7282; top written >=2: 332; no blank at all: 509; has a level-2 blank: 8034; most pieces 13; largest R_i (solve_fast) 6
+level 3: 10000 instances, yes (solve_fast) 5734; top written 0/1: 7238; top written >=2: 377; no blank at all: 518; has a level-3 blank: 6750; most pieces 25; largest R_i (solve_fast) 19
+level 4: 2500 instances, yes (solve_fast) 1288; top written 0/1: 1822; top written >=2: 98; no blank at all: 107; has a level-4 blank: 1467; most pieces 29; largest R_i (solve_fast) 19
+bases: {2: 10249, 3: 10159, 4: 4594, 5: 4198, 10: 3300}
+columns: {1: 8860, 2: 8717, 3: 7943, 4: 6980}
+tops: {'written 0/1': 23594, 'blank': 7728, 'written >=2': 1178}
+number of blanks (8 = 8 or more): {0: 1616, 1: 4179, 2: 6021, 3: 5826, 4: 4828, 5: 3447, 6: 2706, 7: 1678, 8: 2199}
+overall most pieces: 29  overall largest R_i: 19
+===== fast_crosscheck.py 10000 3, Part 3
+level 1: 1500 instances, yes (solve_fast) 1095; top written 0/1: 964; top written >=2: 145; no blank at all: 42; has a level-1 blank: 1458; most pieces 13; largest R_i (solve_fast) 1
+level 2: 1500 instances, yes (solve_fast) 735; top written 0/1: 967; top written >=2: 135; no blank at all: 39; has a level-2 blank: 1306; most pieces 13; largest R_i (solve_fast) 6
+level 3: 1500 instances, yes (solve_fast) 518; top written 0/1: 987; top written >=2: 133; no blank at all: 52; has a level-3 blank: 1155; most pieces 25; largest R_i (solve_fast) 21
+level 4: 400 instances, yes (solve_fast) 105; top written 0/1: 253; top written >=2: 42; no blank at all: 14; has a level-4 blank: 272; most pieces 29; largest R_i (solve_fast) 25
+bases: 50 distinct, min 11, max 60, least frequent 65
+columns: {1: 832, 2: 809, 3: 802, 4: 818, 5: 811, 6: 828}
+tops: {'written 0/1': 3171, 'written >=2': 455, 'blank': 1274}
+number of blanks (8 = 8 or more): {0: 147, 1: 404, 2: 584, 3: 610, 4: 548, 5: 490, 6: 413, 7: 370, 8: 1334}
+overall most pieces: 29  overall largest R_i: 25

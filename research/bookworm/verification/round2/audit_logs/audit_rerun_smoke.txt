@@ -1,0 +1,11 @@
+ok  12+34=46 can be completed: True
+ok  1_+34=46 has one solution
+ok  _+_=5 has six solutions
+ok  10_+10_=2_0 has ten solutions; the printed level-2 algorithm answers yes
+ok  A+_=9 (level 2): True
+ok  _+_=A (level 2): True
+ok  B+_=A (level 3): True
+ok  0+_=A (level 3): False
+ok  5+5=9 cannot be completed: False
+ok  5+5=10: True
+ALL PASS

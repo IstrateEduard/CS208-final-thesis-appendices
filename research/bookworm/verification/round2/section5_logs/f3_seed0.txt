@@ -1,0 +1,9 @@
+  base 2 cumulative 2258 bad 0 0s
+  base 3 cumulative 6088 bad 0 1s
+  base 4 cumulative 12114 bad 0 3s
+  base 5 cumulative 21068 bad 0 5s
+  base 6 cumulative 33790 bad 0 8s
+  base 7 cumulative 43242 bad 0 9s
+  base 8 cumulative 56084 bad 0 11s
+  base 9 cumulative 73048 bad 0 13s
+(f3) all one-column instances, bases 2..9, levels 1..4: 73048 instances, 0 mismatches

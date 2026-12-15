@@ -1,0 +1,6 @@
+three-solver check: 4000 instances, 3462 solvable, 0 disagreements
+three-solver check, unrestricted parity: 1000 instances, 0 disagreements
+paper Thm 24 vs solve_plain: 3000 sharing-1 instances, 912 solvable, 0 mismatches
+note Thm 2 vs solve_plain: 3000 instances, 2109 solvable, 0 mismatches
+note Sec.4 example: solvable=False thm24-structure-graph=True thm2=False
+python3 -u selfcheck.py 4000  2.31s user 0.25s system 7% cpu 33.371 total

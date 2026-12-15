@@ -1,0 +1,9 @@
+k=4 base 10**18   m=   125:    0.037 s =     294.7 us/column, largest R_i     81, apply memo     5768 entries, answer True, filling ok True
+k=4 base 10**18   m=   250:    0.362 s =    1446.6 us/column, largest R_i   1053, apply memo    42154 entries, answer True, filling ok True  time ratio  9.82
+k=4 base 10**18   m=   500:    0.150 s =     299.4 us/column, largest R_i    230, apply memo    16667 entries, answer True, filling ok True  time ratio  0.41
+k=4 base 10**18   m=  1000:    0.551 s =     551.0 us/column, largest R_i    694, apply memo    48700 entries, answer True, filling ok True  time ratio  3.68
+k=4 base 10**18   m=  2000:    1.434 s =     717.1 us/column, largest R_i   1337, apply memo    79905 entries, answer True, filling ok True  time ratio  2.60
+k=4 base 10**18   m=  4000:    8.240 s =    2059.9 us/column, largest R_i   3857, apply memo   438502 entries, answer True, filling ok structure only  time ratio  5.74
+k=4 base 10**18   m=  8000:   14.937 s =    1867.2 us/column, largest R_i   3657, apply memo   427642 entries, answer True, filling ok structure only  time ratio  1.81
+k=4 base 10**18   m= 16000:   54.773 s =    3423.3 us/column, largest R_i   7237, apply memo  1163053 entries, answer True, filling ok structure only  time ratio  3.67
+   stopped: the next size would take too long

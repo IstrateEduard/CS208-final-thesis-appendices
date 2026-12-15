@@ -1,0 +1,57 @@
+== A. malformed inputs: outcome per entry point (ValueError = refused as designed)
+-- blank of level 2, k = 1
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: KeyError; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- written digit 3 in base 2
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: False; count_solutions: IndexError; printed_level2: False; thesis_level2: False
+-- written digit -1
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- top digit = base
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: False; count_solutions: 0; printed_level2: False; thesis_level2: False
+-- top blank above k
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: KeyError; count_solutions: 1; printed_level2: KeyError; thesis_level2: KeyError
+-- base 1
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- base 10.0 (float)
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: TypeError; count_solutions: TypeError; printed_level2: TypeError; thesis_level2: TypeError
+-- base True
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- digit 1.0 (float)
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: True; count_solutions: TypeError; printed_level2: True; thesis_level2: True
+-- digit True (bool)
+   brute_force: True; solve: (True, {}); decide: True; solve_fast: (True, {}); decide_fast: True; exactly_one_statement: True; exactly_one_fast: True; has_unique_solution: True; has_unique_solution_fast: True; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- level 0 blank
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: KeyError; count_solutions: 1; printed_level2: KeyError; thesis_level2: KeyError
+-- k = 0
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: True; has_unique_solution_fast: True; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- k = 1.0
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: True; has_unique_solution_fast: True; brute_exactly_one: TypeError; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- column with 2 cells
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: ValueError; count_solutions: ValueError; printed_level2: ValueError; thesis_level2: ValueError
+-- column with 4 cells
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: ValueError; count_solutions: ValueError; printed_level2: ValueError; thesis_level2: ValueError
+-- cell is a LIST ['b', 1] (e.g. from JSON)
+   brute_force: True; solve: KeyError; decide: KeyError; solve_fast: TypeError; decide_fast: TypeError; exactly_one_statement: KeyError; exactly_one_fast: TypeError; has_unique_solution: KeyError; has_unique_solution_fast: TypeError; brute_exactly_one: True; count_solutions: 1; printed_level2: KeyError; thesis_level2: KeyError
+-- cell is a LIST ['d', 1]
+   brute_force: True; solve: (True, {}); decide: True; solve_fast: TypeError; decide_fast: TypeError; exactly_one_statement: True; exactly_one_fast: TypeError; has_unique_solution: True; has_unique_solution_fast: TypeError; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- top is a LIST ['b', 1]
+   brute_force: True; solve: KeyError; decide: KeyError; solve_fast: TypeError; decide_fast: TypeError; exactly_one_statement: KeyError; exactly_one_fast: TypeError; has_unique_solution: KeyError; has_unique_solution_fast: TypeError; brute_exactly_one: True; count_solutions: 1; printed_level2: KeyError; thesis_level2: KeyError
+-- cell ('b', 1, 'x') (3-tuple)
+   brute_force: True; solve: KeyError; decide: KeyError; solve_fast: (False, None); decide_fast: False; exactly_one_statement: KeyError; exactly_one_fast: False; has_unique_solution: KeyError; has_unique_solution_fast: False; brute_exactly_one: True; count_solutions: 1; printed_level2: KeyError; thesis_level2: KeyError
+-- cell ('d', 2, 'x') (3-tuple)
+   brute_force: True; solve: (True, {}); decide: True; solve_fast: (True, {}); decide_fast: True; exactly_one_statement: True; exactly_one_fast: True; has_unique_solution: True; has_unique_solution_fast: True; brute_exactly_one: True; count_solutions: 1; printed_level2: True; thesis_level2: True
+-- cell ('d',) (1-tuple)
+   brute_force: IndexError; solve: IndexError; decide: IndexError; solve_fast: IndexError; decide_fast: IndexError; exactly_one_statement: IndexError; exactly_one_fast: IndexError; has_unique_solution: IndexError; has_unique_solution_fast: IndexError; brute_exactly_one: IndexError; count_solutions: IndexError; printed_level2: IndexError; thesis_level2: IndexError
+-- cell is the int 5
+   brute_force: TypeError; solve: TypeError; decide: TypeError; solve_fast: TypeError; decide_fast: TypeError; exactly_one_statement: TypeError; exactly_one_fast: TypeError; has_unique_solution: TypeError; has_unique_solution_fast: TypeError; brute_exactly_one: TypeError; count_solutions: TypeError; printed_level2: TypeError; thesis_level2: TypeError
+-- instance with 2 parts
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: ValueError; count_solutions: ValueError; printed_level2: ValueError; thesis_level2: ValueError
+-- unknown cell kind 'x'
+   brute_force: ValueError; solve: ValueError; decide: ValueError; solve_fast: ValueError; decide_fast: ValueError; exactly_one_statement: ValueError; exactly_one_fast: ValueError; has_unique_solution: ValueError; has_unique_solution_fast: ValueError; brute_exactly_one: KeyError; count_solutions: KeyError; printed_level2: KeyError; thesis_level2: KeyError
+
+== B. well-formed inputs must NOT be refused
+well-formed cases tried: 20072; refused or crashed: 1
+    ('huge base', 'has_unique_solution_fast', 'ValueError')
+numpy not installed; numpy integers not tried (isinstance(x, int) is False for them)
+
+== C. silent wrong answer on a malformed instance that check_instance lets through
+cell ('b', 1, 'x') + 1 = 3, base 10, k = 1: brute_force True | solve KeyError | solve_fast (False, None)

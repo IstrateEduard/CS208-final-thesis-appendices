@@ -1,0 +1,2 @@
+mode level1, level 1: {'n': 40000, 'yes': 28085, 'bad': 0, 'bad2': 0, 'fills': 28085, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 1725, 'bad_lit': 0, 'max_pieces': 13, 'widest': 1}
+mode level1: 40000 instances, time 6s

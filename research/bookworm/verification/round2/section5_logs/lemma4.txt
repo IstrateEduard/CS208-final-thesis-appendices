@@ -1,0 +1,8 @@
+  base 2 cumulative statements 12690 failures 0 0s
+  base 3 cumulative statements 46650 failures 0 0s
+  base 4 cumulative statements 99078 failures 0 1s
+  base 5 cumulative statements 161523 failures 0 2s
+  base 6 cumulative statements 236025 failures 0 4s
+  base 7 cumulative statements 315444 failures 0 6s
+Lemma 4 as stated: 315444 statements (bases 2..7, levels 1..4, ordinary and boundary columns), 0 failures
+Corollary (the sets R_i, column by column): 12000 random instances, levels 2..5, bases 2..11: 0 with a different set; largest R_i: 104

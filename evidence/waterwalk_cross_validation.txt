@@ -1,0 +1,11 @@
+A. validators: 13678 (board, loop) pairs on 400 random boards up to 4x4; 3732 accepted by this project's validator; disagreements: 0
+B. solvers on reduction boards (counts are capped at 5000):
+    grid  L  graphs  agree  differ  not finished   seconds
+   2x2    1       1      1       0             0   0.3
+   2x2    2       1      1       0             0   60.4
+   2x3    1       2      2       0             0   8.6
+   3x3    1      10     10       0             0   1552.8
+C. validators on the arm-length-3 reduction boards: 1094 loops examined, 51 accepted by both, disagreements: 0
+D. this project's validator on the engine's own test boards: 10 of 10 verdicts match the engine (1 board accepted, 9 rejected)
+
+RESULT: agreement everywhere tested

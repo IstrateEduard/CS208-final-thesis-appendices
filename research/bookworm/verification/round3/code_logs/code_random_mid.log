@@ -1,0 +1,5 @@
+mode mid, level 1: {'n': 5000, 'yes': 3648, 'bad': 0, 'bad2': 0, 'fills': 3648, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 13, 'widest': 1}
+mode mid, level 2: {'n': 5000, 'yes': 2722, 'bad': 0, 'bad2': 0, 'fills': 2722, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 13, 'widest': 6}
+mode mid, level 3: {'n': 5000, 'yes': 2192, 'bad': 0, 'bad2': 0, 'fills': 2192, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 25, 'widest': 20}
+mode mid, level 4: {'n': 5000, 'yes': 1921, 'bad': 0, 'bad2': 0, 'fills': 1921, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 29, 'widest': 37}
+mode mid: 20000 instances, time 116s

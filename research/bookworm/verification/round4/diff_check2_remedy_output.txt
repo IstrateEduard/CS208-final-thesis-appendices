@@ -1,0 +1,43 @@
+1. dead states (no counter equal to 1): [(0, 0), (0, 2), (2, 0), (2, 2)]
+   T_1(beta) maps dead states to dead states for all 81 conceivable behaviours: True; a dead state is accepting (q_0 = 1): False
+   classes of Q_1 under all 81 behaviours: 6: [[(0, 0), (0, 2), (2, 0), (2, 2)], [(0, 1)], [(1, 0)], [(1, 1)], [(1, 2)], [(2, 1)]]
+   base 2: 15 level-1 behaviours occur; dead set closed: True; classes of Q_1 under them: 6: [[(0, 0), (0, 2), (2, 0), (2, 2)], [(0, 1)], [(1, 0)], [(1, 1)], [(1, 2)], [(2, 1)]]
+   base 3: 18 level-1 behaviours occur; dead set closed: True; classes of Q_1 under them: 6: [[(0, 0), (0, 2), (2, 0), (2, 2)], [(0, 1)], [(1, 0)], [(1, 1)], [(1, 2)], [(2, 1)]]
+   base 4: 17 level-1 behaviours occur; dead set closed: True; classes of Q_1 under them: 6: [[(0, 0), (0, 2), (2, 0), (2, 2)], [(0, 1)], [(1, 0)], [(1, 1)], [(1, 2)], [(2, 1)]]
+2. merged solver against the definition
+   base 2, 1 column(s), level 2: all 256 instances (183 yes): wrong answers 0, wrong fillings 0
+   base 2, 1 column(s), level 3: all 625 instances (422 yes): wrong answers 0, wrong fillings 0
+   base 2, 1 column(s), level 4: all 1296 instances (788 yes): wrong answers 0, wrong fillings 0
+   base 3, 1 column(s), level 2: all 500 instances (325 yes): wrong answers 0, wrong fillings 0
+   base 3, 1 column(s), level 3: all 1080 instances (707 yes): wrong answers 0, wrong fillings 0
+   base 4, 1 column(s), level 2: all 864 instances (508 yes): wrong answers 0, wrong fillings 0
+   base 4, 1 column(s), level 3: all 1715 instances (1062 yes): wrong answers 0, wrong fillings 0
+   base 2, 2 column(s), level 2: all 16384 instances (10904 yes): wrong answers 0, wrong fillings 0
+   base 2, 2 column(s), level 3: all 78125 instances (45164 yes): wrong answers 0, wrong fillings 0
+   base 3, 2 column(s), level 2: all 62500 instances (34123 yes): wrong answers 0, wrong fillings 0
+   random, bases 2..4, 2 to 5 columns, level 2: 3000 instances (2095 yes): wrong answers 0, wrong fillings 0
+   random, bases 2..4, 2 to 5 columns, level 3: 3000 instances (1608 yes): wrong answers 0, wrong fillings 0
+   random, bases 2..4, 2 to 5 columns, level 4: 3000 instances (1413 yes): wrong answers 0, wrong fillings 0
+   random, bases 2..4, 2 to 5 columns, level 5: 3000 instances (1261 yes): wrong answers 0, wrong fillings 0
+   time 42s
+3. largest set R_i without / with the merge (family of state_growth.py, seed 7, three instances per size)
+   base 10    level 2,   125 columns: 6 -> 3 (0.00 s -> 0.00 s);  6 -> 3 (0.00 s -> 0.00 s);  6 -> 3 (0.00 s -> 0.00 s)
+   base 10    level 2,  1000 columns: 6 -> 3 (0.01 s -> 0.01 s);  6 -> 3 (0.01 s -> 0.01 s);  6 -> 3 (0.01 s -> 0.01 s)
+   base 10    level 3,   125 columns: 23 -> 6 (0.01 s -> 0.00 s);  25 -> 6 (0.01 s -> 0.00 s);  32 -> 6 (0.01 s -> 0.00 s)
+   base 10    level 3,  1000 columns: 32 -> 6 (0.04 s -> 0.02 s);  54 -> 6 (0.05 s -> 0.02 s);  54 -> 6 (0.04 s -> 0.02 s)
+   base 10    level 4,   125 columns: 180 -> 30 (0.05 s -> 0.01 s);  80 -> 30 (0.03 s -> 0.01 s);  11 -> 11 (0.01 s -> 0.01 s)
+   base 10    level 4,   250 columns: 120 -> 32 (0.07 s -> 0.02 s);  331 -> 32 (0.12 s -> 0.02 s);  156 -> 48 (0.08 s -> 0.02 s)
+   base 10    level 4,   500 columns: 768 -> 54 (0.30 s -> 0.04 s);  520 -> 54 (0.34 s -> 0.04 s);  1132 -> 54 (0.34 s -> 0.10 s)
+   base 10    level 4,  1000 columns: 625 -> 54 (0.67 s -> 0.07 s);  1210 -> 54 (0.66 s -> 0.07 s);  1772 -> 54 (2.00 s -> 0.07 s)
+   base 10    level 5,    60 columns: 55 -> 55 (0.01 s -> 0.01 s);  438 -> 129 (0.04 s -> 0.04 s);  79 -> 79 (0.02 s -> 0.02 s)
+   base 10    level 5,   125 columns: 907 -> 409 (0.31 s -> 0.12 s);  5951 -> 286 (2.83 s -> 0.10 s);  94 -> 94 (0.03 s -> 0.03 s)
+   base 10^18 level 2,   125 columns: 6 -> 3 (0.00 s -> 0.00 s);  6 -> 3 (0.00 s -> 0.00 s);  6 -> 3 (0.00 s -> 0.00 s)
+   base 10^18 level 2,  1000 columns: 6 -> 3 (0.02 s -> 0.02 s);  6 -> 3 (0.02 s -> 0.02 s);  6 -> 3 (0.02 s -> 0.02 s)
+   base 10^18 level 3,   125 columns: 48 -> 6 (0.01 s -> 0.01 s);  16 -> 9 (0.01 s -> 0.01 s);  18 -> 6 (0.01 s -> 0.01 s)
+   base 10^18 level 3,  1000 columns: 54 -> 6 (0.06 s -> 0.04 s);  54 -> 6 (0.06 s -> 0.04 s);  48 -> 6 (0.06 s -> 0.04 s)
+   base 10^18 level 4,   125 columns: 52 -> 24 (0.02 s -> 0.01 s);  63 -> 32 (0.02 s -> 0.01 s);  745 -> 32 (0.17 s -> 0.02 s)
+   base 10^18 level 4,   250 columns: 614 -> 54 (0.23 s -> 0.03 s);  163 -> 21 (0.06 s -> 0.02 s);  628 -> 54 (0.15 s -> 0.03 s)
+   base 10^18 level 4,   500 columns: 972 -> 54 (0.46 s -> 0.05 s);  785 -> 54 (0.22 s -> 0.05 s);  654 -> 38 (0.13 s -> 0.05 s)
+   base 10^18 level 4,  1000 columns: 608 -> 54 (0.54 s -> 0.09 s);  1314 -> 54 (0.86 s -> 0.09 s);  660 -> 54 (0.82 s -> 0.10 s)
+   base 10^18 level 5,    60 columns: 3143 -> 145 (0.92 s -> 0.03 s);  148 -> 148 (0.04 s -> 0.04 s);  145 -> 73 (0.02 s -> 0.01 s)
+   base 10^18 level 5,   125 columns: 1752 -> 143 (0.42 s -> 0.05 s);  511 -> 121 (0.13 s -> 0.05 s);  1692 -> 482 (0.69 s -> 0.17 s)

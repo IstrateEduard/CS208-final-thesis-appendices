@@ -1,0 +1,6 @@
+m =   1000: mine 0.004s (answer True), bookworm.fast 0.067s (answer True), time/m fast: 6.74e-05
+m =   2000: mine 0.012s (answer True), bookworm.fast 0.163s (answer True), time/m fast: 8.17e-05
+m =   4000: mine 0.024s (answer True), bookworm.fast 0.379s (answer True), time/m fast: 9.48e-05
+m =   8000: mine 0.046s (answer True), bookworm.fast 1.047s (answer True), time/m fast: 1.31e-04
+m =  16000: mine 0.100s (answer True), bookworm.fast 3.079s (answer True), time/m fast: 1.92e-04
+m =  32000: mine 0.164s (answer True), bookworm.fast 12.465s (answer True), time/m fast: 3.90e-04

@@ -1,0 +1,3 @@
+1. uniqueness test: 8000 instances (2267 unique), mismatches 0
+2a. S_j digit-free (mine) vs bookworm brute_exactly_one: 6000 instances (2417 true), mismatches 0
+2b. S_j, huge bases, mine vs bookworm.fast: 6000 instances (2129 true), mismatches 0

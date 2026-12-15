@@ -1,0 +1,8 @@
+  base 2 done; cumulative cases 34524 mismatches 0
+  base 3 done; cumulative cases 104670 mismatches 0
+  base 4 done; cumulative cases 229014 mismatches 0
+  base 5 done; cumulative cases 430020 mismatches 0
+  base 6 done; cumulative cases 734040 mismatches 0
+  base 7 done; cumulative cases 1171314 mismatches 0
+(a) Lemma 5: 1171314 cases, 0 mismatches
+python3 section5_test_abcd.py a  1.06s user 0.01s system 91% cpu 1.182 total

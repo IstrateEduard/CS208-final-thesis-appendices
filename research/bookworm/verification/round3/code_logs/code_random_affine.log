@@ -1,0 +1,4 @@
+mode affine, level 2: {'n': 3900, 'yes': 1531, 'bad': 0, 'bad2': 0, 'fills': 1531, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 13, 'widest': 6}
+mode affine, level 3: {'n': 4200, 'yes': 1289, 'bad': 0, 'bad2': 0, 'fills': 1289, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 25, 'widest': 19}
+mode affine, level 4: {'n': 3900, 'yes': 1069, 'bad': 0, 'bad2': 0, 'fills': 1069, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 29, 'widest': 19}
+mode affine: 12000 instances, time 99s

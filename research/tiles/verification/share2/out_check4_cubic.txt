@@ -1,0 +1,30 @@
+/Users/eduardistrate/.pyenv/versions/3.13.1/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+# group cubic: connected cubic graphs on 8 vertices found by sampling: 5 isomorphism classes
+cubic8#0                       n= 8 m=12 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.6s]
+cubic8#1                       n= 8 m=12 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.1s]
+cubic8#2                       n= 8 m=12 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic8#3                       n= 8 m=12 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.1s]
+cubic8#4                       n= 8 m=12 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.0s]
+# group cubic: connected cubic graphs on 10 vertices found by sampling: 19 isomorphism classes
+cubic10#0                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#1                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#2                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#3                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#4                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.6s]
+cubic10#5                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#6                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#7                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#8                      n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#9                      n=10 m=15 ham=False A=False B=False minodd=4    C=False same_inst=True OK  [0.5s]
+cubic10#10                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#11                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#12                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.1s]
+cubic10#13                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.3s]
+cubic10#14                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#15                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#16                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#17                     n=10 m=15 ham=True  A=True  B=True  minodd=0    C=True  same_inst=True OK  [0.2s]
+cubic10#18                     n=10 m=15 ham=False A=False B=False minodd=4    C=False same_inst=True OK  [1.3s]
+
+graphs: 24  non-Hamiltonian: 2  Hamiltonian: 22  disagreements: 0  time: 35.9s

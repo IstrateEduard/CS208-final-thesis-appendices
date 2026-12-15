@@ -1,0 +1,8 @@
+random generic instances: 500 solvable: 406 unsolvable: 94 -> tsolve4 (canon; prune 0,1,2) agrees with plain solver
+5 5 states plain 536071 canon only 530627 canon+prune2 15
+5 6 states plain 3968715 canon only 3896507 canon+prune2 15
+5 6 states plain 2730731 canon only 2704911 canon+prune2 287791
+5 6 states plain 2706167 canon only 2683791 canon+prune2 159495
+5 6 states plain 3083343 canon only 3069159 canon+prune2 436847
+5 7 states plain 20439355 canon only 20115799 canon+prune2 839041
+I(G), all graphs n<=5: 51 agree

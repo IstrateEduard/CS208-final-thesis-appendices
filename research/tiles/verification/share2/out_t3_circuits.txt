@@ -1,0 +1,9 @@
+K3       n= 3 remaining pairs=  72  random circuits replayed= 3000 distinct= 3000 all accepted, deleted==label;  control (no lap first): 599/600 rejected;  referee disagreements=0  [1s]
+C4       n= 4 remaining pairs=  96  random circuits replayed= 1500 distinct= 1500 all accepted, deleted==label;  control (no lap first): 300/300 rejected;  referee disagreements=0  [2s]
+K4       n= 4 remaining pairs=  96  random circuits replayed= 2000 distinct= 2000 all accepted, deleted==label;  control (no lap first): 400/400 rejected;  referee disagreements=0  [3s]
+K4-e     n= 4 remaining pairs=  96  random circuits replayed= 1000 distinct= 1000 all accepted, deleted==label;  control (no lap first): 200/200 rejected;  referee disagreements=0  [4s]
+prism    n= 6 remaining pairs= 144  random circuits replayed= 1500 distinct= 1500 all accepted, deleted==label;  control (no lap first): 300/300 rejected;  referee disagreements=0  [6s]
+K3,3     n= 6 remaining pairs= 144  random circuits replayed= 1500 distinct= 1500 all accepted, deleted==label;  control (no lap first): 300/300 rejected;  referee disagreements=0  [7s]
+cube     n= 8 remaining pairs= 192  random circuits replayed=  600 distinct=  600 all accepted, deleted==label;  control (no lap first): 120/120 rejected;  referee disagreements=0  [8s]
+heawood  n=14 remaining pairs= 336  random circuits replayed=  200 distinct=  200 all accepted, deleted==label;  control (no lap first): 40/40 rejected;  referee disagreements=0  [9s]
+total random circuits accepted: 11300

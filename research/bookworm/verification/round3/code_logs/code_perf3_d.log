@@ -1,0 +1,16 @@
+(d) dense huge-base instances (base 10^18): largest R_i and time, by level and number of columns
+  level 3,   12 columns:  40 instances, largest R_i     20, mean      0.81 ms, max      1.56 ms, mean per column      67.5 us
+  level 3,   25 columns:  40 instances, largest R_i     13, mean      1.49 ms, max      2.39 ms, mean per column      59.4 us
+  level 3,   50 columns:  40 instances, largest R_i     21, mean      3.01 ms, max      4.95 ms, mean per column      60.2 us
+  level 3,  100 columns:  40 instances, largest R_i     13, mean      5.57 ms, max      9.20 ms, mean per column      55.7 us
+  level 3,  200 columns:  40 instances, largest R_i     36, mean      9.07 ms, max     15.26 ms, mean per column      45.3 us
+  level 4,   12 columns:  40 instances, largest R_i     54, mean      1.74 ms, max      5.97 ms, mean per column     145.2 us
+  level 4,   25 columns:  40 instances, largest R_i     55, mean      3.08 ms, max      7.92 ms, mean per column     123.1 us
+  level 4,   50 columns:  40 instances, largest R_i     30, mean      5.72 ms, max     10.38 ms, mean per column     114.3 us
+  level 4,  100 columns:  40 instances, largest R_i     26, mean      9.26 ms, max     17.61 ms, mean per column      92.6 us
+  level 4,  200 columns:  40 instances, largest R_i     27, mean     17.97 ms, max     23.82 ms, mean per column      89.9 us
+  level 5,   12 columns:  40 instances, largest R_i    152, mean      3.45 ms, max     32.35 ms, mean per column     287.3 us
+  level 5,   25 columns:  40 instances, largest R_i     31, mean      4.75 ms, max     13.73 ms, mean per column     190.0 us
+  level 5,   50 columns:  40 instances, largest R_i     69, mean     10.76 ms, max     40.43 ms, mean per column     215.2 us
+  level 5,  100 columns:  40 instances, largest R_i     94, mean     16.87 ms, max     34.80 ms, mean per column     168.7 us
+  level 5,  200 columns:  40 instances, largest R_i     54, mean     32.32 ms, max     52.18 ms, mean per column     161.6 us

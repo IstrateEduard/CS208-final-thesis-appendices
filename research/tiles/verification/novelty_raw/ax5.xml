@@ -1,0 +1,629 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ps0wyXQJH43FmljXLrlFRUvJ5fg</id>
+  <title>arXiv Query: search_query=ti:Tiles AND (abs:NP-complete OR abs:NP-hard)&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-11-18T23:28:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:Tiles+AND+(abs:NP-complete+OR+abs:NP-hard)&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>28</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.10270v1</id>
+    <title>HiFIVE: High-Fidelity Vector-Tile Reduction for Interactive Map Exploration</title>
+    <updated>2026-03-10T23:00:37Z</updated>
+    <link href="https://arxiv.org/abs/2603.10270v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.10270v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interactive visualization is a common tool for exploring large open-data repositories, where users quickly explore datasets across diverse domains. When it comes to large-scale spatial data, many existing tools rely on server-side rendering to produce small images that can be viewed at the client-side. However, most users prefer client-side rendering that allows quick styling of the data for better visualization experience. This paper presents HiFIVE, a data-management framework for scalable, high-fidelity client-side geospatial visualization. We formalize the visualization-aware tile reduction problem, which captures the trade-off between tile-size and visualization distortion, and prove its NP-hardness. HiFIVE introduces a two-stage solution combining triage and sparsification to selectively prune records, attributes, and values based on information-theoretic and spatial criteria. Experiments demonstrate substantial tile-size reductions while preserving visual fidelity and interactive performance at terabyte scale.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-10T23:00:37Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Tarlan Bahadori</name>
+    </author>
+    <author>
+      <name>Ahmed Eldawy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.06367v1</id>
+    <title>Recognizing Subgraphs of Regular Tilings</title>
+    <updated>2026-03-06T15:20:04Z</updated>
+    <link href="https://arxiv.org/abs/2603.06367v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.06367v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For $p,q\ge2$ the $\{p,q\}$-tiling graph is the (finite or infinite) planar graph $T_{p,q}$ where all faces are cycles of length $p$ and all vertices have degree $q$. We give algorithms for the problem of recognizing (induced) subgraphs of these graphs, as follows.
+  - For $1/p+1/q&gt;1/2$, these graphs correspond to regular tilings of the sphere. These graphs are finite, thus recognizing their (induced) subgraphs can be done in constant time.
+  - For $1/p+1/q=1/2$, these graphs correspond to regular tilings of the Euclidean plane. For the Euclidean square grid $T_{4,4}$ Bhatt and Cosmadakis (IPL'87) showed that recognizing subgraphs is NP-hard, even if the input graph is a tree. We show that a simple divide-and conquer algorithm achieves a subexponential running time in all Euclidean tilings, and we observe that there is an almost matching lower bound in $T_{4,4}$ under the Exponential Time Hypothesis via known reductions.
+  - For $1/p+1/q&lt;1/2$, these graphs correspond to regular tilings of the hyperbolic plane. As our main contribution, we show that deciding if an $n$-vertex graph is isomorphic to a subgraph of the tiling $T_{p,q}$ can be done in quasi-polynomial ($n^{O(\log n)}$) time for any fixed $q$.
+  Our results for the hyperbolic case show that it has significantly lower complexity than the Euclidean variant, and it is unlikely to be NP-hard. The Euclidean results also suggest that the problem can be maximally hard even if the graph in question is a tree. Consequently, the known treewidth bounds for subgraphs of hyperbolic tilings do not lead to an efficient algorithm by themselves. Instead, we use convex hulls within the tiling graph, which have several desirable properties in hyperbolic tilings. Our key technical insight is that planar subgraph isomorphism can be computed via a dynamic program that builds a sphere cut decomposition of a solution subgraph's convex hull.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-06T15:20:04Z</published>
+    <arxiv:comment>24 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Eliel Ingervo</name>
+    </author>
+    <author>
+      <name>Sándor Kisfaludi-Bak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03488v1</id>
+    <title>Planar Graph Orientation Frameworks, Applied to KPlumber and Polyomino Tiling</title>
+    <updated>2026-03-03T20:03:52Z</updated>
+    <link href="https://arxiv.org/abs/2603.03488v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03488v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a graph, when can we orient the edges to satisfy local constraints at the vertices, where each vertex specifies which local orientations of its incident edges are allowed? This family of graph orientation problems is a special kind of SAT problem, where each variable (edge orientation) appears in exactly two clauses (vertex constraints) -- once positively and once negatively. We analyze the complexity of many natural vertex types (patterns of allowed vertex neighborhoods), most notably all sets of symmetric vertex types which depend on only the number of incoming edges. In many scenarios, including Planar and Non-Planar Symmetric Graph Orientation with constants, we give a full dichotomy characterizing P vs. NP-complete problem classes. We apply our results to obtain new polynomial-time algorithms, resolving a 20-year-old open problem about KPlumber; to simplify existing NP-hardness proofs for tiling with trominoes; and to prove new NP-completeness results for tiling with tetrominoes.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T20:03:52Z</published>
+    <arxiv:comment>33 pages, 27 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name> MIT Hardness Group</name>
+    </author>
+    <author>
+      <name>Zachary Abel</name>
+    </author>
+    <author>
+      <name>Erik D. Demaine</name>
+    </author>
+    <author>
+      <name>Jenny Diomidova</name>
+    </author>
+    <author>
+      <name>Jeffery Li</name>
+    </author>
+    <author>
+      <name>Zixiang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.18968v1</id>
+    <title>Detecting the finer structure of the P vs NP problem with statistical mechanics: the case of the Wang tiling problem</title>
+    <updated>2026-01-26T21:10:06Z</updated>
+    <link href="https://arxiv.org/abs/2601.18968v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.18968v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the idea that the P vs NP problem can have a finer structure. Given the NP complete problem of interest, the configurations space of the problem can be divided in (at least) two regions. In one region, polynomial algorithms to solve the NP complete problem of interest are available (and we discuss one possible realization inspire by the games of chess and go). In the second region the problem to find polynomial time algorithms is very similar to the problem to find polynomial time algorithms to determine the asymptotic behavior of discrete dynamical systems in the chaotic regime. We cannot exclude the existence of a third region which separates the first two: this region would have the characteristics of the edge of chaos. We focuss on the Wang tiling problem of an N X N square (with N large): here a Wang tiles set Gamma is an alphabet. We construct a statistical-physics inspired heuristic which allows to define good alphabets as the ones with a good thermodynamical behavior. For (a suitable subclass of) good alphabets we construct an algortihm which, in polynomial time, determines how to tile the N x N square. On the other hand, for bad alphabets, we observe a chaotic behavior. The Cook-Levin theorem advocate a similar pattern for all the NP-complete problems.</summary>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-26T21:10:06Z</published>
+    <arxiv:comment>21 pages, 13 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.stat-mech"/>
+    <author>
+      <name>Fabrizio Canfora</name>
+    </author>
+    <author>
+      <name>Marco Cedeno</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.09299v2</id>
+    <title>Efficient Reconfiguration of Tile Arrangements by a Single Active Robot</title>
+    <updated>2025-06-27T11:02:32Z</updated>
+    <link href="https://arxiv.org/abs/2502.09299v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.09299v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of reconfiguring a two-dimensional connected grid arrangement of passive building blocks from a start configuration to a goal configuration, using a single active robot that can move on the tiles, remove individual tiles from a given location and physically move them to a new position by walking on the remaining configuration. The objective is to determine a schedule that minimizes the overall makespan, while keeping the tile configuration connected.
+  We provide both negative and positive results. (1) We generalize the problem by introducing weighted movement costs, which can vary depending on whether tiles are carried or not, and prove that this variant is NP-hard. (2) We give a polynomial-time constant-factor approximation algorithm for the case of disjoint start and target bounding boxes, which additionally yields optimal carry distance for 2-scaled instances.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-13T13:13:44Z</published>
+    <arxiv:comment>19 pages, 15 figures, to appear in the proceedings of the 37th Canadian Conference on Computational Geometry (CCCG 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Aaron T. Becker</name>
+    </author>
+    <author>
+      <name>Sándor P. Fekete</name>
+    </author>
+    <author>
+      <name>Jonas Friemel</name>
+    </author>
+    <author>
+      <name>Ramin Kosfeld</name>
+    </author>
+    <author>
+      <name>Peter Kramer</name>
+    </author>
+    <author>
+      <name>Harm Kube</name>
+    </author>
+    <author>
+      <name>Christian Rieck</name>
+    </author>
+    <author>
+      <name>Christian Scheffer</name>
+    </author>
+    <author>
+      <name>Arne Schmidt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.10480v1</id>
+    <title>The sliding tile puzzle, roots to polynomials, and $\textbf{P}$ vs. $\textbf{NP}$ complexity</title>
+    <updated>2025-01-17T00:11:48Z</updated>
+    <link href="https://arxiv.org/abs/2501.10480v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.10480v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work explores the relationship between solution space and time complexity in the context of the $\textbf{P}$ vs. $\textbf{NP}$ problem, particularly through the lens of the sliding tile puzzle and root finding algorithms. We focus on the trade-off between finding a solution and verifying it, highlighting how understanding the structure of the solution space can inform the complexity of these problems. By examining the relationship between the number of possible configurations and the time complexity required to traverse this space we demonstrate that the minimal time to verify a solution is often smaller than the time required to discover it. Our results suggest that the efficiency of solving $\textbf{NP}$-complete problems is not only determined by the ability to find solutions but also by how effectively we can navigate and characterize the solution space. This study contributes to the ongoing discourse on computational complexity, particularly in understanding the interplay between solution space size, algorithm design, and the inherent challenges of finding versus verifying solutions.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-17T00:11:48Z</published>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Roy Burson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.01017v2</id>
+    <title>NP-completeness of Tiling Finite Simply Connected Regions with a Fixed Set of Wang Tiles</title>
+    <updated>2024-09-18T00:27:31Z</updated>
+    <link href="https://arxiv.org/abs/2405.01017v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.01017v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The computational complexity of tiling finite simply connected regions with a fixed set of tiles is studied in this paper. We show that the problem of tiling simply connected regions with a fixed set of $23$ Wang tiles is NP-complete. As a consequence, the problem of tiling simply connected regions with a fixed set of $111$ rectangles is NP-complete. Our results improve that of Igor Pak and Jed Yang by using fewer numbers of tiles. Notably in the case of Wang tiles, the number has decreased by more than one third from $35$ to $23$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-02T05:38:57Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Chao Yang</name>
+    </author>
+    <author>
+      <name>Zhujun Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.10887v1</id>
+    <title>On Computing Makespan-Optimal Solutions for Generalized Sliding-Tile Puzzles</title>
+    <updated>2023-12-18T02:24:07Z</updated>
+    <link href="https://arxiv.org/abs/2312.10887v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.10887v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the $15$-puzzle game, $15$ labeled square tiles are reconfigured on a $4\times 4$ board through an escort, wherein each (time) step, a single tile neighboring it may slide into it, leaving the space previously occupied by the tile as the new escort. We study a generalized sliding-tile puzzle (GSTP) in which (1) there are $1+$ escorts and (2) multiple tiles can move synchronously in a single time step. Compared with popular discrete multi-agent/robot motion models, GSTP provides a more accurate model for a broad array of high-utility applications, including warehouse automation and autonomous garage parking, but is less studied due to the more involved tile interactions. In this work, we analyze optimal GSTP solution structures, establishing that computing makespan-optimal solutions for GSTP is NP-complete and developing polynomial time algorithms yielding makespans approximating the minimum with expected/high probability constant factors, assuming randomized start and goal configurations.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-18T02:24:07Z</published>
+    <arxiv:comment>To appear in AAAI 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Marcus Gozon</name>
+    </author>
+    <author>
+      <name>Jingjin Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.01940v4</id>
+    <title>Hamiltonian Cycles on Ammann-Beenker Tilings</title>
+    <updated>2024-06-30T10:56:35Z</updated>
+    <link href="https://arxiv.org/abs/2302.01940v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.01940v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a simple algorithm for constructing Hamiltonian graph cycles (visiting every vertex exactly once) on a set of arbitrarily large finite subgraphs of aperiodic two-dimensional Ammann-Beenker (AB) tilings. Using this result, and the discrete scale symmetry of AB tilings, we find exact solutions to a range of other problems which lie in the complexity class NP-complete for general graphs. These include the equal-weight traveling salesperson problem, providing, for example, the most efficient route a scanning tunneling microscope tip could take to image the atoms of physical quasicrystals with AB symmetries; the longest path problem, whose solution demonstrates that collections of flexible molecules of any length can adsorb onto AB quasicrystal surfaces at density one, with possible applications to catalysis; and the three-coloring problem, giving ground states for the $q$-state Potts model ($q \ge 3$) of magnetic interactions defined on the planar dual to AB, which may provide useful models for protein folding.</summary>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-03T19:00:01Z</published>
+    <arxiv:comment>25 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.stat-mech"/>
+    <author>
+      <name>Shobhna Singh</name>
+    </author>
+    <author>
+      <name>Jerome Lloyd</name>
+    </author>
+    <author>
+      <name>Felix Flicker</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevX.14.031005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevX.14.031005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.02380v1</id>
+    <title>Complexity of the emptiness problem for graph-walking automata and for tilings with star subgraphs</title>
+    <updated>2022-12-05T16:00:44Z</updated>
+    <link href="https://arxiv.org/abs/2212.02380v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.02380v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proves the decidability of the emptiness problem for two models which recognize graphs: graph-walking automata, and tilings of graphs by star subgraphs (star automata). Furthermore, it is proved that the non-emptiness problem for graph-walking automata (that is, whether a given automaton accepts at least one graph) is NEXP-complete. For star automata, which generalize nondeterministic tree automata to the case of graphs, it is proved that their non-emptiness problem is NP-complete.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-05T16:00:44Z</published>
+    <arxiv:comment>29 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.FL"/>
+    <author>
+      <name>Olga Martynova</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.00035v1</id>
+    <title>Computational complexity and pragmatic solutions for flexible tile based DNA self-assembly</title>
+    <updated>2021-07-30T18:35:03Z</updated>
+    <link href="https://arxiv.org/abs/2108.00035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.00035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Branched junction molecule assembly of DNA nanostructures, pioneered by Seeman's laboratory in the 1980s, has become increasingly sophisticated, as have the assembly targets. A critical design step is finding minimal sets of branched junction molecules that will self-assemble into target structures without unwanted substructures forming. We use graph theory, which is a natural design tool for self-assembling DNA complexes, to address this problem. After determining that finding optimal design strategies for this method is generally NP-complete, we provide pragmatic solutions in the form of programs for special settings and provably optimal solutions for natural assembly targets such as platonic solids, regular lattices, and nanotubes. These examples also illustrate the range of design challenges.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-30T18:35:03Z</published>
+    <arxiv:comment>41 pages, 30 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Leyda Almodóvar</name>
+    </author>
+    <author>
+      <name>Jo Ellis-Monaghan</name>
+    </author>
+    <author>
+      <name>Amanda Harsy</name>
+    </author>
+    <author>
+      <name>Cory Johnson</name>
+    </author>
+    <author>
+      <name>Jessica Sorrells</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.10983v2</id>
+    <title>Tiling with Squares and Packing Dominos in Polynomial Time</title>
+    <updated>2021-08-09T10:20:52Z</updated>
+    <link href="https://arxiv.org/abs/2011.10983v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.10983v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A polyomino is a polygonal region with axis parallel edges and corners of integral coordinates, which may have holes. In this paper, we consider planar tiling and packing problems with polyomino pieces and a polyomino container $P$. We give two polynomial time algorithms, one for deciding if $P$ can be tiled with $k\times k$ squares for any fixed $k$ which can be part of the input (that is, deciding if $P$ is the union of a set of non-overlapping $k\times k$ squares) and one for packing $P$ with a maximum number of non-overlapping and axis-parallel $2\times 1$ dominos, allowing rotations by $90^\circ$. As packing is more general than tiling, the latter algorithm can also be used to decide if $P$ can be tiled by $2\times 1$ dominos.
+  These are classical problems with important applications in VLSI design, and the related problem of finding a maximum packing of $2\times 2$ squares is known to be NP-Hard [J. Algorithms 1990]. For our three problems there are known pseudo-polynomial time algorithms, that is, algorithms with running times polynomial in the area of $P$. However, the standard, compact way to represent a polygon is by listing the coordinates of the corners in binary. We use this representation, and thus present the first polynomial time algorithms for the problems. Concretely, we give a simple $O(n\log n)$ algorithm for tiling with squares, and a more involved $O(n^3\,\text{polylog}\, n)$ algorithm for packing and tiling with dominos, where $n$ is the number of corners of $P$.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-22T10:57:30Z</published>
+    <arxiv:comment>Compared to the first version, running times for domino packing have been improved and a simpler algorithm has been described</arxiv:comment>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Anders Aamand</name>
+    </author>
+    <author>
+      <name>Mikkel Abrahamsen</name>
+    </author>
+    <author>
+      <name>Thomas D. Ahle</name>
+    </author>
+    <author>
+      <name>Peter M. R. Rasmussen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.04640v4</id>
+    <title>Hard and Easy Instances of L-Tromino Tilings</title>
+    <updated>2020-02-24T17:17:50Z</updated>
+    <link href="https://arxiv.org/abs/1710.04640v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.04640v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study tilings of regions in the square lattice with L-shaped trominoes. Deciding the existence of a tiling with L-trominoes for an arbitrary region in general is NP-complete, nonetheless, we identify restrictions to the problem where it either remains NP-complete or has a polynomial time algorithm. First, we characterize the possibility of when an Aztec rectangle and an Aztec diamond has an L-tromino tiling. Then, we study tilings of arbitrary regions where only $180^\circ$ rotations of L-trominoes are available. For this particular case we show that deciding the existence of a tiling remains NP-complete; yet, if a region does not contains certain so-called "forbidden polyominoes" as sub-regions, then there exists a polynomial time algorithm for deciding a tiling.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-12T17:52:22Z</published>
+    <arxiv:comment>Full extended version of LNCS 11355:82-95 (WALCOM 2019)</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <arxiv:journal_ref>Theoretical Computer Science 2020</arxiv:journal_ref>
+    <author>
+      <name>Javier T. Akagi</name>
+    </author>
+    <author>
+      <name>Carlos F. Gaona</name>
+    </author>
+    <author>
+      <name>Fabricio Mendoza</name>
+    </author>
+    <author>
+      <name>Manjil P. Saikia</name>
+    </author>
+    <author>
+      <name>Marcos Villagra</name>
+    </author>
+    <arxiv:doi>10.1016/j.tcs.2020.02.025</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.tcs.2020.02.025" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.04598v1</id>
+    <title>Verification in Staged Tile Self-Assembly</title>
+    <updated>2017-03-14T17:22:19Z</updated>
+    <link href="https://arxiv.org/abs/1703.04598v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.04598v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the unique assembly and unique shape verification problems, benchmark measures of self-assembly model power, are $\mathrm{coNP}^{\mathrm{NP}}$-hard and contained in $\mathrm{PSPACE}$ (and in $\mathrmΠ^\mathrm{P}_{2s}$ for staged systems with $s$ stages). En route, we prove that unique shape verification problem in the 2HAM is $\mathrm{coNP}^{\mathrm{NP}}$-complete.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-14T17:22:19Z</published>
+    <arxiv:comment>An abstract version will appear in the proceedings of UCNC 2017</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Robert Schweller</name>
+    </author>
+    <author>
+      <name>Andrew Winslow</name>
+    </author>
+    <author>
+      <name>Tim Wylie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.01475v1</id>
+    <title>4/3 Rectangle Tiling lower bound</title>
+    <updated>2017-03-04T15:14:06Z</updated>
+    <link href="https://arxiv.org/abs/1703.01475v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.01475v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem that we consider is the following: given an $n \times n$ array $A$ of positive numbers, find a tiling using at most $p$ rectangles (which means that each array element must be covered by some rectangle and no two rectangles must overlap) that minimizes the maximum weight of any rectangle (the weight of a rectangle is the sum of elements which are covered by it). We prove that it is NP-hard to approximate this problem to within a factor of \textbf{1$\frac{1}{3}$} (the previous best result was $1\frac{1}{4}$).</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-04T15:14:06Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Grzegorz Głuch</name>
+    </author>
+    <author>
+      <name>Krzysztof Loryś</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.07190v2</id>
+    <title>The Complexity of Fixed-Height Patterned Tile Self-Assembly</title>
+    <updated>2017-03-29T18:15:54Z</updated>
+    <link href="https://arxiv.org/abs/1604.07190v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.07190v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We characterize the complexity of the PATS problem for patterns of fixed height and color count in variants of the model where seed glues are either chosen or fixed and identical (so-called non-uniform and uniform variants). We prove that both variants are NP-complete for patterns of height 2 or more and admit O(n)-time algorithms for patterns of height 1. We also prove that if the height and number of colors in the pattern is fixed, the non-uniform variant admits a O(n)-time algorithm while the uniform variant remains NP-complete. The NP-completeness results use a new reduction from a constrained version of a problem on finite state transducers.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-25T09:57:52Z</published>
+    <arxiv:comment>An abstract version appears in the proceedings of CIAA 2016</arxiv:comment>
+    <arxiv:primary_category term="cs.FL"/>
+    <author>
+      <name>Shinnosuke Seki</name>
+    </author>
+    <author>
+      <name>Andrew Winslow</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.05784v3</id>
+    <title>On Subtilings of Polyomino Tilings</title>
+    <updated>2016-06-17T09:31:46Z</updated>
+    <link href="https://arxiv.org/abs/1602.05784v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.05784v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a problem concerning tilings of rectangular regions by a finite library of polyominoes. We specifically look at rectangular regions of dimension $n\times m$ and ask whether or not a tiling of this region can be rearranged so that tiling of the $n\times m$ rectangle can be realized as a tiling of an $n\times m'$ rectangle and an $n\times m"$ rectangle, $m=m'+m"$. We call this a subtiling. We show that the associated decision problem is $\mathsf{NP}$-complete when restricted to rectangular polyominoes. We also show that for certain finite libraries of polyominoes, if $m$ is sufficiently large, a subtiling always exists and give bounds.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-18T13:02:10Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jacob Turner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1412.7219v1</id>
+    <title>Search Methods for Tile Sets in Patterned DNA Self-Assembly</title>
+    <updated>2014-12-23T00:13:26Z</updated>
+    <link href="https://arxiv.org/abs/1412.7219v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1412.7219v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Pattern self-Assembly Tile set Synthesis (PATS) problem, which arises in the theory of structured DNA self-assembly, is to determine a set of coloured tiles that, starting from a bordering seed structure, self-assembles to a given rectangular colour pattern. The task of finding minimum-size tile sets is known to be NP-hard. We explore several complete and incomplete search techniques for finding minimal, or at least small, tile sets and also assess the reliability of the solutions obtained according to the kinetic Tile Assembly Model.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-12-23T00:13:26Z</published>
+    <arxiv:comment>1 + 36 pages, 18 figures. arXiv admin note: text overlap with arXiv:0911.2924</arxiv:comment>
+    <arxiv:primary_category term="cs.ET"/>
+    <arxiv:journal_ref>J. Comput. Syst. Sci. 80 (2014) 297-319</arxiv:journal_ref>
+    <author>
+      <name>Mika Göös</name>
+    </author>
+    <author>
+      <name>Tuomo Lempiäinen</name>
+    </author>
+    <author>
+      <name>Eugen Czeizler</name>
+    </author>
+    <author>
+      <name>Pekka Orponen</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcss.2013.08.003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcss.2013.08.003" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.1619v1</id>
+    <title>A manually-checkable proof for the NP-hardness of 11-color pattern self-assembly tile set synthesis</title>
+    <updated>2014-09-04T21:29:02Z</updated>
+    <link href="https://arxiv.org/abs/1409.1619v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.1619v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Patterned self-assembly tile set synthesis (PATS) aims at finding a minimum tile set to uniquely self-assemble a given rectangular (color) pattern. For k &gt;= 1, k-PATS is a variant of PATS that restricts input patterns to those with at most $k$ colors. A computer-assisted proof has been recently proposed for 2-PATS by Kari et al. [arXiv:1404.0967 (2014)]. In contrast, the best known manually-checkable proof is for the NP-hardness of 29-PATS by Johnsen, Kao, and Seki [ISAAC 2013, LNCS 8283, pp.~699-710]. We propose a manually-checkable proof for the NP-hardness of 11-PATS.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-04T21:29:02Z</published>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Aleck Johnsen</name>
+    </author>
+    <author>
+      <name>Ming-Yang Kao</name>
+    </author>
+    <author>
+      <name>Shinnosuke Seki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.2962v1</id>
+    <title>Computing Minimum Tile Sets to Self-Assemble Colors Patterns</title>
+    <updated>2014-04-10T22:48:39Z</updated>
+    <link href="https://arxiv.org/abs/1404.2962v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.2962v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Patterned self-assembly tile set synthesis (PATS) aims at finding a minimum tile set to uniquely self-assemble a given rectangular color pattern. For $k \ge 1$, $k$-PATS is a variant of PATS that restricts input patterns to those with at most $k$ colors. We prove the {\bf NP}-hardness of 29-PATS, where the best known is that of 60-PATS.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-10T22:48:39Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <arxiv:journal_ref>Proceedings from the 24th International Symposium on Agorithms and Computation, ISAAC 2013, Hong Kong, China. Springer-Verlag Berlin Heidelberg. 699-710</arxiv:journal_ref>
+    <author>
+      <name>Aleck C. Johnsen</name>
+    </author>
+    <author>
+      <name>Ming-Yang Kao</name>
+    </author>
+    <author>
+      <name>Shinnosuke Seki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.0967v1</id>
+    <title>Binary pattern tile set synthesis is NP-hard</title>
+    <updated>2014-04-03T15:26:13Z</updated>
+    <link href="https://arxiv.org/abs/1404.0967v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.0967v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the field of algorithmic self-assembly, a long-standing unproven conjecture has been that of the NP-hardness of binary pattern tile set synthesis (2-PATS). The $k$-PATS problem is that of designing a tile assembly system with the smallest number of tile types which will self-assemble an input pattern of $k$ colors. Of both theoretical and practical significance, $k$-PATS has been studied in a series of papers which have shown $k$-PATS to be NP-hard for $k = 60$, $k = 29$, and then $k = 11$. In this paper, we close the fundamental conjecture that 2-PATS is NP-hard, concluding this line of study.
+  While most of our proof relies on standard mathematical proof techniques, one crucial lemma makes use of a computer-assisted proof, which is a relatively novel but increasingly utilized paradigm for deriving proofs for complex mathematical problems. This tool is especially powerful for attacking combinatorial problems, as exemplified by the proof of the four color theorem by Appel and Haken (simplified later by Robertson, Sanders, Seymour, and Thomas) or the recent important advance on the Erdős discrepancy problem by Konev and Lisitsa using computer programs. We utilize a massively parallel algorithm and thus turn an otherwise intractable portion of our proof into a program which requires approximately a year of computation time, bringing the use of computer-assisted proofs to a new scale. We fully detail the algorithm employed by our code, and make the code freely available online.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-03T15:26:13Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Lila Kari</name>
+    </author>
+    <author>
+      <name>Steffen Kopecki</name>
+    </author>
+    <author>
+      <name>Pierre-Étienne Meunier</name>
+    </author>
+    <author>
+      <name>Matthew J. Patitz</name>
+    </author>
+    <author>
+      <name>Shinnosuke Seki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1305.2796v1</id>
+    <title>Tiling simply connected regions with rectangles</title>
+    <updated>2013-05-13T14:47:57Z</updated>
+    <link href="https://arxiv.org/abs/1305.2796v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1305.2796v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In [BNRR], it was shown that tiling of general regions with two rectangles is NP-complete, except for a few trivial special cases. In a different direction, Rémila showed that for simply connected regions by two rectangles, the tileability can be solved in quadratic time (in the area). We prove that there is a finite set of at most 10^6 rectangles for which the tileability problem of simply connected regions is NP-complete, closing the gap between positive and negative results in the field. We also prove that counting such rectangular tilings is #P-complete, a first result of this kind.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-05-13T14:47:57Z</published>
+    <arxiv:comment>18 pages, 13 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Jed Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1305.2154v1</id>
+    <title>The complexity of generalized domino tilings</title>
+    <updated>2013-05-09T17:31:11Z</updated>
+    <link href="https://arxiv.org/abs/1305.2154v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1305.2154v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tiling planar regions with dominoes is a classical problem in which the decision and counting problems are polynomial. We prove a variety of hardness results (both NP- and #P-completeness) for different generalizations of dominoes in three and higher dimensions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-05-09T17:31:11Z</published>
+    <arxiv:comment>17 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Igor Pak</name>
+    </author>
+    <author>
+      <name>Jed Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.4949v1</id>
+    <title>On the behavior of tile assembly system at high temperatures</title>
+    <updated>2012-11-21T07:28:42Z</updated>
+    <link href="https://arxiv.org/abs/1211.4949v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.4949v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Behaviors of Winfree's tile assembly systems (TASs) at high temperatures are investigated in combination with integer programming of a specific form called threshold programming. First, we propose a way to build bridges from the Boolean satisfiability problem (SAT) to threshold programming, and further to TAS's behavior, in order to prove the NP-hardness of optimizing temperatures of TASs that behave in a way given as input. These bridges will take us further to two important results on the behavior of TASs at high temperatures. The first says that arbitrarily high temperatures are required to assemble some shape by a TAS of "reasonable" size. The second is that for any temperature at least 4 given as a parameter, it is NP-hard to find the minimum size TAS that self-assembles a given shape and works at the given temperature or below.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-21T07:28:42Z</published>
+    <arxiv:comment>This paper is an extended version of the following paper: S. Seki and Y. Okuno. On the behavior of tile assembly system at high temperatures. In CiE 2012: How the World Computes - Turing Centenary Conference and 8th Conference on Computability in Europe, LNCS 7318, pages 549-559, Springer, 2012</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Shinnosuke Seki</name>
+    </author>
+    <author>
+      <name>Yasushi Okuno</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1012.0672v1</id>
+    <title>Tiling-Recognizable Two-Dimensional Languages: From Non-Determinism to Determinism through Unambiguity</title>
+    <updated>2010-12-03T09:31:13Z</updated>
+    <link href="https://arxiv.org/abs/1012.0672v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1012.0672v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tiling recognizable two-dimensional languages, also known as REC, generalize recognizable string languages to two dimensions and share with them several theoretical properties. Nevertheless REC is not closed under complementation and the membership problem is NP-complete. This implies that this family REC is intrinsically non-deterministic. The natural and immediate definition of unambiguity corresponds to a family UREC of languages that is strictly contained in REC. On the other hand this definition of unambiguity leads to an undecidability result and therefore it cannot correspond to any deterministic notion. We introduce the notion of line-unambiguous tiling recognizable languages and prove that it corresponds or somehow naturally introduces different notions of determin- ism that define a hierarchy inside REC.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-12-03T09:31:13Z</published>
+    <arxiv:comment>Journées Automates Cellulaires 2010, Turku : Finland (2010)</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <author>
+      <name>Dora Giammarresi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0911.2567v2</id>
+    <title>Tile Packing Tomography is NP-hard</title>
+    <updated>2010-12-21T09:43:49Z</updated>
+    <link href="https://arxiv.org/abs/0911.2567v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0911.2567v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Discrete tomography deals with reconstructing finite spatial objects from lower dimensional projections and has applications for example in timetable design. In this paper we consider the problem of reconstructing a tile packing from its row and column projections. It consists of disjoint copies of a fixed tile, all contained in some rectangular grid. The projections tell how many cells are covered by a tile in each row and column. How difficult is it to construct a tile packing satisfying given projections? It was known to be solvable by a greedy algorithm for bars (tiles of width or height 1), and NP-hardness results were known for some specific tiles. This paper shows that the problem is NP-hard whenever the tile is not a bar.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-11-13T08:54:27Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Marek Chrobak</name>
+    </author>
+    <author>
+      <name>Christoph Durr</name>
+    </author>
+    <author>
+      <name>Flavio Guinez</name>
+    </author>
+    <author>
+      <name>Antoni Lozano</name>
+    </author>
+    <author>
+      <name>Nguyen Kim Thang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0108010v3</id>
+    <title>A Note on Tiling under Tomographic Constraints</title>
+    <updated>2002-04-19T10:45:05Z</updated>
+    <link href="https://arxiv.org/abs/cs/0108010v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0108010v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Given a tiling of a 2D grid with several types of tiles, we can count for every row and column how many tiles of each type it intersects. These numbers are called the_projections_. We are interested in the problem of reconstructing a tiling which has given projections. Some simple variants of this problem, involving tiles that are 1x1 or 1x2 rectangles, have been studied in the past, and were proved to be either solvable in polynomial time or NP-complete. In this note we make progress toward a comprehensive classification of various tiling reconstruction problems, by proving NP-completeness results for several sets of tiles.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2001-08-21T10:29:32Z</published>
+    <arxiv:comment>added one author and a few theorems</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Marek Chrobak</name>
+    </author>
+    <author>
+      <name>Peter Couperus</name>
+    </author>
+    <author>
+      <name>Christoph Durr</name>
+    </author>
+    <author>
+      <name>Gerhard Woeginger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0003039v1</id>
+    <title>Hard Tiling Problems with Simple Tiles</title>
+    <updated>2000-03-06T19:16:11Z</updated>
+    <link href="https://arxiv.org/abs/math/0003039v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0003039v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  It is well-known that the question of whether a given finite region can be tiled with a given set of tiles is NP-complete. We show that the same is true for the right tromino and square tetromino on the square lattice, or for the right tromino alone. In the process, we show that Monotone 1-in-3 Satisfiability is NP-complete for planar cubic graphs. In higher dimensions, we show NP-completeness for the domino and straight tromino for general regions on the cubic lattice, and for simply-connected regions on the four-dimensional hypercubic lattice.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-03-06T19:16:11Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Cristopher Moore</name>
+    </author>
+    <author>
+      <name>John Michael Robson</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,13 @@
+base 2^1024+1, level 3, round-2 crash instance: answer False (round-2 referee's own program: no)
+base 10^309, level 3, audit crash instance: answer False ; filling accepted by exactly_one_fast: n/a
+level 1, erased additions (always solvable), bases 2 .. 2^1100+7: 3000 of 3000 get a filling that is valid by restoration.is_valid
+base 10^18, level 3, 4000 columns with a level-3 blank each: 0.17 s (41 microseconds per column), answer True
+base 10^18, level 3, 8000 columns with a level-3 blank each: 0.35 s (44 microseconds per column), answer True
+base 10^18, level 3, 16000 columns with a level-3 blank each: 0.92 s (58 microseconds per column), answer True
+base 10^18, level 3, 32000 columns with a level-3 blank each: 2.11 s (66 microseconds per column), answer True
+--- second timing run (garbage collector off, to separate the algorithm from Python's memory management) ---
+base 10^18, level 3, 4000 columns with a level-3 blank each: 0.16 s (39 microseconds per column), answer True
+base 10^18, level 3, 8000 columns with a level-3 blank each: 0.51 s (64 microseconds per column), answer True
+base 10^18, level 3, 16000 columns with a level-3 blank each: 1.01 s (63 microseconds per column), answer True
+base 10^18, level 3, 32000 columns with a level-3 blank each: 2.00 s (62 microseconds per column), answer True
+base 10^18, level 3, 64000 columns with a level-3 blank each: 3.11 s (49 microseconds per column), answer True

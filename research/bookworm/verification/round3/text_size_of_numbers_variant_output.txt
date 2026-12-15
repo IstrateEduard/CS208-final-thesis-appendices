@@ -1,0 +1,14 @@
+base 2: most pieces 9; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 3: most pieces 13; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 4: most pieces 17; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 5: most pieces 21; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 6: most pieces 25; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 7: most pieces 29; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 8: most pieces 33; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 9: most pieces 35; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 10: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 11: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 12: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base 100: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base ~2^59: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True
+base ~2^1100: most pieces 37; largest |end point| = 2n+0; largest |number formed| = 2n+0; within 4n: True

@@ -1,0 +1,30 @@
+K=3 n=2: most pieces 9 at ((('b', 1), ('b', 1), ('b', 1)), 1); per level {1: 9, 2: 9, 3: 9}; largest |break point| = 4 ; <= 4n: True ; <= 2n+1: True
+K=3 n=3: most pieces 13 at ((('b', 1), ('b', 1), ('b', 1)), 1); per level {1: 13, 2: 13, 3: 13}; largest |break point| = 6 ; <= 4n: True ; <= 2n+1: True
+K=3 n=4: most pieces 17 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 17, 3: 17}; largest |break point| = 8 ; <= 4n: True ; <= 2n+1: True
+K=3 n=5: most pieces 21 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 21, 3: 21}; largest |break point| = 10 ; <= 4n: True ; <= 2n+1: True
+K=3 n=6: most pieces 25 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 25, 3: 25}; largest |break point| = 12 ; <= 4n: True ; <= 2n+1: True
+K=3 n=7: most pieces 27 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 27}; largest |break point| = 14 ; <= 4n: True ; <= 2n+1: True
+K=3 n=8: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 16 ; <= 4n: True ; <= 2n+1: True
+K=3 n=9: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 18 ; <= 4n: True ; <= 2n+1: True
+K=3 n=10: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 20 ; <= 4n: True ; <= 2n+1: True
+K=3 n=11: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 22 ; <= 4n: True ; <= 2n+1: True
+K=3 n=16: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 32 ; <= 4n: True ; <= 2n+1: True
+K=3 n=60: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 120 ; <= 4n: True ; <= 2n+1: True
+K=3 n=1000: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 2000 ; <= 4n: True ; <= 2n+1: True
+K=3 n=10^9: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 2n+0 ; <= 4n: True ; <= 2n+1: True
+K=3 n=10^30: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29}; largest |break point| = 2n+0 ; <= 4n: True ; <= 2n+1: True
+K=4 n=2: most pieces 9 at ((('b', 1), ('b', 1), ('b', 1)), 1); per level {1: 9, 2: 9, 3: 9, 4: 9}; largest |break point| = 4 ; <= 4n: True ; <= 2n+1: True
+K=4 n=3: most pieces 13 at ((('b', 1), ('b', 1), ('b', 1)), 1); per level {1: 13, 2: 13, 3: 13, 4: 13}; largest |break point| = 6 ; <= 4n: True ; <= 2n+1: True
+K=4 n=4: most pieces 17 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 17, 3: 17, 4: 17}; largest |break point| = 8 ; <= 4n: True ; <= 2n+1: True
+K=4 n=5: most pieces 21 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 21, 3: 21, 4: 21}; largest |break point| = 10 ; <= 4n: True ; <= 2n+1: True
+K=4 n=6: most pieces 25 at ((('b', 1), ('b', 1), ('b', 2)), 2); per level {1: 13, 2: 25, 3: 25, 4: 25}; largest |break point| = 12 ; <= 4n: True ; <= 2n+1: True
+K=4 n=7: most pieces 27 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 27, 4: 27}; largest |break point| = 14 ; <= 4n: True ; <= 2n+1: True
+K=4 n=8: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 16 ; <= 4n: True ; <= 2n+1: True
+K=4 n=9: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 18 ; <= 4n: True ; <= 2n+1: True
+K=4 n=10: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 20 ; <= 4n: True ; <= 2n+1: True
+K=4 n=11: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 22 ; <= 4n: True ; <= 2n+1: True
+K=4 n=16: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 32 ; <= 4n: True ; <= 2n+1: True
+K=4 n=60: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 120 ; <= 4n: True ; <= 2n+1: True
+K=4 n=1000: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 2000 ; <= 4n: True ; <= 2n+1: True
+K=4 n=10^9: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 2n+0 ; <= 4n: True ; <= 2n+1: True
+K=4 n=10^30: most pieces 29 at ((('b', 1), ('b', 2), ('b', 3)), 3); per level {1: 13, 2: 25, 3: 29, 4: 29}; largest |break point| = 2n+0 ; <= 4n: True ; <= 2n+1: True

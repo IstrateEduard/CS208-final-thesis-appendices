@@ -1,0 +1,6 @@
+mode small, level 1: {'n': 8000, 'yes': 6850, 'bad': 0, 'bad2': 0, 'fills': 6850, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 5744, 'bad_lit': 0, 'max_pieces': 13, 'widest': 1}
+mode small, level 2: {'n': 8000, 'yes': 5458, 'bad': 0, 'bad2': 0, 'fills': 5458, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 5772, 'bad_lit': 0, 'max_pieces': 13, 'widest': 6}
+mode small, level 3: {'n': 8000, 'yes': 4574, 'bad': 0, 'bad2': 0, 'fills': 4574, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 5738, 'bad_lit': 0, 'max_pieces': 25, 'widest': 16}
+mode small, level 4: {'n': 8000, 'yes': 4140, 'bad': 0, 'bad2': 0, 'fills': 4140, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 5819, 'bad_lit': 0, 'max_pieces': 27, 'widest': 16}
+mode small, level 5: {'n': 8000, 'yes': 3815, 'bad': 0, 'bad2': 0, 'fills': 3815, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 5677, 'bad_lit': 0, 'max_pieces': 27, 'widest': 19}
+mode small: 40000 instances, time 10s

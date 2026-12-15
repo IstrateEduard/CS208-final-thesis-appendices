@@ -1,0 +1,8 @@
+  base 2 done; cases 36250 mismatches 0 max merged pieces per level {0: 6, 1: 9, 2: 9, 3: 9, 4: 9}
+  base 3 done; cases 82500 mismatches 0 max merged pieces per level {0: 7, 1: 13, 2: 13, 3: 13, 4: 13}
+  base 4 done; cases 138750 mismatches 0 max merged pieces per level {0: 7, 1: 13, 2: 17, 3: 17, 4: 17}
+  base 5 done; cases 205000 mismatches 0 max merged pieces per level {0: 7, 1: 13, 2: 21, 3: 21, 4: 21}
+  base 6 done; cases 281250 mismatches 0 max merged pieces per level {0: 7, 1: 13, 2: 25, 3: 25, 4: 25}
+  base 7 done; cases 367500 mismatches 0 max merged pieces per level {0: 7, 1: 13, 2: 25, 3: 27, 4: 27}
+(b) behaviours: 367500 cases, 0 mismatches
+python3 section5_test_abcd.py b  1.22s user 0.01s system 91% cpu 1.340 total

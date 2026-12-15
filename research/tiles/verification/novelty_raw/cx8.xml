@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Try7m6mFygH40HXsxwXRFt806p4</id>
+  <title>arXiv Query: search_query=abs:"spanning closed trail" AND abs:NP-complete&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-18T23:32:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22spanning+closed+trail%22+AND+abs:NP-complete&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2004.01955v1</id>
+    <title>Supereulerian 2-edge-coloured graphs</title>
+    <updated>2020-04-04T15:34:01Z</updated>
+    <link href="https://arxiv.org/abs/2004.01955v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.01955v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A 2-edge-coloured graph $G$ is {\bf supereulerian} if $G$ contains a spanning closed trail in which the edges alternate in colours. An {\bf eulerian factor} of a 2-edge-coloured graph is a collection of vertex disjoint induced subgraphs which cover all the vertices of $G$ such that each of these subgraphs is supereulerian. We give a polynomial algorithm to test if a 2-edge-coloured graph has an eulerian factor and to produce one when it exists. A 2-edge-coloured graph is {\bf (trail-)colour-connected} if it contains a pair of alternating $(u,v)$-paths ($(u,v)$-trails) whose union is an alternating closed walk for every pair of distinct vertices $u,v$. A 2-edge-coloured graph is {\bf M-closed} if $xz$ is an edge of $G$ whenever some vertex $u$ is joined to both $x$ and $z$ by edges of the same colour. M-closed 2-edge-coloured graphs, introduced in \cite{balbuenaDMTCS21}, form a rich generalization of 2-edge-coloured complete graphs. We show that if $G$ is an extension of an M-closed 2-edge-coloured complete graph, then $G$ is supereulerian if and only if $G$ is trail-colour-connected and has an eulerian factor. We also show that for general 2-edge-coloured graphs it is NP-complete to decide whether the graph is supereulerian. Finally we pose a number of open problems.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-04T15:34:01Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jørgen Bang-Jensen</name>
+    </author>
+    <author>
+      <name>Thomas Bellitto</name>
+    </author>
+    <author>
+      <name>Anders Yeo</name>
+    </author>
+  </entry>
+</feed>

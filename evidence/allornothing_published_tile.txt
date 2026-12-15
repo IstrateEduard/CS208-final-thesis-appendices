@@ -1,0 +1,27 @@
+Published All or Nothing tile (. white region, # foundational parts, o one-cell region):
+# # # # . . # # # # #
+# . . . . . . # . . #
+# . . . . . . . . . #
+# # . . . . . . . . #
+# . . . . o . . . . .
+. . . . . . . . . . .
+. . . . . . . . . . #
+# . . # # . . # . . #
+# . . # # # # # . . #
+# . . # # # # # . . #
+# # # # # # # # # # #
+white region: 71 cells; border cells of the white region: [(0, 4), (0, 5), (4, 10), (5, 10), (10, 5), (10, 6)]
+
+Hamiltonian paths of the white region between exit cells (counting stops at 20000):
+  left (0, 4) -> top (4, 10): 0   [0.1s]
+  left (0, 4) -> top (5, 10): 0   [0.1s]
+  left (0, 5) -> top (4, 10): 0   [0.8s]
+  left (0, 5) -> top (5, 10): 694   [0.8s]
+  top (4, 10) -> right (10, 5): 0   [0.1s]
+  top (4, 10) -> right (10, 6): 0   [0.1s]
+  top (5, 10) -> right (10, 5): 593   [0.7s]
+  top (5, 10) -> right (10, 6): 0   [0.7s]
+  left (0, 4) -> right (10, 5): 0   [0.2s]
+  left (0, 4) -> right (10, 6): 0   [0.2s]
+  left (0, 5) -> right (10, 5): 853   [1.1s]
+  left (0, 5) -> right (10, 6): 0   [1.0s]

@@ -1,0 +1,12 @@
+(a) restoration.solve, level 1, base 2, every cell a level-1 blank
+  m=  5000: restoration.solve   0.093 s =    18.6 us/column (filling valid True);  solve_fast  0.021 s =   4.2 us/column (filling valid True)
+  m= 10000: restoration.solve   0.183 s =    18.3 us/column (filling valid True);  solve_fast  0.041 s =   4.1 us/column (filling valid True)  ratio to previous size 1.97
+  m= 20000: restoration.solve   0.376 s =    18.8 us/column (filling valid True);  solve_fast  0.111 s =   5.6 us/column (filling valid True)  ratio to previous size 2.05
+  m= 40000: restoration.solve   0.742 s =    18.5 us/column (filling valid True);  solve_fast  0.174 s =   4.4 us/column (filling valid True)  ratio to previous size 1.97
+  m= 80000: restoration.solve   1.488 s =    18.6 us/column (filling valid True);  solve_fast  0.356 s =   4.5 us/column (filling valid True)  ratio to previous size 2.01
+  m=40000: no blank, invalid: restoration.solve -> (False, None)  0.128 s; solve_fast -> (False, None)
+  m=40000: no blank, valid:   restoration.solve -> (True, {})  0.150 s; solve_fast -> (True, {})
+  base 10 k=1 dense m=  2000: restoration.solve   1.016 s =  507.8 us/column, answer True, filling valid True
+  base 10 k=1 dense m=  4000: restoration.solve   1.957 s =  489.2 us/column, answer True, filling valid True
+  base 10 k=1 dense m=  8000: restoration.solve   4.039 s =  504.9 us/column, answer True, filling valid True
+  base 10 k=1 dense m= 16000: restoration.solve   7.972 s =  498.3 us/column, answer True, filling valid True

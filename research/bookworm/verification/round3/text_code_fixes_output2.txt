@@ -1,0 +1,12 @@
+base 2^1024+1, level 3, section-5 referee's crash instance: False
+base 10^309, level 3, audit's crash instance: False 
+level 1, erased additions: 3000 of 3000 get a valid filling from solve_fast
+level 1, random cells, bases 2-5: 3000 instances (2110 yes), wrong answers or wrong fillings: 0
+solve_fast, base 10^18, level 3, 8000 columns each with a level-3 blank: 0.36 s = 45 us/column, answer True
+solve_fast, base 10^18, level 3, 16000 columns each with a level-3 blank: 0.80 s = 50 us/column, answer True
+solve_fast, base 10^18, level 3, 32000 columns each with a level-3 blank: 1.74 s = 54 us/column, answer True
+solve_fast, base 10^18, level 3, 64000 columns each with a level-3 blank: 4.79 s = 75 us/column, answer True
+restoration.solve, level 1, base 2, all cells blank, 10000 columns: 0.21 s = 21.3 us/column, filling valid True
+restoration.solve, level 1, base 2, all cells blank, 20000 columns: 0.41 s = 20.3 us/column, filling valid True
+restoration.solve, level 1, base 2, all cells blank, 40000 columns: 0.87 s = 21.8 us/column, filling valid True
+restoration.solve, level 1, base 2, all cells blank, 80000 columns: 1.75 s = 21.9 us/column, filling valid True

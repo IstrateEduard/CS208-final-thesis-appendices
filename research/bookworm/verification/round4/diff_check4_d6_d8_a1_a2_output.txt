@@ -1,0 +1,20 @@
+A1: base 2, one column 0 + 1 = 0, top 0, no blank, asked at level 2
+   definition: False  unchanged solve_fast: (False, None)  with A1: (True, {})
+   (0 + 1 = 1, not 0: no valid filling, so the answer is no; A1 says yes)
+A2: base 3, one column 0 + 1 = _, top 0, asked at level 2
+   definition: True  unchanged solve_fast: (True, {})  with A2: (False, None)  number of solutions: 1
+   (the blank must be 1: exactly one solution, so the answer is yes; A2 says no)
+D6: level 3, (4, ((('b', 1), ('b', 2), ('b', 1)), (('b', 1), ('b', 2), ('b', 3)), (('b', 1), ('b', 2), ('b', 2)), (('b', 1), ('b', 3), ('b', 1))), ('d', 1))
+   with D6: True;  unchanged solve_fast: False;  restoration.solve (Section 4): False;  definition: not run  (16777216 fillings)
+D6: level 4, (5, ((('b', 1), ('b', 2), ('b', 4)), (('b', 3), ('b', 2), ('b', 3)), (('d', 3), ('d', 3), ('b', 2))), ('b', 3))
+   with D6: True;  unchanged solve_fast: False;  restoration.solve (Section 4): False;  definition: False  (390625 fillings)
+D6: level 3, (6, ((('b', 1), ('b', 1), ('b', 3)), (('d', 4), ('b', 3), ('b', 1)), (('b', 2), ('b', 2), ('b', 1))), ('b', 3))
+   with D6: True;  unchanged solve_fast: False;  restoration.solve (Section 4): False;  definition: not run  (10077696 fillings)
+D6: 3 disagreeing instances found in 1786 random instances with bases 3 to 7
+D8: level 3, (7, ((('d', 5), ('d', 5), ('b', 2)), (('b', 1), ('b', 2), ('b', 1)), (('d', 0), ('d', 4), ('d', 4))), ('d', 0))
+   with D8: False;  unchanged solve_fast: True;  restoration.solve (Section 4): True;  definition: True  (2401 fillings)
+D8: level 4, (5, ((('d', 1), ('d', 4), ('b', 2)), (('b', 2), ('b', 1), ('b', 4))), ('d', 0))
+   with D8: False;  unchanged solve_fast: True;  restoration.solve (Section 4): True;  definition: True  (625 fillings)
+D8: level 4, (6, ((('b', 1), ('d', 5), ('d', 2)), (('b', 1), ('b', 2), ('b', 1)), (('b', 2), ('d', 4), ('d', 4)), (('d', 5), ('d', 4), ('d', 3))), ('d', 1))
+   with D8: False;  unchanged solve_fast: True;  restoration.solve (Section 4): True;  definition: True  (7776 fillings)
+D8: 3 disagreeing instances found in 180 random instances with bases 3 to 7

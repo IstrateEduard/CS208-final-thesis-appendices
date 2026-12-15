@@ -1,0 +1,7 @@
+  base 10: 10_ + 10_ = 2_0: {'definition': False, 'brute_force': False, 'solve': False, 'solve_fast': False, 'printed': True, 'thesis': False}  as the note says
+  base 10: 10A + 10_ = 2__: {'definition': False, 'brute_force': False, 'solve': False, 'solve_fast': False, 'printed': True, 'thesis': True}  as the note says
+  base 2: 01 + 0_ = __: {'definition': False, 'brute_force': False, 'solve': False, 'solve_fast': False, 'printed': True, 'thesis': False}  as the note says
+  base 10: 10_ + 10_ = 200: {'definition': True, 'brute_force': True, 'solve': True, 'solve_fast': True, 'printed': True, 'thesis': False}  as the note says
+  solution counts: 10_+10_=2_0: 10; 10A+10_=2__ for A=0..9: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]; base 2 01+0_=__: 2; 10_+10_=200: 1
+Section 6 examples: DISAGREEMENTS with the note: 0
+TOTAL DISAGREEMENTS: 0

@@ -1,0 +1,4 @@
+level 2 (seed 1, random cells): top cell a written digit: 16204; of these a written 0 or 1 (inside the paper's model): 14778; a written digit >= 2 (outside the model, never solvable): 1426
+printed algorithm errors: {('top 0/1', 'wrong yes'): 277}
+error rate on 'written digit': 277/16204 = 1.71%;  on the paper's model (written 0/1): 277/14778 = 1.87%
+bases drawn in levels 1-2 (40000 instances): {2: 12641, 3: 12597, 4: 5569, 5: 5136, 10: 4057}

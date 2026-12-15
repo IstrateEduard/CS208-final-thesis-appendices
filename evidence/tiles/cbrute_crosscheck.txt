@@ -1,0 +1,1 @@
+compiled solver vs Python brute force: 1200 random instances x 4 prune levels, solvable: 1033, unsolvable: 167, disagreements: 0, time: 56s

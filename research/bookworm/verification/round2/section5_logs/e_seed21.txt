@@ -1,0 +1,7 @@
+   {'n': 5000, 'bad': 0, 'yes': 1687, 'fill_mine': 1687, 'fill_mine_bad': 0, 'fill_fast': 1087, 'fill_fast_bad': 0, 'fast_no_witness_k1': 600} 23s
+   {'n': 10000, 'bad': 0, 'yes': 3502, 'fill_mine': 3502, 'fill_mine_bad': 0, 'fill_fast': 2221, 'fill_fast_bad': 0, 'fast_no_witness_k1': 1281} 40s
+   {'n': 15000, 'bad': 0, 'yes': 5256, 'fill_mine': 5256, 'fill_mine_bad': 0, 'fill_fast': 3295, 'fill_fast_bad': 0, 'fast_no_witness_k1': 1961} 54s
+   {'n': 20000, 'bad': 0, 'yes': 7052, 'fill_mine': 7052, 'fill_mine_bad': 0, 'fill_fast': 4417, 'fill_fast_bad': 0, 'fast_no_witness_k1': 2635} 68s
+   {'n': 25000, 'bad': 0, 'yes': 8814, 'fill_mine': 8814, 'fill_mine_bad': 0, 'fill_fast': 5516, 'fill_fast_bad': 0, 'fast_no_witness_k1': 3298} 82s
+   {'n': 30000, 'bad': 0, 'yes': 10570, 'fill_mine': 10570, 'fill_mine_bad': 0, 'fill_fast': 6587, 'fill_fast_bad': 0, 'fast_no_witness_k1': 3983} 95s
+(e) mine vs bookworm.fast.solve_fast, huge bases, seed 21: {'n': 30000, 'bad': 0, 'yes': 10570, 'fill_mine': 10570, 'fill_mine_bad': 0, 'fill_fast': 6587, 'fill_fast_bad': 0, 'fast_no_witness_k1': 3983}; per level {2: 5999, 1: 6046, 4: 6157, 5: 5934, 3: 5864}

@@ -1,0 +1,31 @@
+Round 3, lens text, second attempt: ten more planted changes to bookworm/fast.py (scratch copies; text_mutation_make2.py, text_mutation_run_one.sh).
+
+D6_dropped_hi_plus1 | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: not caught
+D5_dropped_r2 | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (10508 mismatch lines)
+D4_dropped_eq_hi | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (6164 mismatch lines)
+D9_dropped_lt | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (stops with AssertionError)
+D10_dropped_gt | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (stops with AssertionError)
+D11_dropped_level1_none | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with TypeError) | exhaustive_small.py: CAUGHT (stops with TypeError)
+D7_dropped_lo_start | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: not caught
+D8_dropped_hi_start | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: not caught
+O4_offbyone_bottom | fast_unit.py: not caught | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (60723 mismatch lines)
+W5_sign_of_sum_cell | fast_unit.py: not caught | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (62314 mismatch lines)
+
+The three changes that exhaustive_small.py and smoke.py do not notice, run against crosscheck.py 4000 1, crosscheck.py 4000 7 planted, fast_crosscheck.py 1500 3
+(for D7 and D8 the fast_crosscheck run was stopped after the first reported problems):
+D8_dropped_hi_start | crosscheck 4000 1: 22 problem lines, last line: instances: random cells   total mismatches of the two algorithms of the note: 22   time: 54s | planted: 29 problem lines | fast_crosscheck 1500 3: 22 problem lines, last line: PART 3 BAD FILLING 3 (13, ((('d', 10), ('d', 12), ('d', 9)), (('b', 1), ('b', 1)
+D7_dropped_lo_start | crosscheck 4000 1: 47 problem lines, last line: instances: random cells   total mismatches of the two algorithms of the note: 55   time: 54s | planted: 51 problem lines | fast_crosscheck 1500 3: 47 problem lines, last line: PART 3 MISMATCH 3 (47, ((('b', 1), ('d', 20), ('b', 3)), (('b', 2), ('b', 1), ('
+D6_dropped_hi_plus1 | crosscheck 4000 1: 0 problem lines, last line: instances: random cells   total mismatches of the two algorithms of the note: 0   time: 55s | planted: 0 problem lines | fast_crosscheck 1500 3: 3 problem lines, last line: total problems: 3   total time: 262s
+
+D6, problem lines of fast_crosscheck.py 1500 3:
+PART 3 MISMATCH 4 (24, ((('b', 1), ('b', 3), ('b', 1)), (('b', 2), ('b', 1), ('b', 2)), (('b', 4), ('d', 23), ('b', 4)), (('b', 2), ('b', 4), ('b', 2)), (('d', 22), ('b', 4), ('b', 2))), ('d', 1))
+PART 3 BAD FILLING 4 (24, ((('b', 1), ('b', 3), ('b', 1)), (('b', 2), ('b', 1), ('b', 2)), (('b', 4), ('d', 23), ('b', 4)), (('b', 2), ('b', 4), ('b', 2)), (('d', 22), ('b', 4), ('b', 2))), ('d', 1)) {(4, 1): 1, (3, 1): 0, (2, 2): 0, (2, 0): 1}
+PART 5 MISMATCH 4 (2739, ((('b', 1), ('b', 3), ('b', 2)), (('b', 3), ('b', 3), ('b', 1)), (('b', 1), ('d', 2737), ('b', 4)), (('d', 2738), ('d', 2738), ('b', 2)), (('d', 2737), ('b', 3), ('b', 4)), (('b', 3), ('b', 1), ('b', 1))), ('d', 0))
+
+All instances of base 3 with two columns, levels 1 and 2 (exh_base3 run, decide_fast against brute_force):
+D8_dropped_hi_start: base 3, 2 columns, level 1: 12288 instances, solve_fast wrong on 0
+D7_dropped_lo_start: base 3, 2 columns, level 1: 12288 instances, solve_fast wrong on 57; first: (3, ((('d', 1), ('d', 2), ('d', 0)), (('d', 0), ('b', 1), ('b', 1))), ('d', 1))
+final project: base 3, 2 columns, level 1: 12288 instances, solve_fast wrong on 0
+D7_dropped_lo_start: base 3, 2 columns, level 2: 62500 instances, solve_fast wrong on 384; first: (3, ((('d', 1), ('d', 2), ('d', 0)), (('d', 0), ('b', 1), ('b', 1))), ('d', 1))
+final project: base 3, 2 columns, level 2: 62500 instances, solve_fast wrong on 0
+D8_dropped_hi_start: base 3, 2 columns, level 2: 62500 instances, solve_fast wrong on 0

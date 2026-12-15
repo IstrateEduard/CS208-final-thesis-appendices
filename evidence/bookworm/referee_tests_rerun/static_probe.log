@@ -1,0 +1,47 @@
+A. _digits_for: 588 cases
+B. capped_hits: 93276 cases
+C. profile/lift/value_at against enumeration: 189336 (pattern, level, x) cases; largest number of pieces per base {2: 9, 3: 13, 4: 17, 5: 21}
+   largest number of pieces of beta_3 over all patterns: {2: 9, 3: 13, 4: 17, 5: 21, 6: 25, 7: 27, 8: 29, 9: 29, 10: 29, 11: 29, 12: 29, '~2^19': 29, '~2^59': 29, '~2^99': 29, '~2^2000': 29}
+D. edge instances
+   no blank, valid 3+4=7 (base 10)                      k=1: truth True  fast True  {}  slow True  {}
+   no blank, invalid 3+4=8                              k=1: truth False fast False None  slow False None
+   no blank, valid with carry 7+5=12                    k=1: truth True  fast True  {}  slow True  {}
+   no blank, carry but top written 0                    k=1: truth False fast False None  slow False None
+   top written 2 (never valid)                          k=1: truth False fast False None  slow False None
+   zero columns, top 0                                  k=1: truth True  fast True  {}  slow True  {}
+   zero columns, top 1                                  k=1: truth False fast False None  slow False None
+   zero columns, top blank level 1                      k=1: truth True  fast True  {(0, 2): 0}  slow True  {(0, 2): 0}
+   one level-1 blank, no solution: _+9=3, top 0         k=1: truth False fast False None  slow False None
+   base 2, all blank level 1, 3 columns                 k=1: truth True  fast True  {(3, 2): 1, (2, 2): 0, (2, 0): 1, (2, 1): 0, (1, 2): 0, (1, 0): 1, (1, 1): 0, (0, 2): 0, (0, 0): 1, (0, 1): 1}  slow True  {(3, 2): 0, (2, 0): 0, (2, 1): 0, (2, 2): 0, (1, 0): 0, (1, 1): 0, (1, 2): 0, (0, 0): 0, (0, 1): 0, (0, 2): 0}
+   no blank, valid 3+4=7 (base 10)                      k=2: truth True  fast True  {}  slow True  {}
+   no blank, invalid 3+4=8                              k=2: truth False fast False None  slow False None
+   no blank, valid with carry 7+5=12                    k=2: truth True  fast True  {}  slow True  {}
+   no blank, carry but top written 0                    k=2: truth False fast False None  slow False None
+   top written 2 (never valid)                          k=2: truth False fast False None  slow False None
+   zero columns, top 0                                  k=2: truth True  fast True  {}  slow True  {}
+   zero columns, top 1                                  k=2: truth False fast False None  slow False None
+   zero columns, top blank level 1                      k=2: truth True  fast True  {}  slow True  {}
+   one level-1 blank, no solution: _+9=3, top 0         k=2: truth False fast False None  slow False None
+   base 2, all blank level 1, 3 columns                 k=2: truth False fast False None  slow False None
+   no blank, valid 3+4=7 (base 10)                      k=3: truth True  fast True  {}  slow True  {}
+   no blank, invalid 3+4=8                              k=3: truth False fast False None  slow False None
+   no blank, valid with carry 7+5=12                    k=3: truth True  fast True  {}  slow True  {}
+   no blank, carry but top written 0                    k=3: truth False fast False None  slow False None
+   top written 2 (never valid)                          k=3: truth False fast False None  slow False None
+   zero columns, top 0                                  k=3: truth True  fast True  {}  slow True  {}
+   zero columns, top 1                                  k=3: truth False fast False None  slow False None
+   zero columns, top blank level 1                      k=3: truth True  fast True  {}  slow True  {}
+   one level-1 blank, no solution: _+9=3, top 0         k=3: truth False fast False None  slow False None
+   base 2, all blank level 1, 3 columns                 k=3: truth False fast False None  slow False None
+   level-2 blank only, k=3                              k=3: truth False fast False None  slow False None
+   level-2 and level-1, k=2, base 3                     k=2: truth True  fast True  {(2, 2): 1, (1, 1): 0, (0, 0): 1}  slow True  {(2, 2): 0, (1, 1): 0, (0, 0): 2}
+Traceback (most recent call last):
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/research/bookworm/verification/round3/code_static_probe.py", line 173, in <module>
+    F.solve_fast(R.make(10, [(B_(2), D_(1), D_(1))]), 1)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/bookworm/fast.py", line 215, in solve_fast
+    check_instance(inst, k)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/bookworm/restoration.py", line 84, in check_instance
+    raise ValueError(f"a blank has level {c[1]}, above k = {k}")
+ValueError: a blank has level 2, above k = 1

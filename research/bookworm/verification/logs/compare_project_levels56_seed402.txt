@@ -1,0 +1,5 @@
+mode cells, level 5: 1500 instances (516 yes); disagreements: brute_force 0, decide 0, witness (of 516) 0, printed_level2 (of 0, 0 with top a written 0/1) 0, has_unique_solution/count_solutions (of 0) 0/0, parse (of 1500) 0, my own definition-vs-algorithm 0; 7s
+mode cells, level 6: 1500 instances (506 yes); disagreements: brute_force 0, decide 0, witness (of 506) 0, printed_level2 (of 0, 0 with top a written 0/1) 0, has_unique_solution/count_solutions (of 0) 0/0, parse (of 1500) 0, my own definition-vs-algorithm 0; 10s
+mode planted, level 5: 1500 instances (952 yes); disagreements: brute_force 0, decide 0, witness (of 952) 0, printed_level2 (of 0, 0 with top a written 0/1) 0, has_unique_solution/count_solutions (of 0) 0/0, parse (of 1500) 0, my own definition-vs-algorithm 0; 7s
+mode planted, level 6: 1500 instances (937 yes); disagreements: brute_force 0, decide 0, witness (of 937) 0, printed_level2 (of 0, 0 with top a written 0/1) 0, has_unique_solution/count_solutions (of 0) 0/0, parse (of 1500) 0, my own definition-vs-algorithm 0; 9s
+TOTAL instances 6000, total disagreements 0 (seed 402)

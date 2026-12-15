@@ -1,0 +1,16 @@
+fast_crosscheck Part 2: 32500 instances; with more than 21 pieces in some column: 18; with some R_i larger than 19: 0
+  most pieces: (29, (4, 1743, (10, ((('b', 2), ('b', 1), ('b', 3)),), ('d', 0))))
+  largest R_i by solve_fast: 19; restoration.solve reports for the same instance: 19
+  instance: (3, 3777, (5, ((('b', 3), ('b', 1), ('b', 1)), (('b', 1), ('b', 2), ('b', 3))), ('d', 1)))
+fast_crosscheck Part 3: 4900 instances; with more than 21 pieces in some column: 135; with some R_i larger than 19: 6
+  most pieces: (29, (4, 16, (33, ((('b', 2), ('b', 1), ('b', 3)), (('b', 2), ('b', 4), ('b', 3)), (('b', 3), ('b', 2), ('d', 29)), (('b', 4), ('d', 3), ('b', 3)), (('d', 19), ('b', 1), ('d', 7)), (('d', 29), ('b', 2), ('b', 2))), ('d', 1))))
+  largest R_i by solve_fast: 25; restoration.solve reports for the same instance: 25
+  instance: (4, 171, (22, ((('d', 6), ('b', 2), ('b', 3)), (('b', 1), ('b', 1), ('b', 4)), (('b', 4), ('b', 2), ('b', 1))), ('d', 19)))
+crosscheck.py 20000 1: 65000 instances; with more than 21 pieces in some column: 260; with some R_i larger than 19: 0
+  most pieces: (29, (4, 62, (9, ((('d', 5), ('b', 2), ('b', 4)), (('d', 8), ('d', 3), ('d', 6)), (('b', 1), ('b', 2), ('b', 3))), ('d', 1))))
+  largest R_i by solve_fast: 16; restoration.solve reports for the same instance: 16
+  instance: (3, 1022, (4, ((('b', 1), ('b', 3), ('b', 2)), (('b', 1), ('b', 3), ('b', 1))), ('d', 1)))
+crosscheck.py 20000 7 planted: 65000 instances; with more than 21 pieces in some column: 263; with some R_i larger than 19: 0
+  most pieces: (29, (4, 94, (10, ((('b', 1), ('b', 2), ('b', 3)),), ('d', 0))))
+  largest R_i by solve_fast: 19; restoration.solve reports for the same instance: 19
+  instance: (3, 14375, (6, ((('b', 1), ('b', 3), ('b', 1)), (('b', 3), ('b', 2), ('b', 1))), ('d', 0)))

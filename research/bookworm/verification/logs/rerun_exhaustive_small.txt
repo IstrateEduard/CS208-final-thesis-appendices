@@ -1,0 +1,10 @@
+base 2, 1 column(s), level 1: all 81 instances (50 yes); mismatches: 0
+base 2, 1 column(s), level 2: all 256 instances (183 yes); mismatches: 0; algorithm as printed in the paper, on the 128 instances whose top cell is a written digit: wrong on 0
+base 2, 1 column(s), level 3: all 625 instances (422 yes); mismatches: 0
+base 3, 1 column(s), level 1: all 192 instances (99 yes); mismatches: 0
+base 3, 1 column(s), level 2: all 500 instances (325 yes); mismatches: 0; algorithm as printed in the paper, on the 250 instances whose top cell is a written digit: wrong on 0
+base 3, 1 column(s), level 3: all 1080 instances (707 yes); mismatches: 0
+base 2, 2 column(s), level 1: all 2187 instances (1218 yes); mismatches: 0
+base 2, 2 column(s), level 2: all 16384 instances (10904 yes); mismatches: 0; algorithm as printed in the paper, on the 8192 instances whose top cell is a written digit: wrong on 106
+base 2, 2 column(s), level 3: all 78125 instances (45164 yes); mismatches: 0
+total mismatches of the tower algorithm: 0   time: 11s

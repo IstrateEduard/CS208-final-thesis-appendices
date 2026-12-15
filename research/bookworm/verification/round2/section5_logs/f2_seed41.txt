@@ -1,0 +1,7 @@
+   {'n': 5000, 'bad': 0, 'yes': 1158, 'fill_mine': 1158, 'fill_mine_bad': 0, 'fill_fast': 989, 'fill_fast_bad': 0, 'fast_no_witness_k1': 169} 9s
+   {'n': 10000, 'bad': 0, 'yes': 2209, 'fill_mine': 2209, 'fill_mine_bad': 0, 'fill_fast': 1884, 'fill_fast_bad': 0, 'fast_no_witness_k1': 325} 16s
+   {'n': 15000, 'bad': 0, 'yes': 3350, 'fill_mine': 3350, 'fill_mine_bad': 0, 'fill_fast': 2869, 'fill_fast_bad': 0, 'fast_no_witness_k1': 481} 23s
+   {'n': 20000, 'bad': 0, 'yes': 4494, 'fill_mine': 4494, 'fill_mine_bad': 0, 'fill_fast': 3861, 'fill_fast_bad': 0, 'fast_no_witness_k1': 633} 29s
+   {'n': 25000, 'bad': 0, 'yes': 5620, 'fill_mine': 5620, 'fill_mine_bad': 0, 'fill_fast': 4840, 'fill_fast_bad': 0, 'fast_no_witness_k1': 780} 34s
+   {'n': 30000, 'bad': 0, 'yes': 6721, 'fill_mine': 6721, 'fill_mine_bad': 0, 'fill_fast': 5795, 'fill_fast_bad': 0, 'fast_no_witness_k1': 926} 40s
+(f2) adversarial, huge bases, mine vs bookworm.fast, seed 41: {'n': 30000, 'bad': 0, 'yes': 6721, 'fill_mine': 6721, 'fill_mine_bad': 0, 'fill_fast': 5795, 'fill_fast_bad': 0, 'fast_no_witness_k1': 926}

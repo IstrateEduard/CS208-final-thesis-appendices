@@ -1,0 +1,5 @@
+base 2, 1 column(s), level 5: 2401 instances (1302 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 0s
+base 2, 1 column(s), level 6: 4096 instances (1985 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 1s
+base 3, 1 column(s), level 5: 4096 instances (2083 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 1s
+base 2, 2 column(s), level 5: 823543 instances (325261 yes); a1-vs-a2 mismatches: n/a; integer-vs-carry validity mismatches: n/a; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 128s
+TOTAL instances 834136, total mismatches 0

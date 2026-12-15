@@ -1,0 +1,8 @@
+base 2^60 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast False
+base 2^1000 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast False
+base 2^1022 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast False
+base 2^1023 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast False
+base 2^1024 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast EXCEPTION OverflowError: int too large to convert to float
+base 2^1025 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast EXCEPTION OverflowError: int too large to convert to float
+base 2^1100 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast EXCEPTION OverflowError: int too large to convert to float
+base 2^4000 + 1, level 3, columns [(B2, 5, B1), (n-1, B1, B3)], top 0: mine False, bookworm.fast EXCEPTION OverflowError: int too large to convert to float

@@ -1,0 +1,1 @@
+instances: 20000  solvable: 16931  unsolvable: 3069  disagreements: 0  (SAT also checked on 1000)  sharing-number histogram: {0: 15, 1: 1707, 2: 4900, 3: 4986, 4: 4137, 5: 2366, 6: 1207, 7: 500, 8: 151, 9: 31}  time: 38.7s

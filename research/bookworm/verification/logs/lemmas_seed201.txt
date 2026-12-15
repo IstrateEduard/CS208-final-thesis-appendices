@@ -1,0 +1,1 @@
+instances: 20000 (seed 201); statements checked: {'lemma1': 1074087, 'lemma3': 404157, 'lemma2': 644734, 'R_i': 59272}; violations: none; 87s

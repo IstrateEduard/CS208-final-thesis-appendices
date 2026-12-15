@@ -1,0 +1,11 @@
+petersen                     n=10 m=15 bridges=0 tiles=150 hamiltonian=False feasible(SAT)=False cuts=17 t=0.25s feasible(enum)=False walks_ok=0/0 OK
+bridged_cubic_10             n=10 m=15 bridges=1 tiles=150 hamiltonian=False feasible(SAT)=False cuts=3 t=0.03s feasible(enum)=False walks_ok=0/0 OK
+three_bridge_cubic_16        n=16 m=24 bridges=3 tiles=240 hamiltonian=False feasible(SAT)=False cuts=3 t=0.03s feasible(enum)=None  walks_ok=0/0 OK
+K4                           n=4 m=6 bridges=0 tiles=60 hamiltonian=True  feasible(SAT)=True  cuts=2 t=0.01s feasible(enum)=True  walks_ok=18/18 OK
+K33                          n=6 m=9 bridges=0 tiles=90 hamiltonian=True  feasible(SAT)=True  cuts=3 t=0.02s feasible(enum)=True  walks_ok=36/36 OK
+prism                        n=6 m=9 bridges=0 tiles=90 hamiltonian=True  feasible(SAT)=True  cuts=2 t=0.03s feasible(enum)=True  walks_ok=18/18 OK
+cube                         n=8 m=12 bridges=0 tiles=120 hamiltonian=True  feasible(SAT)=True  cuts=5 t=0.02s feasible(enum)=True  walks_ok=36/36 OK
+heawood                      n=14 m=21 bridges=0 tiles=210 hamiltonian=True  feasible(SAT)=True  cuts=5 t=0.03s feasible(enum)=None  walks_ok=120/120 OK
+flower_snark_J5(nonham)      n=20 m=30 bridges=0 tiles=300 hamiltonian=False feasible(SAT)=False cuts=104 t=1.39s feasible(enum)=None  walks_ok=0/0 OK
+theta_2_2_2 (K2,3, nonham)   n=5 m=6 bridges=0 tiles=75 hamiltonian=False feasible(SAT)=False cuts=4 t=0.01s feasible(enum)=False walks_ok=0/0 OK
+path5                        n=5 m=4 bridges=4 tiles=75 hamiltonian=False feasible(SAT)=False cuts=1 t=0.01s feasible(enum)=False walks_ok=0/0 OK

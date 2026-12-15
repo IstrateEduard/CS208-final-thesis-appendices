@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/VMWJgi6dWN1kDDAs5uNaf8b5ZIg</id>
+  <title>arXiv Query: search_query=au:"Muscillo Daniele"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T23:29:00Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:%22Muscillo+Daniele%22&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15654v1</id>
+    <title>Saving the Queen is hard: Hive is EXPTIME-complete</title>
+    <updated>2026-10-11T14:29:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.15654v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15654v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hive is a boardless two-player strategy game in which the pieces form the playing surface. We prove that deciding whether White can force a win in single-Queen $n$-Hive, the generalization with exactly one Queen Bee per player, is EXPTIME-complete, even when all pieces are already placed. Our hardness proof reduces from unbounded two-player Constraint Logic: Grasshoppers encode edge orientations, while the One Hive rule enforces the vertex constraints. We obtain the EXPTIME upper bound by considering positions up to translation. The result answers the single-Queen question raised by Andel and Rin. Keeping the same inventory and movement rules, it also gives EXPTIME-completeness for multi-Queen variants. To the best of our knowledge, this is the first use of unbounded two-player Constraint Logic to prove EXPTIME-completeness for a natural problem.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-11T14:29:51Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Francesco Carboni</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.28931v1</id>
+    <title>One Hex reduction to rule them all: Quoridor, Maze Attack, Pinko Pallino and Blockade are PSPACE-complete</title>
+    <updated>2026-06-27T14:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2606.28931v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.28931v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quoridor is a popular award-winning board game whose computational complexity, listed among the open problems of the Demaine-Hearn survey, remained open for nearly two decades. It was settled only recently, via a reduction from the formula game $G_{pos}$ tailored to Quoridor. We give a shorter and more general proof: a single reduction from Reisch's planar graph-Hex, in which wall placement encodes the path-connection structure of Hex. The same construction settles three closely related games -- Maze Attack and Pinko Pallino with no change, and Blockade with only minor adaptations -- showing that all four are PSPACE-complete, the latter three for the first time. More generally, our reduction shows that any race-and-wall game is PSPACE-complete.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-27T14:05:53Z</published>
+    <arxiv:comment>15 pages, 19 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Francesco Carboni</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+</feed>

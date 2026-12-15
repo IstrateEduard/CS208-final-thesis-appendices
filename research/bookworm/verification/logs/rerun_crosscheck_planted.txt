@@ -1,0 +1,5 @@
+level 1: 20000 instances (20000 yes, 0 no); decide vs brute force mismatches: 0; fillings returned for yes-answers checked by the definition: 20000, wrong: 0; 'unique solution' test vs exact count on 20000, mismatches: 0
+level 2: 20000 instances (16742 yes, 3258 no); decide vs brute force mismatches: 0; fillings returned for yes-answers checked by the definition: 16742, wrong: 0; independent implementation compared on 14143, mismatches: 0; algorithm as printed in the paper, run on the 14143 instances whose top cell is a written digit: wrong on 431 (431 answered yes wrongly, 0 answered no wrongly)
+level 3: 20000 instances (14438 yes, 5562 no); decide vs brute force mismatches: 0; fillings returned for yes-answers checked by the definition: 14438, wrong: 0; independent implementation compared on 14167, mismatches: 0
+level 4: 5000 instances (3353 yes, 1647 no); decide vs brute force mismatches: 0; fillings returned for yes-answers checked by the definition: 3353, wrong: 0; independent implementation compared on 3565, mismatches: 0
+instances: correct additions with erased cells   total mismatches of the tower algorithm: 0   time: 90s

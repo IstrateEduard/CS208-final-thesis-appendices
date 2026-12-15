@@ -1,0 +1,2 @@
+T8 hamiltonian_cycle vs my enumeration: 232 graphs, 143 Hamiltonian, disagreements 0
+example walk written: True 81 moves

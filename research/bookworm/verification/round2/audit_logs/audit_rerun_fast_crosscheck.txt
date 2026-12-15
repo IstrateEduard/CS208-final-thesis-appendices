@@ -1,0 +1,25 @@
+Part 1: all 99430 small instances, mismatches with the definition: 0   (12s)
+Part 2, level 1: 10000 instances (7918 yes); mismatches with the definition: 0; returned fillings checked by the definition: 0, wrong: 0
+Part 2, level 2: 10000 instances (6627 yes); mismatches with the definition: 0; returned fillings checked by the definition: 6627, wrong: 0
+Part 2, level 3: 10000 instances (5734 yes); mismatches with the definition: 0; returned fillings checked by the definition: 5734, wrong: 0
+Part 2, level 4: 2500 instances (1288 yes); mismatches with the definition: 0; returned fillings checked by the definition: 1288, wrong: 0
+Part 2 time: 36s
+Part 3, level 1: 1500 instances with bases 11-60 (1095 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked: 0, wrong: 0
+Part 3, level 2: 1500 instances with bases 11-60 (735 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked: 735, wrong: 0
+Part 3, level 3: 1500 instances with bases 11-60 (518 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked: 518, wrong: 0
+Part 3, level 4: 400 instances with bases 11-60 (105 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked: 105, wrong: 0
+Part 3 time: 607s
+Part 4: base 10^9, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^9, level 2, 2000 columns:  0.030s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^9, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^9, level 3, 2000 columns:  0.069s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^18, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^18, level 2, 2000 columns:  0.030s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^18, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^18, level 3, 2000 columns:  0.069s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^30, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^30, level 2, 2000 columns:  0.030s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^30, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+Part 4: base 10^30, level 3, 2000 columns:  0.074s, answer True , filling consistent: True, known-yes instance: True, known-no instance: False, most intervals for one column: 7  OK
+total problems: 0   total time: 655s
+exit 0

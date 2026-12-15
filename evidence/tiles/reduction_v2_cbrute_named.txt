@@ -1,0 +1,6 @@
+cube           n= 8 m=12 maxdeg=3 tiles=24 closed_trail=True  search=True  OK        [SOLVABLE moves=40 visited=274798 time=0.5]
+Wagner         n= 8 m=12 maxdeg=3 tiles=24 closed_trail=True  search=True  OK        [SOLVABLE moves=40 visited=1236960 time=2.2]
+Petersen       n=10 m=15 maxdeg=3 tiles=30 closed_trail=False search=None  UNDECIDED [UNDECIDED (time limit) start_tiles_done=0 visited=537919488 time=1201.7]
+bridged-10     n=10 m=15 maxdeg=3 tiles=30 closed_trail=False search=None  UNDECIDED [UNDECIDED (time limit) start_tiles_done=0 visited=638582784 time=1200.4]
+
+part: named   graphs: 4   decided: 2   solvable: 2   mismatches: 0   undecided (time limit 1200s): 2   time: 2592.7s

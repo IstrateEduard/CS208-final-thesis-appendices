@@ -1,0 +1,3 @@
+exact closed form vs enumeration: 267420 cases equal
+Lemma 5 (mine and fast.capped_hits) vs exact closed form, bases up to 2^521: 2564223 cases, 0 mismatches
+beta_j pieces vs exact counting over the pieces of beta_{j-1}, huge bases: 72247 points, 0 mismatches

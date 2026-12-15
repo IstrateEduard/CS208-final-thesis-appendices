@@ -1,0 +1,31 @@
+tile 7x7: 12 forced white cells, 19 free interior cells, 524288 candidate shapes
+
+FOUND shape #1 (23 white cells) after 16311 candidates:
+# # . P # # #
+# # . . . . #
+# # . . # . .
+P . . . . . P
+. . . . . . #
+# # # # # # #
+# # # # # # #
+
+FOUND shape #2 (25 white cells) after 114615 candidates:
+# # . P # # #
+# # . . . . #
+# # . . # . .
+P . . . . . P
+. . . . . . #
+# # . . # # #
+# # # # # # #
+
+FOUND shape #3 (25 white cells) after 409527 candidates:
+# # . P # # #
+# # . . . . #
+# # . . # . .
+P . . . . . P
+. . . . . . #
+# # # # . . #
+# # # # # # #
+
+examined 524288 shapes, 3410 passed the quick tests, 3 have exactly one Hamiltonian path for each of the three port pairs [2s]
+python3 -m checker.experiments.allornothing_tile_search 7  2.13s user 0.01s system 99% cpu 2.154 total

@@ -1,0 +1,26 @@
+ok  12+34=46 can be completed: True
+ok  1_+34=46 has one solution
+ok  _+_=5 has six solutions
+ok  A+_=9 (level 2): True
+ok  _+_=A (level 2): True
+ok  B+_=A (level 3): True
+ok  0+_=A (level 3): False
+ok  5+5=9 cannot be completed: False
+ok  5+5=10: True
+ok  base 10: 10_ + 10_ = 2_0: False
+      paper's printed algorithm: True; thesis algorithm: False
+ok  base 10: 10A + 10_ = 2__: False
+      paper's printed algorithm: True; thesis algorithm: True
+ok  base 2: 11 + 1_ = 1__: False
+      paper's printed algorithm: True; thesis algorithm: False
+ok  base 2: 01 + 0_ = __: False
+      paper's printed algorithm: True; thesis algorithm: False
+ok  base 10: 1A_ + 10_ = 250: True
+      paper's printed algorithm: True; thesis algorithm: False
+ok  base 10: 10_ + 10_ = 200: True
+      paper's printed algorithm: True; thesis algorithm: False
+ok  refused: a blank of level 2 when k = 1
+ok  refused: a written digit that is not a digit of the base
+ok  refused: base 1
+ok  refused: k = 0
+ALL PASS

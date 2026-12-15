@@ -1,0 +1,7 @@
+tile 7x7, closed-side variant 2: 22 forced white cells, 14 free interior cells, 16384 candidate shapes
+16384 shapes, 171 passed the quick tests, 0 have one path per port pair, 0 are sealed  [0s]
+
+tile 7x7, closed-side variant 3: 23 forced white cells, 14 free interior cells, 16384 candidate shapes
+16384 shapes, 99 passed the quick tests, 0 have one path per port pair, 0 are sealed  [0s]
+
+python3 -m checker.experiments.allornothing_sealed_search 7  0.10s user 0.01s system 90% cpu 0.121 total

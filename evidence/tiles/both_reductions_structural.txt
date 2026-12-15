@@ -1,0 +1,241 @@
+atlas#G6                     n= 3 m= 2 ham=False | share4: tiles=  9 share=3 feasible=False replay=-   | share2: tiles= 45 share=2 feasible=False replay=-   | OK
+atlas#G7                     n= 3 m= 3 ham=True  | share4: tiles=  9 share=3 feasible=True  replay=ok  | share2: tiles= 45 share=2 feasible=True  replay=ok  | OK
+atlas#G13                    n= 4 m= 3 ham=False | share4: tiles= 12 share=4 feasible=False replay=-   | share2: tiles= 60 share=2 feasible=False replay=-   | OK
+atlas#G14                    n= 4 m= 3 ham=False | share4: tiles= 12 share=3 feasible=False replay=-   | share2: tiles= 60 share=2 feasible=False replay=-   | OK
+atlas#G15                    n= 4 m= 4 ham=False | share4: tiles= 12 share=4 feasible=False replay=-   | share2: tiles= 60 share=2 feasible=False replay=-   | OK
+atlas#G16                    n= 4 m= 4 ham=True  | share4: tiles= 12 share=3 feasible=True  replay=ok  | share2: tiles= 60 share=2 feasible=True  replay=ok  | OK
+atlas#G17                    n= 4 m= 5 ham=True  | share4: tiles= 12 share=4 feasible=True  replay=ok  | share2: tiles= 60 share=2 feasible=True  replay=ok  | OK
+atlas#G18                    n= 4 m= 6 ham=True  | share4: tiles= 12 share=4 feasible=True  replay=ok  | share2: tiles= 60 share=2 feasible=True  replay=ok  | OK
+atlas#G30                    n= 5 m= 4 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G31                    n= 5 m= 4 ham=False | share4: tiles= 15 share=3 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G35                    n= 5 m= 5 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G36                    n= 5 m= 5 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G37                    n= 5 m= 5 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G38                    n= 5 m= 5 ham=True  | share4: tiles= 15 share=3 feasible=True  replay=ok  | share2: tiles= 75 share=2 feasible=True  replay=ok  | OK
+atlas#G41                    n= 5 m= 6 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G43                    n= 5 m= 6 ham=True  | share4: tiles= 15 share=4 feasible=True  replay=ok  | share2: tiles= 75 share=2 feasible=True  replay=ok  | OK
+atlas#G44                    n= 5 m= 6 ham=False | share4: tiles= 15 share=4 feasible=False replay=-   | share2: tiles= 75 share=2 feasible=False replay=-   | OK
+atlas#G48                    n= 5 m= 7 ham=True  | share4: tiles= 15 share=4 feasible=True  replay=ok  | share2: tiles= 75 share=2 feasible=True  replay=ok  | OK
+atlas#G79                    n= 6 m= 5 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G80                    n= 6 m= 5 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G81                    n= 6 m= 5 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G83                    n= 6 m= 5 ham=False | share4: tiles= 18 share=3 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G94                    n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G97                    n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G98                    n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G99                    n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G100                   n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G102                   n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G103                   n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G104                   n= 6 m= 6 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G105                   n= 6 m= 6 ham=True  | share4: tiles= 18 share=3 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G115                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G122                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G123                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G124                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G125                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G127                   n= 6 m= 7 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G128                   n= 6 m= 7 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G129                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G130                   n= 6 m= 7 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G143                   n= 6 m= 8 ham=False | share4: tiles= 18 share=4 feasible=False replay=-   | share2: tiles= 90 share=2 feasible=False replay=-   | OK
+atlas#G151                   n= 6 m= 8 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G152                   n= 6 m= 8 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G153                   n= 6 m= 8 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G154                   n= 6 m= 8 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G174                   n= 6 m= 9 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G175                   n= 6 m= 9 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+atlas#G276                   n= 7 m= 6 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G278                   n= 7 m= 6 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G279                   n= 7 m= 6 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G280                   n= 7 m= 6 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G284                   n= 7 m= 6 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G286                   n= 7 m= 6 ham=False | share4: tiles= 21 share=3 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G327                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G328                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G329                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G336                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G337                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G338                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G339                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G340                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G341                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G342                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G343                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G344                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G348                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G349                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G350                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G351                   n= 7 m= 7 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G353                   n= 7 m= 7 ham=True  | share4: tiles= 21 share=3 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G412                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G413                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G414                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G415                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G416                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G432                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G433                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G434                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G435                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G436                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G437                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G438                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G439                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G440                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G441                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G442                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G445                   n= 7 m= 8 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G446                   n= 7 m= 8 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G447                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G448                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G449                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G450                   n= 7 m= 8 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G546                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G547                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G548                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G549                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G550                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G572                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G573                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G574                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G575                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G576                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G577                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G578                   n= 7 m= 9 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G579                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G580                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G581                   n= 7 m= 9 ham=False | share4: tiles= 21 share=4 feasible=False replay=-   | share2: tiles=105 share=2 feasible=False replay=-   | OK
+atlas#G727                   n= 7 m=10 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G728                   n= 7 m=10 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G729                   n= 7 m=10 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+atlas#G730                   n= 7 m=10 ham=True  | share4: tiles= 21 share=4 feasible=True  replay=ok  | share2: tiles=105 share=2 feasible=True  replay=ok  | OK
+K4                           n= 4 m= 6 ham=True  | share4: tiles= 12 share=4 feasible=True  replay=ok  | share2: tiles= 60 share=2 feasible=True  replay=ok  | OK
+K3,3                         n= 6 m= 9 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+prism                        n= 6 m= 9 ham=True  | share4: tiles= 18 share=4 feasible=True  replay=ok  | share2: tiles= 90 share=2 feasible=True  replay=ok  | OK
+cube                         n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+petersen                     n=10 m=15 ham=False | share4: tiles= 30 share=4 feasible=False replay=-   | share2: tiles=150 share=2 feasible=False replay=-   | OK
+heawood                      n=14 m=21 ham=True  | share4: tiles= 42 share=4 feasible=True  replay=ok  | share2: tiles=210 share=2 feasible=True  replay=ok  | OK
+moebius-kantor               n=16 m=24 ham=True  | share4: tiles= 48 share=4 feasible=True  replay=ok  | share2: tiles=240 share=2 feasible=True  replay=ok  | OK
+pappus                       n=18 m=27 ham=True  | share4: tiles= 54 share=4 feasible=True  replay=ok  | share2: tiles=270 share=2 feasible=True  replay=ok  | OK
+frucht                       n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+dodecahedron                 n=20 m=30 ham=True  | share4: tiles= 60 share=4 feasible=True  replay=ok  | share2: tiles=300 share=2 feasible=True  replay=ok  | OK
+desargues                    n=20 m=30 ham=True  | share4: tiles= 60 share=4 feasible=True  replay=ok  | share2: tiles=300 share=2 feasible=True  replay=ok  | OK
+truncated-tetrahedron        n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+/Users/eduardistrate/.pyenv/versions/3.13.1/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+# cubic connected graphs on 8 vertices found by sampling: 5 isomorphism classes
+cubic8#0                     n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+cubic8#1                     n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+cubic8#2                     n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+cubic8#3                     n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+cubic8#4                     n= 8 m=12 ham=True  | share4: tiles= 24 share=4 feasible=True  replay=ok  | share2: tiles=120 share=2 feasible=True  replay=ok  | OK
+# cubic connected graphs on 10 vertices found by sampling: 19 isomorphism classes
+cubic10#0                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#1                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#2                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#3                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#4                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#5                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#6                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#7                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#8                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#9                    n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#10                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#11                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#12                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#13                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#14                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#15                   n=10 m=15 ham=False | share4: tiles= 30 share=4 feasible=False replay=-   | share2: tiles=150 share=2 feasible=False replay=-   | OK
+cubic10#16                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#17                   n=10 m=15 ham=True  | share4: tiles= 30 share=4 feasible=True  replay=ok  | share2: tiles=150 share=2 feasible=True  replay=ok  | OK
+cubic10#18                   n=10 m=15 ham=False | share4: tiles= 30 share=4 feasible=False replay=-   | share2: tiles=150 share=2 feasible=False replay=-   | OK
+# cubic connected graphs on 12 vertices found by sampling: 85 isomorphism classes
+cubic12#0                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#1                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#2                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#3                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#4                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#5                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#6                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#7                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#8                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#9                    n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#10                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#11                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#12                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#13                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#14                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#15                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#16                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#17                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#18                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#19                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#20                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#21                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#22                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#23                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#24                   n=12 m=18 ham=False | share4: tiles= 36 share=4 feasible=False replay=-   | share2: tiles=180 share=2 feasible=False replay=-   | OK
+cubic12#25                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#26                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#27                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#28                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#29                   n=12 m=18 ham=False | share4: tiles= 36 share=4 feasible=False replay=-   | share2: tiles=180 share=2 feasible=False replay=-   | OK
+cubic12#30                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#31                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#32                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#33                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#34                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#35                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#36                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#37                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#38                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#39                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#40                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#41                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#42                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#43                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#44                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#45                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#46                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#47                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#48                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#49                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#50                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#51                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#52                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#53                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#54                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#55                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#56                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#57                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#58                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#59                   n=12 m=18 ham=False | share4: tiles= 36 share=4 feasible=False replay=-   | share2: tiles=180 share=2 feasible=False replay=-   | OK
+cubic12#60                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#61                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#62                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#63                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#64                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#65                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#66                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#67                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#68                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#69                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#70                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#71                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#72                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#73                   n=12 m=18 ham=False | share4: tiles= 36 share=4 feasible=False replay=-   | share2: tiles=180 share=2 feasible=False replay=-   | OK
+cubic12#74                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#75                   n=12 m=18 ham=False | share4: tiles= 36 share=4 feasible=False replay=-   | share2: tiles=180 share=2 feasible=False replay=-   | OK
+cubic12#76                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#77                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#78                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#79                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#80                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#81                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#82                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#83                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+cubic12#84                   n=12 m=18 ham=True  | share4: tiles= 36 share=4 feasible=True  replay=ok  | share2: tiles=180 share=2 feasible=True  replay=ok  | OK
+bridged-10                   n=10 m=15 ham=False | share4: tiles= 30 share=4 feasible=False replay=-   | share2: tiles=150 share=2 feasible=False replay=-   | OK
+bridged-14                   n=14 m=21 ham=False | share4: tiles= 42 share=4 feasible=False replay=-   | share2: tiles=210 share=2 feasible=False replay=-   | OK
+
+graphs: 234   Hamiltonian: 142   non-Hamiltonian: 92   mismatches: 0   time: 366.6s

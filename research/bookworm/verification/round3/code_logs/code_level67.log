@@ -1,0 +1,5 @@
+Part 1, level 6: {'n': 4000, 'yes': 1847, 'bad': 0, 'bad_fill': 0, 'bad_slow': 0, 'bad_unique': 0, 'widest': 27, 'pieces': 21}
+Part 1, level 7: {'n': 4000, 'yes': 1770, 'bad': 0, 'bad_fill': 0, 'bad_slow': 0, 'bad_unique': 0, 'widest': 19, 'pieces': 21}
+Part 2, level 6: {'n': 3000, 'yes': 628, 'bad': 0, 'bad_fill': 0, 'bad_unique': 0, 'widest': 1853, 'pieces': 29}
+Part 2, level 7: {'n': 3000, 'yes': 544, 'bad': 0, 'bad_fill': 0, 'bad_unique': 0, 'widest': 455, 'pieces': 29}
+time 34s

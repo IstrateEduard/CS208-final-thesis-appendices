@@ -1,0 +1,1 @@
+long instances: 3000 (2422 yes, 578 no; 402 redrawn for >20000 solutions); columns {50: 756, 100: 735, 200: 747, 400: 762}; levels {1: 757, 2: 763, 3: 747, 4: 733}; definition vs my Section-4 implementation: 0 mismatches; definition vs bookworm.restoration.solve: 0 mismatches; wrong witnesses: 0; 137s (seed 501)

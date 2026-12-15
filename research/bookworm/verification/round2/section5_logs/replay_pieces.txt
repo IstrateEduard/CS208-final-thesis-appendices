@@ -1,0 +1,12 @@
+Part 2, level 1: 10000 instances (7918 yes by solve_fast); largest max_pieces 13; instances with a column of more than 21 pieces: 0; widest set R_i: 1; bases used: [2, 3, 4, 5, 10]
+Part 2, level 2: 10000 instances (6627 yes by solve_fast); largest max_pieces 13; instances with a column of more than 21 pieces: 0; widest set R_i: 6; bases used: [2, 3, 4, 5, 10]
+Part 2, level 3: 10000 instances (5734 yes by solve_fast); largest max_pieces 25; instances with a column of more than 21 pieces: 11; widest set R_i: 19; bases used: [2, 3, 4, 5, 10]
+      first such instance: (10, ((('b', 2), ('b', 1), ('b', 1)),), ('d', 1))
+Part 2, level 4: 2500 instances (1288 yes by solve_fast); largest max_pieces 29; instances with a column of more than 21 pieces: 7; widest set R_i: 19; bases used: [2, 3, 4, 5, 10]
+      first such instance: (10, ((('b', 2), ('b', 3), ('b', 2)),), ('d', 0))
+Part 3, level 1: 1500 instances (1095 yes by solve_fast); largest max_pieces 13; instances with a column of more than 21 pieces: 0; widest set R_i: 1; bases used: 11..60
+Part 3, level 2: 1500 instances (735 yes by solve_fast); largest max_pieces 13; instances with a column of more than 21 pieces: 0; widest set R_i: 6; bases used: 11..60
+Part 3, level 3: 1500 instances (518 yes by solve_fast); largest max_pieces 25; instances with a column of more than 21 pieces: 76; widest set R_i: 21; bases used: 11..60
+      first such instance: (36, ((('b', 1), ('b', 2), ('b', 1)), (('d', 26), ('d', 26), ('b', 1)), (('b', 3), ('b', 2), ('b', 3)), (('b', 2), ('b', 3), ('b', 1)), (('b', 3), ('b', 3), ('d', 33))), ('d', 0))
+Part 3, level 4: 400 instances (105 yes by solve_fast); largest max_pieces 29; instances with a column of more than 21 pieces: 59; widest set R_i: 25; bases used: 11..60
+      first such instance: (32, ((('d', 13), ('d', 18), ('d', 3)), (('b', 2), ('b', 2), ('b', 3))), ('d', 1))

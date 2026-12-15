@@ -1,0 +1,22 @@
+triangle               vertices=  3 edges=  3 tiles=  45 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves=  81 walks accepted=5
+C4                     vertices=  4 edges=  4 tiles=  60 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves= 108 walks accepted=5
+C7                     vertices=  7 edges=  7 tiles= 105 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves= 189 walks accepted=5
+K4                     vertices=  4 edges=  6 tiles=  60 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 108 walks accepted=5
+K4 minus an edge       vertices=  4 edges=  5 tiles=  60 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves= 108 walks accepted=5
+prism                  vertices=  6 edges=  9 tiles=  90 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 162 walks accepted=5
+K3,3                   vertices=  6 edges=  9 tiles=  90 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 162 walks accepted=5
+cube                   vertices=  8 edges= 12 tiles= 120 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 216 walks accepted=5
+Heawood                vertices= 14 edges= 21 tiles= 210 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 378 walks accepted=5
+dodecahedron           vertices= 20 edges= 30 tiles= 300 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 540 walks accepted=5
+Pappus                 vertices= 18 edges= 27 tiles= 270 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 486 walks accepted=5
+Desargues              vertices= 20 edges= 30 tiles= 300 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 540 walks accepted=5
+random#0               vertices=120 edges=180 tiles=1800 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves=3240 walks accepted=5
+random#1               vertices=  8 edges= 12 tiles= 120 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 7] moves= 216 walks accepted=5
+random#2               vertices=120 edges=179 tiles=1800 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves=3240 walks accepted=5
+random#3               vertices= 50 edges= 63 tiles= 750 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves=1350 walks accepted=5
+random#4               vertices=200 edges=240 tiles=3000 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves=5400 walks accepted=5
+random#5               vertices= 10 edges= 11 tiles= 150 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves= 270 walks accepted=5
+random#6               vertices=200 edges=298 tiles=3000 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves=5400 walks accepted=5
+random#7               vertices= 15 edges= 17 tiles= 225 sharing=2 feature multiplicities=[2, 4] tile sizes=[2, 4, 6, 7] moves= 405 walks accepted=5
+...
+graphs: 312   walks replayed and accepted: 1560   failures: 0   time: 12.7s

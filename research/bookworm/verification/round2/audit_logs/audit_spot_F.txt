@@ -1,0 +1,2 @@
+F. sum row, top cell and one addend row all blank (every level pattern; every digit of the written addend): 5748 instances (3360 yes), 6720 returned fillings checked, 639 also compared with ref_impl; DISAGREEMENTS: 0   (2s)
+TOTAL DISAGREEMENTS: 0

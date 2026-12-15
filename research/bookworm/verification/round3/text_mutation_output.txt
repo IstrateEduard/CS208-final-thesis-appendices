@@ -1,0 +1,15 @@
+Round 3, lens text: 12 scratch copies of bookworm/ (11 with one planted change in fast.py that changes answers or fillings, C3 = cap 3, M0 = no change),
+each run against fast_unit.py, smoke.py and exhaustive_small.py. Made with text_mutation_make.py, run with text_mutation_run_one.sh.
+
+C3_cap3 | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: not caught
+D1_dropped_eq_lo | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: CAUGHT (8083 mismatch lines)
+D2_dropped_r1 | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: CAUGHT (64 mismatch lines)
+D3_dropped_plus1 | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: CAUGHT (53 mismatch lines)
+M0_control | fast_unit.py: not caught | smoke.py: not caught | exhaustive_small.py: not caught
+O1_offbyone_base | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (stops with AssertionError)
+O2_offbyone_hits | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (stops with AssertionError)
+O3_offbyone_top | fast_unit.py: not caught | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (62950 mismatch lines)
+W1_sign_lift_hi | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (84 mismatch lines)
+W2_sign_hits_lo | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (stops with AssertionError)
+W3_sign_hits_hi | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: CAUGHT (stops with AssertionError) | exhaustive_small.py: CAUGHT (23827 mismatch lines)
+W4_sign_lift_lo | fast_unit.py: CAUGHT (stops with AssertionError) | smoke.py: not caught | exhaustive_small.py: CAUGHT (stops with AssertionError)

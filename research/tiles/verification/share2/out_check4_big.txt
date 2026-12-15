@@ -1,0 +1,6 @@
+# group big: larger non-Hamiltonian cubic graphs (A and C only; B skipped when m > 20)
+flower snark J5 (20 v)         n=20 m=30 ham=False A=False B=None  minodd=None C=False same_inst=True OK  [15.7s]
+coxeter (28 v)                 n=28 m=42 ham=False A=False B=None  minodd=None C=False same_inst=True OK  [36.9s]
+heawood again (Ham control)    n=14 m=21 ham=True  A=True  B=None  minodd=None C=True  same_inst=True OK  [0.3s]
+
+graphs: 3  non-Hamiltonian: 2  Hamiltonian: 1  disagreements: 0  time: 52.9s

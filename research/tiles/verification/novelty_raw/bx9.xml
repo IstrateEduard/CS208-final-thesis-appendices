@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/bR9bOY12zCxyfrK/GGPrKabY7ak</id>
+  <title>arXiv Query: search_query=au:"Alberti Alessandro Giovanni"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T23:29:03Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:%22Alberti+Alessandro+Giovanni%22&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,5 @@
+k=5 base 10**18   m=   125:    0.376 s =    3009.1 us/column, largest R_i   1399, apply memo    49033 entries, answer True, filling ok True
+k=5 base 10**18   m=   250:    3.363 s =   13452.4 us/column, largest R_i   9283, apply memo   388308 entries, answer True, filling ok True  time ratio  8.94
+k=5 base 10**18   m=   500:   35.247 s =   70493.7 us/column, largest R_i  47782, apply memo  2904326 entries, answer True, filling ok True  time ratio 10.48
+   stopped: the next size would take too long
+exit 0

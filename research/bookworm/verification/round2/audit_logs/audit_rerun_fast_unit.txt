@@ -1,0 +1,3 @@
+ok  capped_hits agrees with enumeration on 148896 cases
+ok  column behaviour by intervals agrees with the definition on 21504 (base, column, level, e) cases; largest number of intervals: 21
+ALL PASS

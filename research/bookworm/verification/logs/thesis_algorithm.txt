@@ -1,0 +1,17 @@
+(1) hand examples, base 10 ('_' level-1 blank, [..] level-2 blank):
+    10_ + 10_ = 2_0     (the note's example)   definition: False | FUN Section 6.2 as printed: True  | thesis literal (T1): False | thesis charitable (T2): False
+    10[A] + 10_ = 2__                          definition: False | FUN Section 6.2 as printed: True  | thesis literal (T1): True  | thesis charitable (T2): True 
+    10_ + 10_ = 200                            definition: True  | FUN Section 6.2 as printed: True  | thesis literal (T1): False | thesis charitable (T2): True 
+    1[A]0_ + 100_ = 2500                       definition: True  | FUN Section 6.2 as printed: True  | thesis literal (T1): False | thesis charitable (T2): True 
+    10_ + 10_ = [2]_0                          definition: False | FUN Section 6.2 as printed: True  | thesis literal (T1): False | thesis charitable (T2): False
+(2) every level-2 instance with top a written 0/1:
+    base 2, 1 column(s): 128 instances; FUN printed: 0 wrong yes, 0 wrong no; thesis literal T1: 0 wrong yes, 7 wrong no; thesis charitable T2: 0 wrong yes, 0 wrong no (T2 errors on instances without a level-2 blank: 0)
+    base 2, 2 column(s): 8192 instances; FUN printed: 106 wrong yes, 0 wrong no; thesis literal T1: 18 wrong yes, 795 wrong no; thesis charitable T2: 42 wrong yes, 140 wrong no (T2 errors on instances without a level-2 blank: 0)
+        first wrong yes of FUN: base 2 | 0 0 1  +  0 0 _  =  0 _ _   (leftmost column is the boundary column C_{m+1})
+        first wrong no of T1: base 2 | 0 1 0  +  0 _ 0  =  0 _ 0   (leftmost column is the boundary column C_{m+1})
+        first wrong yes of T1: base 2 | 0 0 _  +  0 0 _  =  0 _ _2   (leftmost column is the boundary column C_{m+1})
+        first wrong no of T2: base 2 | 0 0 1  +  0 0 _  =  0 _2 _   (leftmost column is the boundary column C_{m+1})
+        first wrong yes of T2: base 2 | 0 0 _  +  0 0 _  =  0 _ _2   (leftmost column is the boundary column C_{m+1})
+    base 3, 1 column(s): 250 instances; FUN printed: 0 wrong yes, 0 wrong no; thesis literal T1: 0 wrong yes, 6 wrong no; thesis charitable T2: 0 wrong yes, 0 wrong no (T2 errors on instances without a level-2 blank: 0)
+    base 3, 2 column(s): 31250 instances; FUN printed: 306 wrong yes, 0 wrong no; thesis literal T1: 54 wrong yes, 1248 wrong no; thesis charitable T2: 72 wrong yes, 300 wrong no (T2 errors on instances without a level-2 blank: 0)
+    base 2, 3 column(s): 524288 instances; FUN printed: 14692 wrong yes, 0 wrong no; thesis literal T1: 2574 wrong yes, 66933 wrong no; thesis charitable T2: 5148 wrong yes, 20752 wrong no (T2 errors on instances without a level-2 blank: 0)

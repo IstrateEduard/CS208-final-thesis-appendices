@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Y4u5RMR+KJ9566oKLRyCPpXRLps</id>
+  <title>arXiv Query: search_query=abs:Tiles AND abs:combo&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T23:28:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:Tiles+AND+abs:combo&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.08759v1</id>
+    <title>Tree-based Text-Vision BERT for Video Search in Baidu Video Advertising</title>
+    <updated>2022-09-19T04:49:51Z</updated>
+    <link href="https://arxiv.org/abs/2209.08759v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.08759v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advancement of the communication technology and the popularity of the smart phones foster the booming of video ads. Baidu, as one of the leading search engine companies in the world, receives billions of search queries per day. How to pair the video ads with the user search is the core task of Baidu video advertising. Due to the modality gap, the query-to-video retrieval is much more challenging than traditional query-to-document retrieval and image-to-image search. Traditionally, the query-to-video retrieval is tackled by the query-to-title retrieval, which is not reliable when the quality of tiles are not high. With the rapid progress achieved in computer vision and natural language processing in recent years, content-based search methods becomes promising for the query-to-video retrieval. Benefited from pretraining on large-scale datasets, some visionBERT methods based on cross-modal attention have achieved excellent performance in many vision-language tasks not only in academia but also in industry. Nevertheless, the expensive computation cost of cross-modal attention makes it impractical for large-scale search in industrial applications. In this work, we present a tree-based combo-attention network (TCAN) which has been recently launched in Baidu's dynamic video advertising platform. It provides a practical solution to deploy the heavy cross-modal attention for the large-scale query-to-video search. After launching tree-based combo-attention network, click-through rate gets improved by 2.29\% and conversion rate get improved by 2.63\%.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-19T04:49:51Z</published>
+    <arxiv:comment>This revision is based on a manuscript submitted in October 2020, to ICDE 2021. We thank the Program Committee for their valuable comments</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Tan Yu</name>
+    </author>
+    <author>
+      <name>Jie Liu</name>
+    </author>
+    <author>
+      <name>Yi Yang</name>
+    </author>
+    <author>
+      <name>Yi Li</name>
+    </author>
+    <author>
+      <name>Hongliang Fei</name>
+    </author>
+    <author>
+      <name>Ping Li</name>
+    </author>
+  </entry>
+</feed>

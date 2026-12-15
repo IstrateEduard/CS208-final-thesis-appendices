@@ -1,0 +1,16 @@
+base  2: largest number of pieces 9; by level j=0..4: [6, 9, 9, 9, 9]; largest |end point| 4 (2n = 4); maximum reached only by columns with three blanks of three different levels: False; number of (pattern, j) reaching it: 100
+         other patterns reaching the maximum, e.g. [((1, 1, 1), 1), ((1, 1, 1), 2), ((1, 1, 1), 3), ((1, 1, 1), 4)]
+base  3: largest number of pieces 13; by level j=0..4: [7, 13, 13, 13, 13]; largest |end point| 6 (2n = 6); maximum reached only by columns with three blanks of three different levels: False; number of (pattern, j) reaching it: 100
+         other patterns reaching the maximum, e.g. [((1, 1, 1), 1), ((1, 1, 1), 2), ((1, 1, 1), 3), ((1, 1, 1), 4)]
+base  4: largest number of pieces 17; by level j=0..4: [7, 13, 17, 17, 17]; largest |end point| 8 (2n = 8); maximum reached only by columns with three blanks of three different levels: False; number of (pattern, j) reaching it: 60
+         other patterns reaching the maximum, e.g. [((1, 1, 2), 2), ((1, 1, 2), 3), ((1, 1, 2), 4), ((1, 1, 3), 3)]
+base  5: largest number of pieces 21; by level j=0..4: [7, 13, 21, 21, 21]; largest |end point| 10 (2n = 10); maximum reached only by columns with three blanks of three different levels: False; number of (pattern, j) reaching it: 60
+         other patterns reaching the maximum, e.g. [((1, 1, 2), 2), ((1, 1, 2), 3), ((1, 1, 2), 4), ((1, 1, 3), 3)]
+base  6: largest number of pieces 25; by level j=0..4: [7, 13, 25, 25, 25]; largest |end point| 12 (2n = 12); maximum reached only by columns with three blanks of three different levels: False; number of (pattern, j) reaching it: 60
+         other patterns reaching the maximum, e.g. [((1, 1, 2), 2), ((1, 1, 2), 3), ((1, 1, 2), 4), ((1, 1, 3), 3)]
+base  7: largest number of pieces 27; by level j=0..4: [7, 13, 25, 27, 27]; largest |end point| 14 (2n = 14); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30
+base  8: largest number of pieces 29; by level j=0..4: [7, 13, 25, 29, 29]; largest |end point| 16 (2n = 16); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30
+base  9: largest number of pieces 29; by level j=0..4: [7, 13, 25, 29, 29]; largest |end point| 18 (2n = 18); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30
+base 10: largest number of pieces 29; by level j=0..4: [7, 13, 25, 29, 29]; largest |end point| 20 (2n = 20); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30
+base 11: largest number of pieces 29; by level j=0..4: [7, 13, 25, 29, 29]; largest |end point| 22 (2n = 22); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30
+base 12: largest number of pieces 29; by level j=0..4: [7, 13, 25, 29, 29]; largest |end point| 24 (2n = 24); maximum reached only by columns with three blanks of three different levels: True; number of (pattern, j) reaching it: 30

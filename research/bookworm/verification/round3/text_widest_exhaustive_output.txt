@@ -1,0 +1,20 @@
+base 2, 1 column(s), level 1: 81 instances, largest state set 1, most pieces 9
+base 2, 1 column(s), level 2: 256 instances, largest state set 3, most pieces 9
+base 2, 1 column(s), level 3: 625 instances, largest state set 3, most pieces 9
+base 2, 1 column(s), level 4: 1296 instances, largest state set 3, most pieces 9
+base 3, 1 column(s), level 1: 192 instances, largest state set 1, most pieces 13
+base 3, 1 column(s), level 2: 500 instances, largest state set 3, most pieces 13
+base 3, 1 column(s), level 3: 1080 instances, largest state set 4, most pieces 13
+base 2, 2 column(s), level 1: 2187 instances, largest state set 1, most pieces 9
+base 2, 2 column(s), level 2: 16384 instances, largest state set 5, most pieces 9
+base 2, 2 column(s), level 3: 78125 instances, largest state set 5, most pieces 9
+base 4, 1 column(s), level 1: 375 instances, largest state set 1, most pieces 13
+base 4, 1 column(s), level 2: 864 instances, largest state set 4, most pieces 13
+base 4, 1 column(s), level 3: 1715 instances, largest state set 5, most pieces 17
+base 5, 1 column(s), level 1: 648 instances, largest state set 1, most pieces 13
+base 5, 1 column(s), level 2: 1372 instances, largest state set 4, most pieces 13
+base 5, 1 column(s), level 3: 2560 instances, largest state set 5, most pieces 21
+base 8, 1 column(s), level 1: 192 instances, largest state set 1, most pieces 13
+base 8, 1 column(s), level 2: 500 instances, largest state set 4, most pieces 13
+base 8, 1 column(s), level 3: 1080 instances, largest state set 5, most pieces 25
+total 110032 instances; largest state set 5; most pieces 25

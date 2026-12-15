@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/68Bm5zYBa6pjWRqLZfoeW0V+zQc</id>
+  <title>arXiv Query: search_query=abs:Tiles AND abs:teleport&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-11-18T23:28:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:Tiles+AND+abs:teleport&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.21721v1</id>
+    <title>All-optical quantum memory using bosonic quantum error correction codes</title>
+    <updated>2026-03-23T09:07:12Z</updated>
+    <link href="https://arxiv.org/abs/2603.21721v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.21721v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliable quantum memory is essential for scalable quantum networks and fault-tolerant photonic quantum computing. We present a quantitative analysis of an all-optical quantum memory architecture in which a Gottesman-Kitaev-Preskill (GKP) encoded qubit is stored in a fibre loop and periodically stabilized using teleportation-based error correction. By modelling fibre propagation as a pure-loss channel and representing each correction round as an effective logical map acting on the Bloch vector, we obtain a compact description of the full multi-round memory channel. We show that syndrome decoder optimization plays a crucial role in the experimentally relevant finite-squeezing regime. The optimal decoder deviates from standard square-grid GKP decoder in both tile-size and tile-shape, leading to significant improved logical performance. Using this optimized decoding strategy, we identify a squeezing-dependent optimal spacing between correction nodes that maximizes the memory lifetime. Remarkably, this optimal segment length is largely independent of the desired storage time, providing a simple and practical design rule for fibre-loop quantum memory. We further find a squeezing threshold of approximately 6.7 dB below which intermediate error correction becomes counterproductive, while above threshold the achievable storage time increases approximately exponentially with squeezing. For example, at 17 dB squeezing, storage times exceeding 400 ms can be achieved with logical infidelity below 1%. These results establish clear performance benchmarks and reveal the fundamental trade-off between photon loss, squeezing, and correction frequency in continuous-variable architectures. Our findings provide actionable design principles for near-term photonic quantum memory and clarify the path toward scalable all-optical fault-tolerant quantum storage.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-23T09:07:12Z</published>
+    <arxiv:comment>11 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Kaustav Chatterjee</name>
+    </author>
+    <author>
+      <name>Niklas Budinger</name>
+    </author>
+    <author>
+      <name>Kian Latifi Yaghin</name>
+    </author>
+    <author>
+      <name>Lucas Borg Clausen</name>
+    </author>
+    <author>
+      <name>Ulrik Lund Andersen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.10338v1</id>
+    <title>Perception of Visual Variables on Virtual Wall-Sized Tiled Displays in Immersive Environments</title>
+    <updated>2025-01-17T18:23:10Z</updated>
+    <link href="https://arxiv.org/abs/2501.10338v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.10338v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the perception of visual variables on wall-sized tiled displays within an immersive environment. We designed and conducted two formal user studies focusing on elementary visualization reading tasks in VR. The first study compared three different virtual display arrangements (Flat, Cylinder, and Cockpit). It showed that participants made smaller errors on virtual curved walls (Cylinder and Cockpit) compared to Flat. Following that, we compared the results with those from a previous study conducted in a real-world setting. The comparative analysis showed that virtual curved walls resulted in smaller errors than the real-world flat wall display, but with longer task completion time. The second study evaluated the impact of four 3D user interaction techniques (Selection, Walking, Steering, and Teleportation) on performing the elementary task on the virtual Flat wall display. The results confirmed that interaction techniques further improved task performance. Finally, we discuss the limitations and future work.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-17T18:23:10Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Dongyun Han</name>
+    </author>
+    <author>
+      <name>Anastasia Bezerianos</name>
+    </author>
+    <author>
+      <name>Petra Isenberg</name>
+    </author>
+    <author>
+      <name>Isaac Cho</name>
+    </author>
+  </entry>
+</feed>

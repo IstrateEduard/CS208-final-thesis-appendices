@@ -1,0 +1,8 @@
+base 2^60 + 1: mine True, bookworm.fast True
+base 2^512 + 1: mine True, bookworm.fast True
+base 2^1000 + 1: mine True, bookworm.fast True
+base 2^1023 + 1: mine True, bookworm.fast True
+base 2^1024 + 1: mine True, bookworm.fast True
+base 2^1025 + 1: mine True, bookworm.fast True
+base 2^1100 + 1: mine True, bookworm.fast True
+base 2^4000 + 1: mine True, bookworm.fast True

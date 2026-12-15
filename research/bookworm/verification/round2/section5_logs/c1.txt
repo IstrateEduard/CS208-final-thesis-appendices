@@ -1,0 +1,18 @@
+  n=2 m=1 k=1 cumulative {'n': 81, 'bad': 0, 'yes': 50, 'fill': 50, 'fillbad': 0} (0s)
+  n=2 m=1 k=2 cumulative {'n': 337, 'bad': 0, 'yes': 233, 'fill': 233, 'fillbad': 0} (0s)
+  n=2 m=1 k=3 cumulative {'n': 962, 'bad': 0, 'yes': 655, 'fill': 655, 'fillbad': 0} (0s)
+  n=2 m=1 k=4 cumulative {'n': 2258, 'bad': 0, 'yes': 1443, 'fill': 1443, 'fillbad': 0} (0s)
+  n=2 m=2 k=1 cumulative {'n': 4445, 'bad': 0, 'yes': 2661, 'fill': 2661, 'fillbad': 0} (1s)
+  n=2 m=2 k=2 cumulative {'n': 20829, 'bad': 0, 'yes': 13565, 'fill': 13565, 'fillbad': 0} (3s)
+  n=2 m=2 k=3 cumulative {'n': 98954, 'bad': 0, 'yes': 58729, 'fill': 58729, 'fillbad': 0} (18s)
+  n=3 m=1 k=1 cumulative {'n': 99146, 'bad': 0, 'yes': 58828, 'fill': 58828, 'fillbad': 0} (18s)
+  n=3 m=1 k=2 cumulative {'n': 99646, 'bad': 0, 'yes': 59153, 'fill': 59153, 'fillbad': 0} (18s)
+  n=3 m=1 k=3 cumulative {'n': 100726, 'bad': 0, 'yes': 59860, 'fill': 59860, 'fillbad': 0} (18s)
+  n=3 m=1 k=4 cumulative {'n': 102784, 'bad': 0, 'yes': 61141, 'fill': 61141, 'fillbad': 0} (19s)
+  n=4 m=1 k=1 cumulative {'n': 103159, 'bad': 0, 'yes': 61305, 'fill': 61305, 'fillbad': 0} (19s)
+  n=4 m=1 k=2 cumulative {'n': 104023, 'bad': 0, 'yes': 61813, 'fill': 61813, 'fillbad': 0} (19s)
+  n=4 m=1 k=3 cumulative {'n': 105738, 'bad': 0, 'yes': 62875, 'fill': 62875, 'fillbad': 0} (19s)
+  n=3 m=2 k=1 cumulative {'n': 118026, 'bad': 0, 'yes': 67639, 'fill': 67639, 'fillbad': 0} (20s)
+  n=3 m=2 k=2 cumulative {'n': 180526, 'bad': 0, 'yes': 101762, 'fill': 101762, 'fillbad': 0} (32s)
+(c1) exhaustive: {'n': 180526, 'bad': 0, 'yes': 101762, 'fill': 101762, 'fillbad': 0}; my brute force vs ref_impl.bf_literal disagreements: 0
+python3 section5_test_abcd.py c1  30.04s user 0.08s system 94% cpu 31.807 total

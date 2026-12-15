@@ -1,0 +1,7 @@
+base 2: best over all patterns 9; best over columns with three blanks of levels 1,2,3 (beta_3): 9
+base 3: best over all patterns 13; best over columns with three blanks of levels 1,2,3 (beta_3): 13
+base 4: best over all patterns 17; best over columns with three blanks of levels 1,2,3 (beta_3): 17
+base 5: best over all patterns 21; best over columns with three blanks of levels 1,2,3 (beta_3): 21
+base 6: best over all patterns 25; best over columns with three blanks of levels 1,2,3 (beta_3): 25
+base 7: best over all patterns 27; best over columns with three blanks of levels 1,2,3 (beta_3): 27
+base 8: best over all patterns 29; best over columns with three blanks of levels 1,2,3 (beta_3): 29

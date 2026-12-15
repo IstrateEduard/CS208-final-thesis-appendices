@@ -1,0 +1,68 @@
+base 10^18     k=2 one   m=  4000:    0.072 s  =    18.1 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 4001
+base 10^18     k=2 one   m=  8000:    0.148 s  =    18.5 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 8001
+base 10^18     k=2 one   m= 16000:    0.323 s  =    20.2 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 16001
+base 10^18     k=2 one   m= 32000:    0.681 s  =    21.3 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 32001
+    time ratios when the number of columns doubles: ['2.05', '2.18', '2.11']
+base 10^18     k=2 dense m=  4000:    0.089 s  =    22.2 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 3038
+base 10^18     k=2 dense m=  8000:    0.182 s  =    22.7 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 5995
+base 10^18     k=2 dense m= 16000:    0.382 s  =    23.9 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 12000
+base 10^18     k=2 dense m= 32000:    0.799 s  =    25.0 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 24031
+    time ratios when the number of columns doubles: ['2.04', '2.10', '2.09']
+base 10^18     k=2 same  m=  4000:    0.022 s  =     5.6 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=2 same  m=  8000:    0.045 s  =     5.6 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=2 same  m= 16000:    0.096 s  =     6.0 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=2 same  m= 32000:    0.182 s  =     5.7 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+    time ratios when the number of columns doubles: ['2.00', '2.15', '1.90']
+base 10^18     k=3 one   m=  4000:    0.143 s  =    35.8 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 4001
+base 10^18     k=3 one   m=  8000:    0.316 s  =    39.5 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 8001
+base 10^18     k=3 one   m= 16000:    0.648 s  =    40.5 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 16001
+base 10^18     k=3 one   m= 32000:    1.489 s  =    46.5 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 32001
+    time ratios when the number of columns doubles: ['2.21', '2.05', '2.30']
+base 10^18     k=3 dense m=  4000:    0.244 s  =    60.9 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 3040
+base 10^18     k=3 dense m=  8000:    0.486 s  =    60.7 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 5951
+base 10^18     k=3 dense m= 16000:    1.032 s  =    64.5 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 12018
+base 10^18     k=3 dense m= 32000:    2.314 s  =    72.3 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 24046
+    time ratios when the number of columns doubles: ['1.99', '2.13', '2.24']
+base 10^18     k=3 same  m=  4000:    0.023 s  =     5.6 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=3 same  m=  8000:    0.046 s  =     5.7 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=3 same  m= 16000:    0.093 s  =     5.8 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+base 10^18     k=3 same  m= 32000:    0.186 s  =     5.8 us/column   answer True  filling ok: True  widest   2  pieces  7  distinct columns 2
+    time ratios when the number of columns doubles: ['2.02', '2.05', '1.99']
+base 10^6      k=2 dense m=  4000:    0.084 s  =    20.9 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 2987
+base 10^6      k=2 dense m=  8000:    0.167 s  =    20.9 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 6030
+base 10^6      k=2 dense m= 16000:    0.355 s  =    22.2 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 11972
+base 10^6      k=2 dense m= 32000:    0.769 s  =    24.0 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 23999
+    time ratios when the number of columns doubles: ['2.00', '2.13', '2.17']
+base 10^6      k=3 dense m=  4000:    0.228 s  =    57.1 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 3004
+base 10^6      k=3 dense m=  8000:    0.470 s  =    58.8 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 5981
+base 10^6      k=3 dense m= 16000:    0.980 s  =    61.3 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 12033
+base 10^6      k=3 dense m= 32000:    2.211 s  =    69.1 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 24047
+    time ratios when the number of columns doubles: ['2.06', '2.08', '2.26']
+base 2^2000+1  k=2 dense m=  4000:    0.112 s  =    28.0 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 3029
+base 2^2000+1  k=2 dense m=  8000:    0.236 s  =    29.5 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 6041
+base 2^2000+1  k=2 dense m= 16000:    0.493 s  =    30.8 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 12039
+base 2^2000+1  k=2 dense m= 32000:    0.974 s  =    30.4 us/column   answer True  filling ok: True  widest   6  pieces 13  distinct columns 23883
+    time ratios when the number of columns doubles: ['2.10', '2.09', '1.98']
+base 2^2000+1  k=3 dense m=  4000:    0.282 s  =    70.5 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 3079
+base 2^2000+1  k=3 dense m=  8000:    0.566 s  =    70.7 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 6046
+base 2^2000+1  k=3 dense m= 16000:    1.180 s  =    73.8 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 11909
+base 2^2000+1  k=3 dense m= 32000:    2.595 s  =    81.1 us/column   answer True  filling ok: True  widest  54  pieces 17  distinct columns 24047
+    time ratios when the number of columns doubles: ['2.01', '2.09', '2.20']
+base 10^18 k=1 dense m=  4000: solve_fast   0.082 s =   20.4 us/column, answer True, filling valid (integer check): True; exactly_one_fast   0.073 s -> False
+base 10^18 k=1 dense m=  8000: solve_fast   0.170 s =   21.2 us/column, answer True, filling valid (integer check): True; exactly_one_fast   0.132 s -> False
+base 10^18 k=1 dense m= 16000: solve_fast   0.365 s =   22.8 us/column, answer True, filling valid (integer check): True; exactly_one_fast   0.318 s -> False
+base 10^18 k=1 dense m= 32000: solve_fast   0.879 s =   27.5 us/column, answer True, filling valid (integer check): True; exactly_one_fast   0.780 s -> False
+peak traced memory, base 10^18 k=3 dense m=8000: 48.1 MB
+peak traced memory, base 10^18 k=3 dense m=32000: 187.4 MB
+base 10 k=1 dense m=  2000: restoration.solve   1.156 s (  577.9 us/column), solve_fast   0.012 s; answers True True
+base 10 k=1 dense m=  4000: restoration.solve   2.369 s (  592.3 us/column), solve_fast   0.021 s; answers True True
+base 10 k=1 dense m=  8000: restoration.solve   4.637 s (  579.6 us/column), solve_fast   0.037 s; answers True True
+base 10 k=1 dense m= 16000: restoration.solve   9.920 s (  620.0 us/column), solve_fast   0.067 s; answers True True
+base 10 k=2 one-blank m=  1000: restoration.solve   0.051 s (   50.6 us/column), answer True, filling ok True
+base 10 k=2 one-blank m=  2000: restoration.solve   0.099 s (   49.5 us/column), answer True, filling ok True
+base 10 k=2 one-blank m=  4000: restoration.solve   0.200 s (   50.0 us/column), answer True, filling ok True
+base 10 k=2 one-blank m=  8000: restoration.solve   0.410 s (   51.3 us/column), answer True, filling ok True
+base 10 k=3 one-blank m=  1000: restoration.solve   0.093 s (   92.8 us/column), answer True, filling ok True
+base 10 k=3 one-blank m=  2000: restoration.solve   0.188 s (   94.1 us/column), answer True, filling ok True
+base 10 k=3 one-blank m=  4000: restoration.solve   0.413 s (  103.4 us/column), answer True, filling ok True
+base 10 k=3 one-blank m=  8000: restoration.solve   0.889 s (  111.2 us/column), answer True, filling ok True

@@ -1,0 +1,3 @@
+mode planted_cover, level 5: 3000 instances (1634 yes, 1366 no; 133 redrawn for >20000 solutions); literal enumeration run on 1908, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; witnesses checked 1634, wrong 0; uniqueness-test mismatches 0; largest R_i 27; bases 2:327,3:362,4:337,5:361,6:350,7:348,8:322,9:311,10:282; 16s
+mode planted_cover, level 6: 3000 instances (1602 yes, 1398 no; 133 redrawn for >20000 solutions); literal enumeration run on 1876, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; witnesses checked 1602, wrong 0; uniqueness-test mismatches 0; largest R_i 20; bases 2:387,3:342,4:353,5:355,6:328,7:304,8:333,9:298,10:300; 15s
+TOTAL instances 6000, total mismatches 0 (seed 108, mode planted_cover)

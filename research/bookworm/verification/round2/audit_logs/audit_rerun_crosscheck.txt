@@ -1,0 +1,7 @@
+level 1: 20000 instances (10668 yes, 9332 no); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked by the definition: 10668, wrong: 0; largest state set kept by solve: 1; uniqueness tests (both) vs exact count, mismatches: 0
+level 2: 20000 instances (8359 yes, 11641 no); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked by the definition: 16718, wrong: 0; largest state set kept by solve: 6; separately coded programs compared on 14186, mismatches: 0
+         level-2 instances inside the paper's model (top cell a written 0 or 1): 14186; algorithm printed in the FUN paper: 159 wrong yes, 0 wrong no; algorithm of the 2025 thesis: 46 wrong yes, 493 wrong no
+level 3: 20000 instances (7054 yes, 12946 no); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked by the definition: 14108, wrong: 0; largest state set kept by solve: 16; separately coded programs compared on 14222, mismatches: 0
+level 4: 5000 instances (1638 yes, 3362 no); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked by the definition: 3276, wrong: 0; largest state set kept by solve: 16; separately coded programs compared on 3562, mismatches: 0
+instances: random cells   total mismatches of the two algorithms of the note: 0   time: 273s
+exit 0

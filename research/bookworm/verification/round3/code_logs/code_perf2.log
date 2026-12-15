@@ -1,0 +1,9 @@
+(a) restoration.solve, level 1, base 2, every cell a level-1 blank (so the filling grows by 3 cells per column)
+  m=  5000: restoration.solve   0.371 s =    74.1 us/column (filling valid True);  solve_fast  0.021 s =   4.3 us/column (filling valid True)
+  m= 10000: restoration.solve   1.927 s =   192.7 us/column (filling valid True);  solve_fast  0.072 s =   7.2 us/column (filling valid True)
+  m= 20000: restoration.solve   8.537 s =   426.9 us/column (filling valid True);  solve_fast  0.147 s =   7.3 us/column (filling valid True)
+  m= 40000: restoration.solve  46.531 s =  1163.3 us/column (filling valid True);  solve_fast  0.253 s =   6.3 us/column (filling valid True)
+  m= 80000: restoration.solve 232.597 s =  2907.5 us/column (filling valid True);  solve_fast  0.404 s =   5.0 us/column (filling valid True)
+(b) solve_fast memory, base 10^18, k = 3, dense, 16,000 columns
+  profile cache alone: 56.4 MB for 11916 cached columns; distinct blank patterns among them: 38
+  whole solve_fast: peak 94.2 MB

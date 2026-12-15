@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gssLyUwBJvzn4mpsTqKGtjXWmG0</id>
+  <title>arXiv Query: search_query=abs:"sharing number"&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-11-18T23:28:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22sharing+number%22&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2209.07763v1</id>
+    <title>Weak-star quasi norm attaining operators</title>
+    <updated>2022-09-16T07:46:02Z</updated>
+    <link href="https://arxiv.org/abs/2209.07763v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.07763v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For Banach spaces $X$ and $Y$, a bounded linear operator $T\colon X \longrightarrow Y^*$ is said to weak-star quasi attain its norm if the $σ(Y^*,Y)$-closure of the image by $T$ of the unit ball of $X$ intersects the sphere of radius $\|T\|$ centred at the origin in $Y^*$. This notion is inspired by the quasi-norm attainment of operators introduced and studied in \cite{CCJM}. As a main result, we prove that the set of weak-star quasi norm attaining operators is dense in the space of bounded linear operators regardless of the choice of the Banach spaces, furthermore, that the approximating operator can be chosen with additional properties. This allows us to distinguish the properties of weak-star quasi norm attaining operators from those of quasi norm attaining operators. It is also shown that, under certain conditions, weak-star quasi norm attaining operators share numbers of equivalent properties with other types of norm attaining operators, but that there are also a number of situations in which they behave differently from the others.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-16T07:46:02Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>J. Math. Anal. Appl. 529 (2024), 126874</arxiv:journal_ref>
+    <author>
+      <name>Geunsu Choi</name>
+    </author>
+    <author>
+      <name>Mingu Jung</name>
+    </author>
+    <author>
+      <name>Sun Kwang Kim</name>
+    </author>
+    <author>
+      <name>Miguel Martin</name>
+    </author>
+    <arxiv:doi>10.1016/j.jmaa.2022.126874</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jmaa.2022.126874" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.00615v4</id>
+    <title>Distributed Symmetric Key Establishment: A scalable, quantum-proof key distribution system</title>
+    <updated>2024-07-30T01:21:58Z</updated>
+    <link href="https://arxiv.org/abs/2205.00615v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.00615v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose and implement a protocol for a scalable, cost-effective, information-theoretically secure key distribution and management system. The system, called Distributed Symmetric Key Establishment (DSKE), relies on pre-shared random numbers between DSKE clients and a group of Security Hubs. Any group of DSKE clients can use the DSKE protocol to distill from the pre-shared numbers a secret key. The clients are protected from Security Hub compromise via a secret sharing scheme that allows the creation of the final key without the need to trust individual Security Hubs. Precisely, if the number of compromised Security Hubs does not exceed a certain threshold, confidentiality is guaranteed to DSKE clients and, at the same time, robustness against denial-of-service (DoS) attacks. The DSKE system can be used for quantum-secure communication, can be easily integrated into existing network infrastructures, and can support arbitrary groups of communication parties that have access to a key. We discuss the high-level protocol, analyze its security, including its robustness against disruption. A proof-of-principle demonstration of secure communication between two distant clients with a DSKE-based VPN using Security Hubs on Amazon Web Server (AWS) nodes thousands of kilometres away from them was performed, demonstrating the feasibility of DSKE-enabled secret sharing one-time-pad encryption with a data rate above 50 Mbit/s and a latency below 70 ms.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-02T01:46:11Z</published>
+    <arxiv:comment>Our protocol has been renamed Distributed Symmetric Key Establishment (DSKE). 11 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Hoi-Kwong Lo</name>
+    </author>
+    <author>
+      <name>Mattia Montagna</name>
+    </author>
+    <author>
+      <name>Manfred von Willich</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.04426v1</id>
+    <title>Presenting the Multi-Objective Optimization Model of Search and Rescue Network</title>
+    <updated>2021-03-07T18:53:40Z</updated>
+    <link href="https://arxiv.org/abs/2103.04426v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.04426v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Search and Rescue Network (SAR) is a kind of emergency network that pursuit people in need or imminent danger. This paper aims using a priori optimization to demonstrate the optimal assignment of HFDF receivers to the Generalized Search and Rescue (GSAR) network, which is independent of the weighting of the transmitter areas. The mathematical model seeks two objectives, the first one is maximizing the expected number of LOBs for HFDF receivers. The second is providing a fair share number of HFDF receivers allowed to cover the frequency. The result shown the efficiency of presented model ran by CPLEX toolbox of MATLAB 2020 software.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-07T18:53:40Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Md Mashum Billal</name>
+    </author>
+    <author>
+      <name>Maryam Maleki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.13096v1</id>
+    <title>Unsupervised Deep Learning for MR Angiography with Flexible Temporal Resolution</title>
+    <updated>2020-03-29T18:08:59Z</updated>
+    <link href="https://arxiv.org/abs/2003.13096v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.13096v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Time-resolved MR angiography (tMRA) has been widely used for dynamic contrast enhanced MRI (DCE-MRI) due to its highly accelerated acquisition. In tMRA, the periphery of the k-space data are sparsely sampled so that neighbouring frames can be merged to construct one temporal frame. However, this view-sharing scheme fundamentally limits the temporal resolution, and it is not possible to change the view-sharing number to achieve different spatio-temporal resolution trade-off. Although many deep learning approaches have been recently proposed for MR reconstruction from sparse samples, the existing approaches usually require matched fully sampled k-space reference data for supervised training, which is not suitable for tMRA. This is because high spatio-temporal resolution ground-truth images are not available for tMRA. To address this problem, here we propose a novel unsupervised deep learning using optimal transport driven cycle-consistent generative adversarial network (cycleGAN). In contrast to the conventional cycleGAN with two pairs of generator and discriminator, the new architecture requires just a single pair of generator and discriminator, which makes the training much simpler and improves the performance. Reconstruction results using in vivo tMRA data set confirm that the proposed method can immediately generate high quality reconstruction results at various choices of view-sharing numbers, allowing us to exploit better trade-off between spatial and temporal resolution in time-resolved MR angiography.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-29T18:08:59Z</published>
+    <arxiv:primary_category term="eess.IV"/>
+    <author>
+      <name>Eunju Cha</name>
+    </author>
+    <author>
+      <name>Hyungjin Chung</name>
+    </author>
+    <author>
+      <name>Eung Yeop Kim</name>
+    </author>
+    <author>
+      <name>Jong Chul Ye</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1609.08845v1</id>
+    <title>On Shared Rate Time Series for Mobile Users in Poisson Networks</title>
+    <updated>2016-09-28T10:10:35Z</updated>
+    <link href="https://arxiv.org/abs/1609.08845v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.08845v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper focuses on modeling and analysis of the temporal performance variations experienced by a mobile user in a wireless network and its impact on system level design. We consider a simple stochastic geometry model: the infrastructure nodes are Poisson distributed while the user's motion is the simplest possible i.e., constant velocity on a straight line. We first characterize variations in the SNR process, and associated downlink Shannon rate, resulting from variations in the infrastructure geometry seen by the mobile. Specifically, by making a connection between stochastic geometry and queueing theory the level crossings of the SNR process are shown to form an alternating renewal process whose distribution can be completely characterized. For large or small SNR levels, and associated rare events, we further derive simple distributional (exponential) models. We then characterize the second major contributor to variation, associated with changes in the number of other users sharing infrastructure. Combining these two effects, we study what are the dominant factors (infrastructure geometry or sharing number) given mobile experiences a very high or low shared rate. These results are then used to evaluate and optimize the system-level Quality of Service (QoS) and system-level capacity to support mobile users sharing wireless infrastructure, including mobile devices streaming video which proactively buffer content to prevent rebuffering and mobiles which are downloading large files. Finally, we use simulation to assess the fidelity of this model and its robustness to factors which are presently taken into account.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-09-28T10:10:35Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Pranav Madadi</name>
+    </author>
+    <author>
+      <name>François Baccelli</name>
+    </author>
+    <author>
+      <name>Gustavo de Veciana</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0710.5895v1</id>
+    <title>Source-to-source optimizing transformations of Prolog programs based on abstract interpretation</title>
+    <updated>2007-10-31T15:59:50Z</updated>
+    <link href="https://arxiv.org/abs/0710.5895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0710.5895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Making a Prolog program more efficient by transforming its source code, without changing its operational semantics, is not an obvious task. It requires the user to have a clear understanding of how the Prolog compiler works, and in particular, of the effects of impure features like the cut. The way a Prolog code is written - e.g., the order of clauses, the order of literals in a clause, the use of cuts or negations - influences its efficiency. Furthermore, different optimization techniques may be redundant or conflicting when they are applied together, depending on the way a procedure is called - e.g., inserting cuts and enabling indexing. We present an optimiser, based on abstract interpretation, that automatically performs safe code transformations of Prolog procedures in the context of some class of input calls. The method is more effective if procedures are annotated with additional information about modes, types, sharing, number of solutions and the like. Thus the approach is similar to Mercury. It applies to any Prolog program, however.</summary>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-10-31T15:59:50Z</published>
+    <arxiv:comment>Paper presented at the 17th Workshop on Logic-based Methods in Programming Environments (WLPE2007)</arxiv:comment>
+    <arxiv:primary_category term="cs.PL"/>
+    <author>
+      <name>Francois Gobert</name>
+    </author>
+    <author>
+      <name>Baudouin Le Charlier</name>
+    </author>
+  </entry>
+</feed>

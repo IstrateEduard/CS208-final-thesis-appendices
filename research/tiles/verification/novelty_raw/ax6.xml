@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/lMpgmehRDshZEaiUhRAb0tvPkZE</id>
+  <title>arXiv Query: search_query=abs:teleport AND (abs:NP-complete OR abs:NP-hard)&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-11-18T23:28:20Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:teleport+AND+(abs:NP-complete+OR+abs:NP-hard)&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.00501v2</id>
+    <title>Joint Optimization of Qubit Leasing and Quantum Circuit Distribution</title>
+    <updated>2026-08-10T03:21:17Z</updated>
+    <link href="https://arxiv.org/abs/2606.00501v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.00501v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider an agent, who would like to execute a given quantum circuit using resources leased from a set of quantum computers (QCs) connected by a quantum network. For this purpose, the agent needs to make the following four key decisions: (i) how many qubits to lease from each QC, (ii) at which QCs to store different circuit qubits in different time slots, (iii) at which QC to execute each gate in the circuit, and (iv) when to teleport qubits between different pairs of QCs. We refer to this problem facing the agent as the joint qubit leasing and quantum circuit distribution (JQLQCD) problem, and provide a comprehensive integer linear programming (ILP) formulation for it. We show that the JQLQCD problem is NP-complete. Next, we identify several special cases in which the problem can be optimally solved in closed form or via polynomial-time algorithms. Also, we propose a greedy algorithm with local search refinement to solve large instances of the general JQLQCD problem. Finally, using extensive numerical computations, we show that the proposed greedy algorithm achieves solutions within $15 \, \%$ of simulated annealing on general problem instances, while being $8-40\times$ faster, and that it attains the optimal solution in two of the special cases for which polynomial-time optimal algorithms are available.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-30T03:27:45Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Anoushka Dey</name>
+    </author>
+    <author>
+      <name>Gaurav S. Kasbekar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.17856v2</id>
+    <title>Exact Non-Identity Check and Gate-Teleportation-Based Indistinguishability Obfuscation are NP-hard for Low-T-Depth Quantum Circuits</title>
+    <updated>2026-09-24T17:31:11Z</updated>
+    <link href="https://arxiv.org/abs/2511.17856v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.17856v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 2021, Broadbent and Kazmi developed a gate-teleportation-based protocol for computational indistinguishability obfuscation of quantum circuits. This protocol is efficient for Clifford+T circuits with logarithmically many T-gates, where the limiting factor in the efficiency of the protocol is the difficulty, on input a quantum circuit $C$, of the classical task of producing a description of the unitary obtained by conjugating a Pauli $P$ (corresponding to a Bell-measurement outcome) by $C$, where this description only depends on the input-output functionality of $CPC^{\dagger}$. The task above, in turn, is at least as hard as the problem of determining whether two $n$-qubit quantum circuits are perfectly equivalent up to global phase. In 2009, Tanaka defined the corresponding decision problem Exact Non-Identity Check (ENIC) and showed that ENIC is NQP-complete and thus NP-hard as well. Motivated by the 2021 protocol, we consider in this work what happens when we pass from low T-count to low T-depth. We show that, for Clifford+T-circuits of T-depth $O(\log(n))$, deciding ENIC remains NP-hard. In particular, we show this by relating certain decision problems on Pauli coefficients of Clifford+T unitaries to well-known hardness results for codeword weights in binary linear codes. This effectively rules out the possibility, for Clifford+T-circuits of logarithmic T-depth, of either efficient ENIC or efficient gate-teleportation based computational indistinguishability obfuscation, unless P=NP. It also provides a new, independent proof of the hardness of ENIC, even at low T-depth. Along the way, we prove the NP-hardness of some related circuit problems.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-22T00:51:30Z</published>
+    <arxiv:comment>19 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>IEEE Trans. Inf. Theory 72(10) (2026) pp. 7650-7668</arxiv:journal_ref>
+    <author>
+      <name>Joshua Nevin</name>
+    </author>
+    <arxiv:doi>10.1109/TIT.2026.3723681</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TIT.2026.3723681" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.05875v2</id>
+    <title>A Genetic Approach to Minimising Gate and Qubit Teleportations for Multi-Processor Quantum Circuit Distribution</title>
+    <updated>2025-07-31T11:00:07Z</updated>
+    <link href="https://arxiv.org/abs/2405.05875v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.05875v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed Quantum Computing (DQC) provides a means for scaling available quantum computation by interconnecting multiple quantum processor units (QPUs). A key challenge in this domain is efficiently allocating logical qubits from quantum circuits to the physical qubits within QPUs, a task known to be NP-hard. Traditional approaches, primarily focused on graph partitioning strategies, have sought to reduce the number of required Bell pairs for executing non-local CNOT operations, a form of gate teleportation. However, these methods have limitations in terms of efficiency and scalability. Addressing this, our work jointly considers gate and qubit teleportations introducing a novel meta-heuristic algorithm to minimise the network cost of executing a quantum circuit. By allowing dynamic reallocation of qubits along with gate teleportations during circuit execution, our method significantly enhances the overall efficacy and potential scalability of DQC frameworks. In our numerical analysis, we demonstrate that integrating qubit teleportations into our genetic algorithm for optimising circuit blocking reduces the required resources, specifically the number of EPR pairs, compared to traditional graph partitioning methods. Our results, derived from both benchmark and randomly generated circuits, show that as circuit complexity increases - demanding more qubit teleportations - our approach effectively optimises these teleportations throughout the execution, thereby enhancing performance through strategic circuit partitioning. This is a step forward in the pursuit of a global quantum compiler which will ultimately enable the efficient use of a 'quantum data center' in the future.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-09T16:03:41Z</published>
+    <arxiv:comment>9 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Oliver Crampton</name>
+    </author>
+    <author>
+      <name>Panagiotis Promponas</name>
+    </author>
+    <author>
+      <name>Richard Chen</name>
+    </author>
+    <author>
+      <name>Paul Polakos</name>
+    </author>
+    <author>
+      <name>Leandros Tassiulas</name>
+    </author>
+    <author>
+      <name>Louis Samuel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1305.5941v3</id>
+    <title>Computing quantum discord is NP-complete</title>
+    <updated>2014-03-28T17:11:09Z</updated>
+    <link href="https://arxiv.org/abs/1305.5941v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1305.5941v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the computational complexity of quantum discord (a measure of quantum correlation beyond entanglement), and prove that computing quantum discord is NP-complete. Therefore, quantum discord is computationally intractable: the running time of any algorithm for computing quantum discord is believed to grow exponentially with the dimension of the Hilbert space so that computing quantum discord in a quantum system of moderate size is not possible in practice. As by-products, some entanglement measures (namely entanglement cost, entanglement of formation, relative entropy of entanglement, squashed entanglement, classical squashed entanglement, conditional entanglement of mutual information, and broadcast regularization of mutual information) and constrained Holevo capacity are NP-hard/NP-complete to compute. These complexity-theoretic results are directly applicable in common randomness distillation, quantum state merging, entanglement distillation, superdense coding, and quantum teleportation; they may offer significant insights into quantum information processing. Moreover, we prove the NP-completeness of two typical problems: linear optimization over classical states and detecting classical states in a convex set, providing evidence that working with classical states is generically computationally intractable.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-05-25T15:54:58Z</published>
+    <arxiv:comment>The (published) journal version http://iopscience.iop.org/1367-2630/16/3/033027/article is more updated than the arXiv versions, and is accompanied with a general scientific summary for non-specialists in computational complexity</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>New Journal of Physics 16, 033027 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Yichen Huang</name>
+    </author>
+    <arxiv:doi>10.1088/1367-2630/16/3/033027</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1367-2630/16/3/033027" title="doi"/>
+  </entry>
+</feed>

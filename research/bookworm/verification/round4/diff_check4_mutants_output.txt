@@ -1,0 +1,124 @@
+instances: 36547 small (truth: the definition), 12000 random with bases 5 to 10^18 (truth: unchanged solve_fast); prepared in 3s
+
+M0   nothing (control)
+     small: wrong answers 0, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 0, wrong fillings 0, crashes 0 of 12000
+     => no difference found   (the script says: changes no answer)
+W1   wrong sign in lift (hi - dlo)
+     small: wrong answers 24, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 298, wrong fillings 5, crashes 45 of 12000
+     first wrong answer (small): level 2, base 4: [3] + [_] = [0 | _]: truth True, changed program: False
+     first wrong filling (big): level 4, base 5: [C B C 4 3] + [C 4 A 1 2] = [_ | 0 B 2 1 B]: truth True, changed program: {(4, 0): 0, (4, 1): 0, (2, 0): 2}
+     first wrong crash (big): level 1, base 61: [13 _ _ 0 _ 59] + [_ 60 42 0 _ 1] = [_ | _ _ 11 1 41 _]: truth True, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+W2   wrong sign in capped_hits (lo - dhi)
+     small: wrong answers 11242, wrong fillings 1550, crashes 792 of 36547;   random: wrong answers 5578, wrong fillings 165, crashes 24 of 12000
+     first wrong answer (small): level 1, base 2: [0] + [_] = [0 | 0]: truth True, changed program: False
+     first wrong filling (small): level 2, base 2: [1] + [_] = [A | 0]: truth True, changed program: {(1, 2): 0}
+     first wrong crash (small): level 1, base 2: [1] + [_] = [0 | 0]: truth False, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+W3   wrong sign in capped_hits (hi - dlo)
+     small: wrong answers 6580, wrong fillings 65, crashes 0 of 36547;   random: wrong answers 3960, wrong fillings 106, crashes 0 of 12000
+     first wrong answer (small): level 1, base 2: [0] + [1] = [0 | _]: truth True, changed program: False
+     first wrong filling (small): level 3, base 2: [_] + [B] = [0 | A]: truth True, changed program: {(0, 1): 0}
+     => WRONG on some instance   (the script says: makes the program wrong)
+W4   wrong sign in lift (lo - dhi)
+     small: wrong answers 28, wrong fillings 19, crashes 9 of 36547;   random: wrong answers 462, wrong fillings 32, crashes 269 of 12000
+     first wrong answer (small): level 2, base 4: [0] + [_] = [1 | _]: truth False, changed program: True
+     first wrong filling (small): level 2, base 4: [_] + [_] = [1 | A]: truth True, changed program: {(0, 2): 3}
+     first wrong crash (small): level 1, base 4: [0] + [_] = [0 | _]: truth True, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+W5   sign of the sum cell
+     small: wrong answers 18520, wrong fillings 375, crashes 0 of 36547;   random: wrong answers 6590, wrong fillings 75, crashes 0 of 12000
+     first wrong answer (small): level 1, base 2: [0] + [1] = [0 | 1]: truth True, changed program: False
+     first wrong filling (small): level 2, base 2: [_] + [_] = [A | _]: truth True, changed program: {(1, 2): 0}
+     => WRONG on some instance   (the script says: makes the program wrong)
+O1   off by one in the four special values
+     small: wrong answers 7761, wrong fillings 314, crashes 369 of 36547;   random: wrong answers 1349, wrong fillings 1146, crashes 56 of 12000
+     first wrong answer (small): level 1, base 2: [1] + [1] = [1 | 0]: truth True, changed program: False
+     first wrong filling (small): level 2, base 3: [2] + [2] = [1 | A]: truth True, changed program: {(0, 2): 0}
+     first wrong crash (small): level 1, base 3: [2] + [2] = [0 | 0]: truth False, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+O2   off by one in capped_hits (lower end)
+     small: wrong answers 19785, wrong fillings 123, crashes 3084 of 36547;   random: wrong answers 5538, wrong fillings 480, crashes 671 of 12000
+     first wrong answer (small): level 1, base 2: [0] + [0] = [0 | 0]: truth True, changed program: False
+     first wrong filling (small): level 2, base 3: [2] + [2] = [A | _]: truth True, changed program: {(1, 2): 0}
+     first wrong crash (small): level 1, base 2: [0] + [1] = [0 | 0]: truth False, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+O3   off by one in solve_fast (upper end of the reachable interval)
+     small: wrong answers 13963, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 3873, wrong fillings 0, crashes 0 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [0] = [0 | 0]: truth True, changed program: False
+     => WRONG on some instance   (the script says: makes the program wrong)
+O4   off by one in solve_fast (lower end of the reachable interval)
+     small: wrong answers 13366, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 3833, wrong fillings 0, crashes 0 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [0] = [0 | 0]: truth True, changed program: False
+     => WRONG on some instance   (the script says: makes the program wrong)
+D1   capped_hits: case x = lo - dhi dropped
+     small: wrong answers 996, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 465, wrong fillings 17, crashes 0 of 12000
+     first wrong answer (small): level 2, base 2: [1] + [_] = [1 | _]: truth True, changed program: False
+     first wrong filling (big): level 4, base 61: [C _ B 1] + [0 _ 37 1] = [0 | A A C _]: truth True, changed program: {(3, 0): 0, (1, 2): 60}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D2   capped_hits: case r = 1 dropped
+     small: wrong answers 24, wrong fillings 12, crashes 0 of 36547;   random: wrong answers 303, wrong fillings 62, crashes 0 of 12000
+     first wrong answer (small): level 3, base 3: [2] + [_] = [1 | A]: truth False, changed program: True
+     first wrong filling (small): level 3, base 3: [2] + [_] = [B | A]: truth True, changed program: {(1, 2): 1}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D3   lift: cut point lo - dhi + 1 dropped
+     small: wrong answers 10, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 556, wrong fillings 0, crashes 0 of 12000
+     first wrong answer (small): level 2, base 3: [_] + [_] = [1 | _]: truth False, changed program: True
+     => WRONG on some instance   (the script says: makes the program wrong)
+D4   capped_hits: case x = hi - dlo dropped
+     small: wrong answers 774, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 409, wrong fillings 6, crashes 0 of 12000
+     first wrong answer (small): level 2, base 2: [1] + [_] = [0 | _]: truth True, changed program: False
+     first wrong filling (big): level 4, base 61: [C _ B 1] + [0 _ 37 1] = [0 | A A C _]: truth True, changed program: {(3, 0): 0, (1, 2): 60}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D5   capped_hits: case r >= 2 dropped
+     small: wrong answers 1676, wrong fillings 428, crashes 0 of 36547;   random: wrong answers 1660, wrong fillings 314, crashes 0 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [_] = [0 | _]: truth False, changed program: True
+     first wrong filling (small): level 2, base 2: [_] + [_] = [0 | A]: truth True, changed program: {(0, 2): 1}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D6   lift: cut point hi - dlo + 1 dropped
+     small: wrong answers 0, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 4, wrong fillings 0, crashes 0 of 12000
+     first wrong answer (big): level 3, base 5: [A _ B 1] + [A 1 B B] = [0 | _ _ 1 _]: truth False, changed program: True
+     => WRONG on some instance   (the script says: makes the program wrong)
+D7   lift: cut point lo - dhi dropped
+     small: wrong answers 57, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 140, wrong fillings 5, crashes 0 of 12000
+     first wrong answer (small): level 1, base 3: [0 1] + [_ 2] = [1 | _ 0]: truth True, changed program: False
+     first wrong filling (big): level 4, base 61: [C _ B 1] + [0 _ 37 1] = [0 | A A C _]: truth True, changed program: {(3, 0): 0, (1, 2): 36}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D8   lift: cut point hi - dlo dropped
+     small: wrong answers 0, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 114, wrong fillings 4, crashes 0 of 12000
+     first wrong answer (big): level 2, base 2739: [2737 _] + [_ A] = [0 | _ A]: truth True, changed program: False
+     first wrong filling (big): level 4, base 61: [C _ B 1] + [0 _ 37 1] = [0 | A A C _]: truth True, changed program: {(3, 0): 0, (1, 2): 36}
+     => WRONG on some instance   (the script says: makes the program wrong)
+D9   capped_hits: case x < lo - dhi dropped
+     small: wrong answers 5271, wrong fillings 4079, crashes 14739 of 36547;   random: wrong answers 1790, wrong fillings 1112, crashes 3016 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [0] = [_ | 0]: truth True, changed program: False
+     first wrong filling (small): level 2, base 2: [0] + [0] = [0 | A]: truth True, changed program: {(0, 2): 1}
+     first wrong crash (small): level 1, base 2: [0] + [0] = [0 | 0]: truth True, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+D10  capped_hits: case x > hi - dlo dropped
+     small: wrong answers 3555, wrong fillings 444, crashes 9752 of 36547;   random: wrong answers 1650, wrong fillings 173, crashes 2055 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [1] = [0 | 0]: truth False, changed program: True
+     first wrong filling (small): level 2, base 2: [1] + [1] = [_ | A]: truth True, changed program: {(0, 2): 1}
+     first wrong crash (small): level 1, base 2: [0] + [1] = [0 | 0]: truth False, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+D11  lift: 'no carry pair' is counted at level 1
+     small: wrong answers 0, wrong fillings 0, crashes 16066 of 36547;   random: wrong answers 0, wrong fillings 0, crashes 11934 of 12000
+     first wrong crash (small): level 1, base 3: [0] + [0] = [_ | 0]: truth True, changed program: TypeError
+     => only crashes   (the script says: makes the program wrong)
+A1   capped_hits: single hit one place too high
+     small: wrong answers 5326, wrong fillings 1576, crashes 4922 of 36547;   random: wrong answers 2017, wrong fillings 609, crashes 852 of 12000
+     first wrong answer (small): level 2, base 2: [0] + [1] = [0 | 0]: truth False, changed program: True
+     first wrong filling (small): level 2, base 2: [1] + [1] = [_ | A]: truth True, changed program: {(0, 2): 1}
+     first wrong crash (small): level 1, base 2: [0] + [1] = [0 | 0]: truth False, changed program: AssertionError
+     => WRONG on some instance   (the script says: makes the program wrong)
+A2   capped_hits: r = 1 always counted as two hits
+     small: wrong answers 594, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 1512, wrong fillings 25, crashes 0 of 12000
+     first wrong answer (small): level 2, base 3: [0] + [1] = [0 | _]: truth True, changed program: False
+     first wrong filling (big): level 4, base 24: [7 _] + [C A] = [C | _ B]: truth True, changed program: {(2, 2): 1, (1, 1): 17}
+     => WRONG on some instance   (the script says: makes the program wrong)
+C3a  cap 3 instead of 2 in lift (changes no answer)
+     small: wrong answers 0, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 0, wrong fillings 0, crashes 0 of 12000
+     => no difference found   (the script says: changes no answer)
+C3b  cap 3 instead of 2 in apply (changes no answer)
+     small: wrong answers 0, wrong fillings 0, crashes 0 of 36547;   random: wrong answers 0, wrong fillings 0, crashes 0 of 12000
+     => no difference found   (the script says: changes no answer)

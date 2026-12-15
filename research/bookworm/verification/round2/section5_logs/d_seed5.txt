@@ -1,0 +1,7 @@
+   500 bad 0 yes 227 fillbad 0 3s
+   1000 bad 0 yes 471 fillbad 0 7s
+   1500 bad 0 yes 737 fillbad 0 11s
+   2000 bad 0 yes 965 fillbad 0 14s
+   2500 bad 0 yes 1212 fillbad 0 17s
+   3000 bad 0 yes 1444 fillbad 0 21s
+(d) vs ref_impl.Tower, bases 13..80, seed 5: 3000 instances (1444 yes), 0 mismatches, 0 bad fillings; per level {1: 731, 2: 737, 4: 743, 3: 789}

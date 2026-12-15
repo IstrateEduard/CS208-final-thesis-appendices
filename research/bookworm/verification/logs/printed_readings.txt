@@ -1,0 +1,40 @@
+base 2, 1 column(s), level 2, top a written 0/1: 128 instances
+   R1: wrong yes 0, wrong no 0
+   R2: wrong yes 32, wrong no 0
+   R3: wrong yes 0, wrong no 0
+   R4: wrong yes 0, wrong no 0
+   R5: wrong yes 0, wrong no 13
+      first wrong yes of R2: base 2 | 0 0  +  0 0  =  0 1   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R5: base 2 | 0 1  +  0 _  =  0 _   (leftmost column is the boundary column C_{m+1})
+base 2, 2 column(s), level 2, top a written 0/1: 8192 instances
+   R1: wrong yes 106, wrong no 0
+   R2: wrong yes 1438, wrong no 0
+   R3: wrong yes 70, wrong no 800
+   R4: wrong yes 0, wrong no 930
+   R5: wrong yes 0, wrong no 1359
+      first wrong yes of R1: base 2 | 0 0 1  +  0 0 _  =  0 _ _   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R2: base 2 | 0 0 0  +  0 0 0  =  0 0 1   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R3: base 2 | 0 0 1  +  0 0 _  =  0 _2 _   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R3: base 2 | 0 0 1  +  0 _ _  =  0 _ _   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R4: base 2 | 0 0 1  +  0 0 _  =  0 _2 _   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R5: base 2 | 0 1 0  +  0 _ 0  =  0 _ 0   (leftmost column is the boundary column C_{m+1})
+base 3, 1 column(s), level 2, top a written 0/1: 250 instances
+   R1: wrong yes 0, wrong no 0
+   R2: wrong yes 42, wrong no 0
+   R3: wrong yes 0, wrong no 0
+   R4: wrong yes 0, wrong no 0
+   R5: wrong yes 0, wrong no 12
+      first wrong yes of R2: base 3 | 0 0  +  0 0  =  0 1   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R5: base 3 | 0 1  +  0 _  =  1 _   (leftmost column is the boundary column C_{m+1})
+base 3, 2 column(s), level 2, top a written 0/1: 31250 instances
+   R1: wrong yes 306, wrong no 0
+   R2: wrong yes 3102, wrong no 0
+   R3: wrong yes 252, wrong no 2096
+   R4: wrong yes 0, wrong no 2528
+   R5: wrong yes 0, wrong no 2232
+      first wrong yes of R1: base 3 | 0 0 1  +  0 0 _  =  0 _ _   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R2: base 3 | 0 0 0  +  0 0 0  =  0 0 1   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R3: base 3 | 0 0 1  +  0 0 _  =  0 _ _2   (leftmost column is the boundary column C_{m+1})
+      first wrong yes of R3: base 3 | 0 0 1  +  0 0 _  =  0 _ _   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R4: base 3 | 0 0 1  +  0 0 _  =  0 _2 _   (leftmost column is the boundary column C_{m+1})
+      first wrong no of R5: base 3 | 0 1 0  +  0 _ 0  =  1 _ 0   (leftmost column is the boundary column C_{m+1})

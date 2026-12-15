@@ -1,0 +1,10 @@
+base ~2^2: Lemma-5 evaluations for beta_3, worst column (-1, -1, -1): 234; sum over the 64 patterns: 9786
+base ~2^2: Lemma-5 evaluations for beta_3, worst column (-1, -1, -1): 442; sum over the 64 patterns: 15090
+base ~2^3: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 808; sum over the 64 patterns: 24212
+base ~2^4: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^4: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^7: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^20: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^60: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^333: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538
+base ~2^521: Lemma-5 evaluations for beta_3, worst column (-1, -1, -2): 1252; sum over the 64 patterns: 28538

@@ -1,0 +1,7 @@
+base 10^18, k=4, m=  125: fast.py answer True, largest R_i 81; section5_impl answer True, largest R_i 81 (0.03 s)
+base 10^18, k=4, m=  250: fast.py answer True, largest R_i 1053; section5_impl answer True, largest R_i 1053 (0.35 s)
+base 10^18, k=4, m=  500: fast.py answer True, largest R_i 230; section5_impl answer True, largest R_i 230 (0.11 s)
+base 10^18, k=4, m= 1000: fast.py answer True, largest R_i 694; section5_impl answer True, largest R_i 694 (0.53 s)
+base 4,     k=4, m=  125: fast.py True, R 140 (0.03 s); restoration.solve True, R 140 (0.26 s); round-1 Tower True, R 140 (0.22 s)
+base 4,     k=4, m=  250: fast.py True, R 251 (0.07 s); restoration.solve True, R 251 (1.05 s); round-1 Tower True, R 251 (0.83 s)
+base 4,     k=4, m=  500: fast.py True, R 1656 (1.28 s); restoration.solve True, R 1656 (10.81 s); round-1 Tower True, R 1656 (9.25 s)

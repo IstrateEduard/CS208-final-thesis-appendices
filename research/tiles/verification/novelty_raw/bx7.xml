@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nBuSwbogVi2qrpbmIOdtwE8s/60</id>
+  <title>arXiv Query: search_query=au:"Giacchini Mirko"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T23:28:56Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:%22Giacchini+Mirko%22&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.13182v1</id>
+    <title>Sketching Intersection Profiles: A Simple Proof and Three Applications</title>
+    <updated>2026-06-11T10:50:45Z</updated>
+    <link href="https://arxiv.org/abs/2606.13182v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.13182v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we settle the complexity of three sketching problems. (i) We show that sketching vertex neighborhood sizes in graphs requires $Ω(n^2)$ bits, standing in sharp contrast to the $\tilde{O}(n)$ complexity of sketching edge cuts. (ii) We obtain tight lower and upper bounds of $\tildeΘ(n^2)$ for sketching coverage functions with additive and multiplicative errors. (iii) We prove an $Ω(n^2)$ lower bound for sketching Random Utility Models under the $\ell_\infty$-norm, improving upon the previous $Ω(n \log n)$ bound and matching a known upper bound to within logarithmic factors.
+  These bounds are obtained through a connection with the problem of sketching the intersection profile of a distribution $D$ on $2^{[n]}$. Specifically, we seek a succinct data structure that, for any query set $S \subseteq [n]$, approximates the quantity $\Pr_{T \sim D}[T \cap S \neq \varnothing]$ to within a small constant additive error. One can obtain lower bounds for this latter problem directly from known results about the itemset frequency estimation problem in databases for which tight bounds are known. As an additional contribution, we also provide an alternative proof for the intersection profile sketching lower bound, in the setting in which the accuracy parameter is constant. This proof relies solely on elementary probability avoiding the heavier machinery used in previous proofs.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-11T10:50:45Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Ravi Kumar</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+    <author>
+      <name>Andrew Tomkins</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.11921v1</id>
+    <title>On the LSH Distortion of Ulam and Cayley Similarities</title>
+    <updated>2026-05-12T10:36:46Z</updated>
+    <link href="https://arxiv.org/abs/2605.11921v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.11921v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Locality-sensitive hashing (LSH) has found widespread use as a fundamental primitive, particularly to accelerate nearest neighbor search. An LSH scheme for a similarity function $S:\mathcal{X} \times \mathcal{X} \to [0,1]$ is a distribution over hash functions on $\mathcal{X}$ with the property that the probability of collision of any two elements $x,y\in \mathcal{X}$ is exactly equal to $S(x,y)$. However, not all similarity functions admit exact LSH schemes. The notion of LSH distortion measures how multiplicatively close a similarity function is to having an LSH scheme.
+  In this work, we study the LSH distortion of the Ulam and Cayley similarities, which are popular similarity measures on permutations of $n$ elements. We show that the Ulam similarity admits a sublinear LSH distortion of $O(n / \sqrt{\log n})$; we also prove a lower bound of $Ω(n^{0.12})$ on the best LSH distortion achievable. On the other hand, we show that the LSH distortion of the Cayley similarity is $Θ(n)$.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-12T10:36:46Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Ravi Kumar</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.04423v1</id>
+    <title>Learning Multinomial Logits in $O(n \log n)$ time</title>
+    <updated>2026-01-07T22:07:44Z</updated>
+    <link href="https://arxiv.org/abs/2601.04423v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.04423v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A Multinomial Logit (MNL) model is composed of a finite universe of items $[n]=\{1,..., n\}$, each assigned a positive weight. A query specifies an admissible subset -- called a slate -- and the model chooses one item from that slate with probability proportional to its weight. This query model is also known as the Plackett-Luce model or conditional sampling oracle in the literature. Although MNLs have been studied extensively, a basic computational question remains open: given query access to slates, how efficiently can we learn weights so that, for every slate, the induced choice distribution is within total variation distance $\varepsilon$ of the ground truth? This question is central to MNL learning and has direct implications for modern recommender system interfaces.
+  We provide two algorithms for this task, one with adaptive queries and one with non-adaptive queries. Each algorithm outputs an MNL $M'$ that induces, for each slate $S$, a distribution $M'_S$ on $S$ that is within $\varepsilon$ total variation distance of the true distribution. Our adaptive algorithm makes $O\left(\frac{n}{\varepsilon^{3}}\log n\right)$ queries, while our non-adaptive algorithm makes $O\left(\frac{n^{2}}{\varepsilon^{3}}\log n \log\frac{n}{\varepsilon}\right)$ queries. Both algorithms query only slates of size two and run in time proportional to their query complexity.
+  We complement these upper bounds with lower bounds of $Ω\left(\frac{n}{\varepsilon^{2}}\log n\right)$ for adaptive queries and $Ω\left(\frac{n^{2}}{\varepsilon^{2}}\log n\right)$ for non-adaptive queries, thus proving that our adaptive algorithm is optimal in its dependence on the support size $n$, while the non-adaptive one is tight within a $\log n$ factor.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-07T22:07:44Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Ravi Kumar</name>
+    </author>
+    <author>
+      <name>Silvio Lattanzi</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+    <author>
+      <name>Andrew Tomkins</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.14251v2</id>
+    <title>A New Impossibility Result for Online Bipartite Matching Problems</title>
+    <updated>2025-04-28T09:41:36Z</updated>
+    <link href="https://arxiv.org/abs/2504.14251v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.14251v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online Bipartite Matching with random user arrival is a fundamental problem in the online advertisement ecosystem. Over the last 30 years, many algorithms and impossibility results have been developed for this problem. In particular, the latest impossibility result was established by Manshadi, Oveis Gharan and Saberi in 2011. Since then, several algorithms have been published in an effort to narrow the gap between the upper and the lower bounds on the competitive ratio.
+  In this paper we show that no algorithm can achieve a competitive ratio better than $1- \frac e{e^e} = 0.82062\ldots$, improving upon the $0.823$ upper bound presented in (Manshadi, Oveis Gharan and Saberi, SODA 2011). Our construction is simple to state, accompanied by a fully analytic proof, and yields a competitive ratio bound intriguingly similar to $1 - \frac1e$, the optimal competitive ratio for the fully adversarial Online Bipartite Matching problem.
+  Although the tightness of our upper bound remains an open question, we show that our construction is extremal in a natural class of instances.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-19T09:59:40Z</published>
+    <arxiv:comment>To appear in Proceedings of ICALP 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Andrea Vattani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.07246v1</id>
+    <title>Coordinating "7 Billion Humans" is hard</title>
+    <updated>2024-07-09T21:52:31Z</updated>
+    <link href="https://arxiv.org/abs/2407.07246v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.07246v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the video game "7 Billion Humans", the player is requested to direct a group of workers to various destinations by writing a program that is executed simultaneously on each worker. While the game is quite rich and, indeed, it is considered one of the best games for beginners to learn the basics of programming, we show that even extremely simple versions are already NP-Hard or PSPACE-Hard.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-09T21:52:31Z</published>
+    <arxiv:comment>Preliminary version appeared at FUN (2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <arxiv:journal_ref>International Conference on Fun with Algorithms (FUN), 2024</arxiv:journal_ref>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Pietro Maria Posta</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <arxiv:doi>10.4230/LIPIcs.FUN.2024.26</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4230/LIPIcs.FUN.2024.26" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.13283v1</id>
+    <title>Approximating a RUM from Distributions on k-Slates</title>
+    <updated>2023-05-22T17:43:34Z</updated>
+    <link href="https://arxiv.org/abs/2305.13283v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.13283v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we consider the problem of fitting Random Utility Models (RUMs) to user choices. Given the winner distributions of the subsets of size $k$ of a universe, we obtain a polynomial-time algorithm that finds the RUM that best approximates the given distribution on average. Our algorithm is based on a linear program that we solve using the ellipsoid method. Given that its corresponding separation oracle problem is NP-hard, we devise an approximate separation oracle that can be viewed as a generalization of the weighted feedback arc set problem to hypergraphs. Our theoretical result can also be made practical: we obtain a heuristic that is effective and scales to real-world datasets.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-22T17:43:34Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Proceedings of The 26th International Conference on Artificial Intelligence and Statistics (AISTATS), 2023, pages 4757-4767, volume 206</arxiv:journal_ref>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Ravi Kumar</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Andrew Tomkins</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,84 @@
+base 10: 10_ + 10_ = 2_0   [6.1 first example]
+    level-1 solutions: 10
+    definition (level 2): False
+      column 1 ('_', '_', 0): FUN edges (carry in, carry out) [(0, 0)]
+      column 2 (0, 0, '_'): FUN edges (carry in, carry out) [(0, 0), (1, 0)]
+      column 3 (1, 1, 2): FUN edges (carry in, carry out) [(0, 0)]
+      column 4 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 ('_', '_', 0) (white): labels {(0, 0): 1, (0, 1): 9, (1, 0): 0, (1, 1): 10} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 2 (0, 0, '_') (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0}
+      column 3 (1, 1, 2) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 4 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+    thesis, literal (own code): False
+base 10: 10A + 10_ = 2__   [6.1 / 6.2 wrong yes]
+    solutions per value of A: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+    values of A leaving exactly one solution: []
+    definition (level 2): False
+      column 1 ('A', '_', '_'): FUN edges (carry in, carry out) [(0, 0), (0, 1), (1, 0), (1, 1)]
+      column 2 (0, 0, '_'): FUN edges (carry in, carry out) [(0, 0), (1, 0)]
+      column 3 (1, 1, 2): FUN edges (carry in, carry out) [(0, 0)]
+      column 4 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 ('A', '_', '_') (black): labels {(0, 0): 1, (0, 1): 1, (1, 0): 1, (1, 1): 1} -> after pruning {(0, 0): 1, (0, 1): 1, (1, 0): 1, (1, 1): 1}
+      column 2 (0, 0, '_') (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0}
+      column 3 (1, 1, 2) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 4 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+    thesis, literal (own code): True
+base 2: 11 + 1_ = 1__   [6.1 base-2 example]
+    level-1 solutions: 2  [(3, 2, 5), (3, 3, 6)]
+    definition (level 2): False
+      column 1 (1, '_', '_'): FUN edges (carry in, carry out) [(0, 0), (0, 1)]
+      column 2 (1, 1, '_'): FUN edges (carry in, carry out) [(0, 1), (1, 1)]
+      column 3 (0, 0, 1): FUN edges (carry in, carry out) [(1, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 (1, '_', '_') (white): labels {(0, 0): 1, (0, 1): 1, (1, 0): 0, (1, 1): 2} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 2 (1, 1, '_') (white): labels {(0, 0): 0, (0, 1): 1, (1, 0): 0, (1, 1): 1} -> after pruning {(0, 0): 0, (0, 1): 1, (1, 0): 0, (1, 1): 1}
+      column 3 (0, 0, 1) (white): labels {(0, 0): 0, (0, 1): 0, (1, 0): 1, (1, 1): 0} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 1, (1, 1): 0}
+    thesis, literal (own code): False
+base 10: 1A_ + 10_ = 250   [6.2 wrong no]
+    solutions per value of A: [0, 0, 0, 0, 9, 1, 0, 0, 0, 0]
+    values of A leaving exactly one solution: [5]
+    A = 5: the solution is [(150, 100, 250)]
+    definition (level 2): True
+      column 1 ('_', '_', 0): FUN edges (carry in, carry out) [(0, 0)]
+      column 2 ('A', 0, 5): FUN edges (carry in, carry out) [(0, 0), (1, 0)]
+      column 3 (1, 1, 2): FUN edges (carry in, carry out) [(0, 0)]
+      column 4 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 ('_', '_', 0) (white): labels {(0, 0): 1, (0, 1): 9, (1, 0): 0, (1, 1): 10} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 2 ('A', 0, 5) (black): labels {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0}
+      column 3 (1, 1, 2) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 4 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+    thesis, literal (own code): False
+base 10: 10_ + 10_ = 200   [6.2 simpler wrong no (literal reading)]
+    level-1 solutions: 1  [(100, 100, 200)]
+    definition (level 2): True
+      column 1 ('_', '_', 0): FUN edges (carry in, carry out) [(0, 0)]
+      column 2 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+      column 3 (1, 1, 2): FUN edges (carry in, carry out) [(0, 0)]
+      column 4 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 ('_', '_', 0) (white): labels {(0, 0): 1, (0, 1): 9, (1, 0): 0, (1, 1): 10} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 2 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 3 (1, 1, 2) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 4 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+    thesis, literal (own code): False
+base 2: 01 + 0_ = __   [round-1 referee's example (not in the text of v0.3)]
+    level-1 solutions: 2  [(1, 0, 1), (1, 1, 2)]
+    definition (level 2): False
+      column 1 (1, '_', '_'): FUN edges (carry in, carry out) [(0, 0), (0, 1)]
+      column 2 (0, 0, '_'): FUN edges (carry in, carry out) [(0, 0), (1, 0)]
+      column 3 (0, 0, 0): FUN edges (carry in, carry out) [(0, 0)]
+    FUN 6.2 as printed (own code): True
+      column 1 (1, '_', '_') (white): labels {(0, 0): 1, (0, 1): 1, (1, 0): 0, (1, 1): 2} -> after pruning {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+      column 2 (0, 0, '_') (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0}
+      column 3 (0, 0, 0) (white): labels {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0} -> after pruning {(0, 0): 1, (0, 1): 0, (1, 0): 0, (1, 1): 0}
+    thesis, literal (own code): False
+project code on 10_ + 10_ = 2_0 (base 10): definition, printed, thesis = (False, True, False); mine = (False, True, False)
+project code on 10A + 10_ = 2__ (base 10): definition, printed, thesis = (False, True, True); mine = (False, True, True)
+project code on 11 + 1_ = 1__ (base 2): definition, printed, thesis = (False, True, False); mine = (False, True, False)
+project code on 1A_ + 10_ = 250 (base 10): definition, printed, thesis = (True, True, False); mine = (True, True, False)
+project code on 10_ + 10_ = 200 (base 10): definition, printed, thesis = (True, True, False); mine = (True, True, False)
+project code on 01 + 0_ = __ (base 2): definition, printed, thesis = (False, True, False); mine = (False, True, False)
+disagreements with the project's code on the examples: 0

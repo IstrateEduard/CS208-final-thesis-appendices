@@ -1,0 +1,2 @@
+E. bases 11 to 300 against the definition (at most 3 blanks, n^blanks <= 70000): 5000 instances (3140 yes), 3905 returned fillings checked, 0 also compared with ref_impl; DISAGREEMENTS: 0   (190s)
+TOTAL DISAGREEMENTS: 0

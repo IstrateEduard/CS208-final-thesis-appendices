@@ -1,0 +1,4 @@
+A. bases 2..7, 125 patterns, j = 0..4: 3750 (base, pattern, j) cases; violations of the induction claim: 0
+   value changes immediately outside the lower set in 3750 cases, outside the upper set in 3750 cases (of 3750)
+   j = 1: value on both sets is the zero function in 750 of 750 cases
+B. program (lift), 16 bases up to 2^2000 + 1, 343 patterns, levels 1..6: 32928 lifts; all end points in [-2n, 2n] (largest |end|/n = 2.000); all numbers formed in [-4n, 4n] (largest |number|/n = 2.500)

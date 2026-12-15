@@ -1,0 +1,33 @@
+Part 2, level 1: 10000 instances (7544 yes); mismatches with the definition: 0; returned fillings checked by the definition: 7544, wrong: 0; largest state set kept: 1; most intervals for one column: 13
+Part 2, level 2: 10000 instances (6406 yes); mismatches with the definition: 0; returned fillings checked by the definition: 6406, wrong: 0; largest state set kept: 6; most intervals for one column: 13
+Part 2, level 3: 10000 instances (5439 yes); mismatches with the definition: 0; returned fillings checked by the definition: 5439, wrong: 0; largest state set kept: 16; most intervals for one column: 25
+Part 2, level 4: 2500 instances (1221 yes); mismatches with the definition: 0; returned fillings checked by the definition: 1221, wrong: 0; largest state set kept: 19; most intervals for one column: 29
+Part 2 time: 109s
+Part 3, level 1: 1500 instances with bases 11-60 (1100 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked (by the Section 4 algorithm; at level 1 by the rules): 1100, wrong: 0; largest state set kept: 1; most intervals for one column: 13
+Part 3, level 2: 1500 instances with bases 11-60 (714 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked (by the Section 4 algorithm; at level 1 by the rules): 714, wrong: 0; largest state set kept: 6; most intervals for one column: 13
+Part 3, level 3: 1500 instances with bases 11-60 (533 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked (by the Section 4 algorithm; at level 1 by the rules): 533, wrong: 0; largest state set kept: 35; most intervals for one column: 25
+Part 3, level 4: 400 instances with bases 11-60 (114 yes); mismatches with the digit-enumerating algorithm: 0; returned fillings checked (by the Section 4 algorithm; at level 1 by the rules): 114, wrong: 0; largest state set kept: 19; most intervals for one column: 29
+Part 3 time: 544s
+Part 4: base 10^9, level 2,  100 columns:  0.001s, answer False, filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^9, level 2, 2000 columns:  0.024s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^9, level 3,  100 columns:  0.003s, answer False, filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^9, level 3, 2000 columns:  0.054s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^18, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^18, level 2, 2000 columns:  0.025s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^18, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^18, level 3, 2000 columns:  0.057s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^30, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^30, level 2, 2000 columns:  0.026s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^30, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 10^30, level 3, 2000 columns:  0.060s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 2^1100+1, level 2,  100 columns:  0.001s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 2^1100+1, level 2, 2000 columns:  0.030s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 2^1100+1, level 3,  100 columns:  0.003s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 4: base 2^1100+1, level 3, 2000 columns:  0.066s, answer True , filling consistent: True, known-yes uniqueness test: True, known-no uniqueness test: False  OK
+Part 5, level 1: 2000 dense instances with bases from 61 to above 2^1100 (1413 yes); disagreements with the reviewer's implementation: 0; fillings rejected by the other program: 0; largest state set kept: 1; most intervals for one column: 13
+Part 5, level 2: 2000 dense instances with bases from 61 to above 2^1100 (666 yes); disagreements with the reviewer's implementation: 0; fillings rejected by the other program: 0; largest state set kept: 6; most intervals for one column: 13
+Part 5, level 3: 2000 dense instances with bases from 61 to above 2^1100 (410 yes); disagreements with the reviewer's implementation: 0; fillings rejected by the other program: 0; largest state set kept: 36; most intervals for one column: 25
+Part 5, level 4: 2000 dense instances with bases from 61 to above 2^1100 (313 yes); disagreements with the reviewer's implementation: 0; fillings rejected by the other program: 0; largest state set kept: 153; most intervals for one column: 29
+Part 5, level 5: 500 dense instances with bases from 61 to above 2^1100 (64 yes); disagreements with the reviewer's implementation: 0; fillings rejected by the other program: 0; largest state set kept: 79; most intervals for one column: 29
+Part 5 time: 6s
+total problems: 0   total time: 661s

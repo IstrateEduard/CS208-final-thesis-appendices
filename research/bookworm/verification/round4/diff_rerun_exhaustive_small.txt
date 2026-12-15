@@ -1,0 +1,29 @@
+base 2, 1 column(s), level 1: all 81 instances (50 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 100, wrong: 0
+base 2, 1 column(s), level 2: all 256 instances (183 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 366, wrong: 0
+         of these, 128 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 0 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 0 wrong yes, 7 wrong no
+base 2, 1 column(s), level 3: all 625 instances (422 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 844, wrong: 0
+base 2, 1 column(s), level 4: all 1296 instances (788 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 1576, wrong: 0
+base 3, 1 column(s), level 1: all 192 instances (99 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 198, wrong: 0
+base 3, 1 column(s), level 2: all 500 instances (325 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 650, wrong: 0
+         of these, 250 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 0 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 0 wrong yes, 6 wrong no
+base 3, 1 column(s), level 3: all 1080 instances (707 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 1414, wrong: 0
+base 2, 2 column(s), level 1: all 2187 instances (1218 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 2436, wrong: 0
+base 2, 2 column(s), level 2: all 16384 instances (10904 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 21808, wrong: 0
+         of these, 8192 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 106 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 18 wrong yes, 795 wrong no
+base 2, 2 column(s), level 3: all 78125 instances (45164 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 90328, wrong: 0
+base 3, 2 column(s), level 1: all 12288 instances (4764 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 9528, wrong: 0
+base 3, 2 column(s), level 2: all 62500 instances (34123 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 68246, wrong: 0
+         of these, 31250 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 306 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 54 wrong yes, 1248 wrong no
+base 4, 1 column(s), level 1: all 375 instances (164 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 328, wrong: 0
+base 4, 1 column(s), level 2: all 864 instances (508 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 1016, wrong: 0
+         of these, 432 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 0 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 0 wrong yes, 6 wrong no
+base 4, 1 column(s), level 3: all 1715 instances (1062 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 2124, wrong: 0
+base 5, 1 column(s), level 1: all 648 instances (245 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 490, wrong: 0
+base 5, 1 column(s), level 2: all 1372 instances (733 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 1466, wrong: 0
+         of these, 686 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 0 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 0 wrong yes, 6 wrong no
+base 5, 1 column(s), level 3: all 2560 instances (1497 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 2994, wrong: 0
+base 8, 1 column(s), level 1 (written digits (0, 1, 7)): all 192 instances (95 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 190, wrong: 0
+base 8, 1 column(s), level 2 (written digits (0, 1, 7)): all 500 instances (317 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 634, wrong: 0
+         of these, 250 have a written 0 or 1 as top cell; algorithm printed in the FUN paper: 0 wrong yes, 0 wrong no; algorithm of the 2025 thesis (literal reading, paper's model): 0 wrong yes, 5 wrong no
+base 8, 1 column(s), level 3 (written digits (0, 1, 7)): all 1080 instances (690 yes); mismatches with the definition: solve 0, solve_fast 0; returned fillings checked: 1380, wrong: 0
+instances: 184820   returned fillings checked: 208116   total mismatches of the two algorithms of the note: 0   time: 32s

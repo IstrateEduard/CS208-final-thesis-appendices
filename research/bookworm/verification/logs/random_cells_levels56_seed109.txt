@@ -1,0 +1,3 @@
+mode cells, level 5: 3000 instances (957 yes, 2043 no; 50 redrawn for >20000 solutions); literal enumeration run on 2106, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; witnesses checked 957, wrong 0; uniqueness-test mismatches 0; largest R_i 16; bases 2:320,3:352,4:343,5:323,6:340,7:339,8:304,9:331,10:348; 11s
+mode cells, level 6: 3000 instances (971 yes, 2029 no; 61 redrawn for >20000 solutions); literal enumeration run on 2123, a1-vs-a2 mismatches 0; tower-vs-definition mismatches 0; witnesses checked 971, wrong 0; uniqueness-test mismatches 0; largest R_i 16; bases 2:378,3:289,4:375,5:306,6:315,7:341,8:315,9:354,10:327; 10s
+TOTAL instances 6000, total mismatches 0 (seed 109, mode cells)

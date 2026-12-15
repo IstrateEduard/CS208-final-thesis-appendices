@@ -1,0 +1,3 @@
+J(single edge)   tiles=30 expected=not solvable prune level 3: UNDECIDED    [UNDECIDED (time limit) start_tiles_done=0 visited=313524224 time=902.4]
+J(single edge)   tiles=30 expected=not solvable prune level 2: UNDECIDED    [UNDECIDED (time limit) start_tiles_done=0 visited=488636416 time=900.0]
+J(triangle)      tiles=45: too large for the compiled solver (31 tiles max), skipped

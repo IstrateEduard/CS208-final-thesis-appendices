@@ -1,0 +1,11 @@
+K4: tiles=12 (3|V|=12) size=48 (6|V|+4|E|=48) feature multiplicities=[2, 4] tile sizes=[2, 5] sharing=4 distinct tiles=True
+K3,3: tiles=18 (3|V|=18) size=72 (6|V|+4|E|=72) feature multiplicities=[2, 4] tile sizes=[2, 5] sharing=4 distinct tiles=True
+prism: tiles=18 (3|V|=18) size=72 (6|V|+4|E|=72) feature multiplicities=[2, 4] tile sizes=[2, 5] sharing=4 distinct tiles=True
+Petersen: tiles=30 (3|V|=30) size=120 (6|V|+4|E|=120) feature multiplicities=[2, 4] tile sizes=[2, 5] sharing=4 distinct tiles=True
+cube: tiles=24 (3|V|=24) size=96 (6|V|+4|E|=96) feature multiplicities=[2, 4] tile sizes=[2, 5] sharing=4 distinct tiles=True
+C5: 6.2 walk moves=25 (5n=25) referee=(True, 'solved')
+K4: 6.2 walk moves=20 (5n=20) referee=(True, 'solved')
+cube: 6.2 walk moves=40 (5n=40) referee=(True, 'solved')
+Petersen: no Hamiltonian cycle (expected for Petersen)
+other-way-round example [['p', 'q1', 'q2'], ['p', 'r1', 'r2'], ['r1', 'r2', 's'], ['q1', 'q2', 's']] solvable: True walk: [0, 1, 2, 3, 0] tile sizes (structure-graph degrees): [3, 3, 3, 3]
+connected graphs by order: [(2, 1), (3, 2), (4, 6), (5, 21), (6, 112), (7, 853)]  2..5 total: 30

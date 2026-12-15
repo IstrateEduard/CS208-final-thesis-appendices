@@ -1,0 +1,25 @@
+Local pictures of one Water Walk tile (exhaustive search).
+Pairs are the two sides through which a path enters and leaves, e.g. NS = north and south.
+
+L=1 closed=N: 7 local pictures (ES: 2, EW: 3, SW: 2); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 901, complete assignments checked 17
+L=1 closed=E: 7 local pictures (NS: 3, NW: 2, SW: 2); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 684, complete assignments checked 17
+L=1 closed=S: 7 local pictures (EN: 2, EW: 3, NW: 2); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 1120, complete assignments checked 17
+L=1 closed=W: 7 local pictures (EN: 2, ES: 2, NS: 3); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 683, complete assignments checked 17
+L=2 closed=N: 11 local pictures (ES: 3, EW: 5, SW: 3); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 15964, complete assignments checked 205
+L=2 closed=E: 11 local pictures (NS: 5, NW: 3, SW: 3); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 10857, complete assignments checked 205
+L=2 closed=S: 11 local pictures (EN: 3, EW: 5, NW: 3); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 38553, complete assignments checked 205
+L=2 closed=W: 11 local pictures (EN: 3, ES: 3, NS: 5); pictures with more than one path: 0; exactly the 3 intended paths: no; search nodes 12079, complete assignments checked 205
+L=3 closed=N: 3 local pictures (ES: 1, EW: 1, SW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 181203, complete assignments checked 1207
+L=3 closed=E: 3 local pictures (NS: 1, NW: 1, SW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 97632, complete assignments checked 1207
+L=3 closed=S: 3 local pictures (EN: 1, EW: 1, NW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 678671, complete assignments checked 1207
+L=3 closed=W: 3 local pictures (EN: 1, ES: 1, NS: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 113708, complete assignments checked 1207
+L=4 closed=N: 3 local pictures (ES: 1, EW: 1, SW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 1839048, complete assignments checked 7025
+L=4 closed=E: 3 local pictures (NS: 1, NW: 1, SW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 826475, complete assignments checked 7025
+L=4 closed=S: 3 local pictures (EN: 1, EW: 1, NW: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 14060498, complete assignments checked 7025
+L=4 closed=W: 3 local pictures (EN: 1, ES: 1, NS: 1); pictures with more than one path: 0; exactly the 3 intended paths: YES; search nodes 975899, complete assignments checked 7025
+
+arm length 1 (tile 5x5, clue 3): not locally unique
+arm length 2 (tile 7x7, clue 5): not locally unique
+arm length 3 (tile 9x9, clue 7): LOCALLY UNIQUE: every local picture is one of the 3 intended paths
+arm length 4 (tile 11x11, clue 9): LOCALLY UNIQUE: every local picture is one of the 3 intended paths
+python3 -m checker.experiments.waterwalk_local_lemma 1,2,3,4  160.94s user 8.47s system 99% cpu 2:49.99 total

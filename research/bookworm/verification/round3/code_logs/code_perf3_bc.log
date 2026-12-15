@@ -1,0 +1,10 @@
+(b) solve_fast, base 10^18, k = 3; best of 3; garbage collector on / off
+  one   gc on : us/column for m = 4000 .. 64000: 37.5, 44.4, 50.6, 48.3, 54.4
+  one   gc off: us/column for m = 4000 .. 64000: 32.6, 33.0, 33.3, 35.9, 33.7
+  dense gc on : us/column for m = 4000 .. 64000: 58.7, 60.9, 62.8, 69.1, 72.5
+  dense gc off: us/column for m = 4000 .. 64000: 55.7, 55.5, 55.3, 55.3, 55.5
+(c) memory (tracemalloc), dense, 16,000 columns
+  base 10^18    k=3: profile cache    56.4 MB for 11916 cached columns (38 distinct blank patterns, max pieces 17); whole solve_fast peak    94.2 MB (widest R_i 54)
+  base 10^18    k=4: profile cache    80.2 MB for 11998 cached columns (62 distinct blank patterns, max pieces 17); whole solve_fast peak  2171.7 MB (widest R_i 13008)
+  base 2^2000+1 k=3: profile cache    82.5 MB for 12156 cached columns (38 distinct blank patterns, max pieces 17); whole solve_fast peak   126.7 MB (widest R_i 54)
+  base 2^2000+1 k=4: profile cache   105.8 MB for 12058 cached columns (62 distinct blank patterns, max pieces 17); whole solve_fast peak  2010.8 MB (widest R_i 6740)

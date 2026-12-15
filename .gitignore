@@ -1,0 +1,18 @@
+# Lean build and Mathlib download (about 7 GB, rebuilt by lean/setup.sh)
+lean/.lake/
+
+# Compiled search (rebuild with the g++ command in README.md)
+tiles/bin/
+
+__pycache__/
+.DS_Store
+.claude/
+
+# Third-party papers and their sources: linked in references/README.md, not redistributed
+references/papers/
+references/paper_*_source/
+
+# Course documents and slides
+CS208_Final_project.pdf
+CS208_FINAL.pdf
+*.pptx

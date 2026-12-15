@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/+ZZy6EV3sa9uUXtZ0KDgAdTpNw4</id>
+  <title>arXiv Query: search_query=cat:cs.CC AND abs:Tiles AND submittedDate:"202509130000 TO 202611200000"&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-11-18T23:32:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CC+AND+(abs:Tiles+AND+submittedDate:%22202509130000+TO+202611200000%22)&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.42063v2</id>
+    <title>Counting Square Tilings with a Fixed Set of Polyominoes Is #EXP-Complete</title>
+    <updated>2026-11-02T12:41:47Z</updated>
+    <link href="https://arxiv.org/abs/2610.42063v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.42063v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An important question in counting complexity is whether exact counting can remain hard under restrictions that make feasibility easy. Tilings of squares by a fixed family of polyominoes provide a stringent test of this question, since tileability is polynomial-time decidable and the only varying input is a binary-encoded side length. We prove that there exists a fixed finite family of connected polyominoes for which counting translation-only square tilings is #EXP-complete under polynomial-time metric reductions, while the counting function belongs to #E. The resulting separation reveals that solution multiplicities can retain computational information that feasibility alone cannot capture. The proof develops a two-stage numerical isolation technique that combines a boundary-amplified Wang system with a rigid geometric compiler to recover accepting-computation counts while controlling all noncanonical tilings.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-30T17:25:15Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Qiuyu Chen</name>
+    </author>
+    <author>
+      <name>Baao Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.24668v1</id>
+    <title>Maximum independent queen set on polyominoes is NP-complete</title>
+    <updated>2026-07-27T17:08:28Z</updated>
+    <link href="https://arxiv.org/abs/2607.24668v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.24668v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding a set of vertices in a graph with no edges between them, INDSET, is a well-known NP-complete problem. The queen graph of a chessboard is constructed by taking vertices as the tiles of the chessboard and drawing edges between two tiles if a queen can move from one to the other. We call INDQUEENS the independent set problem on a queen graph where the chessboard is a polyomino. We prove that INDQUEENS on polyominoes is NP-complete, proving a conjecture of Langlois-Rémillard--Müßig--Roldán. As our reduction is parsimonious, we can further prove that it is #P-complete. We furthermore prove that INDROOKS on polyominoes is #P-complete, despite being solvable in polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-27T17:08:28Z</published>
+    <arxiv:comment>12 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alexis Langlois-Rémillard</name>
+    </author>
+    <author>
+      <name>Mia Müßig</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03488v1</id>
+    <title>Planar Graph Orientation Frameworks, Applied to KPlumber and Polyomino Tiling</title>
+    <updated>2026-03-03T20:03:52Z</updated>
+    <link href="https://arxiv.org/abs/2603.03488v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03488v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a graph, when can we orient the edges to satisfy local constraints at the vertices, where each vertex specifies which local orientations of its incident edges are allowed? This family of graph orientation problems is a special kind of SAT problem, where each variable (edge orientation) appears in exactly two clauses (vertex constraints) -- once positively and once negatively. We analyze the complexity of many natural vertex types (patterns of allowed vertex neighborhoods), most notably all sets of symmetric vertex types which depend on only the number of incoming edges. In many scenarios, including Planar and Non-Planar Symmetric Graph Orientation with constants, we give a full dichotomy characterizing P vs. NP-complete problem classes. We apply our results to obtain new polynomial-time algorithms, resolving a 20-year-old open problem about KPlumber; to simplify existing NP-hardness proofs for tiling with trominoes; and to prove new NP-completeness results for tiling with tetrominoes.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T20:03:52Z</published>
+    <arxiv:comment>33 pages, 27 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name> MIT Hardness Group</name>
+    </author>
+    <author>
+      <name>Zachary Abel</name>
+    </author>
+    <author>
+      <name>Erik D. Demaine</name>
+    </author>
+    <author>
+      <name>Jenny Diomidova</name>
+    </author>
+    <author>
+      <name>Jeffery Li</name>
+    </author>
+    <author>
+      <name>Zixiang Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03098v2</id>
+    <title>Required-edge Cycle Cover Problem: an ASP-Completeness Framework for Graph Problems and Puzzles</title>
+    <updated>2026-03-06T19:31:02Z</updated>
+    <link href="https://arxiv.org/abs/2603.03098v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03098v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Proving the NP-completeness of pencil-and-paper puzzles typically relies on reductions from combinatorial problems such as the satisfiability problem (SAT). Although the properties of these problems are well studied, their purely combinatorial nature often does not align well with the geometric constraints of puzzles. In this paper, we introduce the Required-edge Cycle Cover Problem (RCCP) -- a variant of the Cycle Cover Problem (CCP) on mixed graphs. CCP on mixed graphs was studied by Seta (2002) to establish the ASP-completeness (i.e., NP-completeness under parsimonious reductions) of the puzzle Kakuro (a.k.a. Cross Sum), and is known to be ASP-complete under certain conditions. We prove the ASP-completeness of RCCP under certain conditions, and strengthen known ASP-completeness results of CCP on mixed graphs as a corollary. Using these results, we resolve the ASP-completeness of Constraint Graph Satisfiability (CGS) in a certain case, addressing an open problem posed by the MIT Hardness Group (2024). We also show that Kakuro remains ASP-complete even when the available digit set is $\{1, 2, 3\}$, consequently completing its complexity classification regarding the maximum available digit and the maximum lengths of contiguous blank cells. It strengthens previously known results of Seta (2002) and Ruepp and Holzer (2010). Furthermore, we introduce a flow model equivalent to the constrained RCCP; this model allows gadgets to be tiled densely on a rectangular grid, which enables us to reduce RCCP to various pencil-and-paper puzzles in a parsimonious manner. By applying this framework, we prove the ASP-completeness of several puzzles, including Chocona, Four Cells, Hinge, and Shimaguni, and strengthen existing NP-completeness results for Choco Banana and Five Cells to ASP-completeness.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T15:34:08Z</published>
+    <arxiv:comment>19 pages, 32 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Kosuke Susukita</name>
+    </author>
+    <author>
+      <name>Junichi Teruyama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+</feed>

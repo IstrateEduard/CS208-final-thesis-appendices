@@ -1,0 +1,11 @@
+one bit-level transition table for all bases, against the definition (brute force):
+  level 1: 1500 instances, bases 2..5, 1-2 columns (1122 yes): 0 mismatches   [0s, table entries so far: 957]
+  level 2: 1500 instances, bases 2..5, 1-2 columns (959 yes): 0 mismatches   [0s, table entries so far: 6624]
+  level 3: 1500 instances, bases 2..5, 1-2 columns (806 yes): 0 mismatches   [1s, table entries so far: 23281]
+the same table, against the project's Section 4 algorithm (bases 6..40):
+  level 1: 1500 instances, bases 6..40 (1004 yes): 0 mismatches   [21s, table entries so far: 26264]
+  level 2: 1500 instances, bases 6..40 (707 yes): 0 mismatches   [47s, table entries so far: 46735]
+  level 3: 300 instances, bases 6..12 (145 yes): 0 mismatches   [47s, table entries so far: 57090]
+distinct letters seen: 621 (the alphabet for k = 3 has at most 2*2*2*5^3 = 1000 letters, whatever the base)
+keys of the table contain no base: (level, state, letter, bits of higher-level blanks)
+python3 priorwork_bitserial.py  46.57s user 0.21s system 99% cpu 46.950 total

@@ -1,0 +1,103 @@
+PART A  hand examples  (_ level-1 blank, A level-2 blank)
+                                                                    sols  def  proj.printed proj.thesis | my: def def(thesis model) def(informal) printed T1 T2 T3 T1lz
+  note 6.1 ex.1                          10_ + 10_ = 2_0            10  False  True  False  False  False  False  True  False  False  False  False
+  note 6.1 ex.2 / 6.2 ex.1               10A + 10_ = 2__            100  False  True  True  False  False  False  True  True  True  True  True
+  note 6.1 ex.3                          01 + 0_ = __               2  False  True  False  False  n/a  False  True  False  False  False  n/a
+  note 6.2 ex.2                          10_ + 10_ = 200            1  True  True  False  True  True  True  True  False  True  True  False
+  novelty_check ex.                      1A0_ + 100_ = 2500         1  True  True  False  True  True  True  True  False  True  True  False
+  mine: 6.1 ex.3 without leading zeros   11 + 1_ = 1__              2  False  True  False  False  False  False  True  False  False  False  False
+  mine: wrong no, robust                 1A_ + 10_ = 250            10  True  True  False  True  True  True  True  False  False  False  False
+  mine: wrong no, robust, base 2         1A1 + 10_ = 101_           2  True  True  False  True  True  True  True  False  False  False  False
+  10A + 10_ = 2__ : number of solutions for A = 0..9: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+  1A_ + 10_ = 250 : number of solutions for A = 0..9: [0, 0, 0, 0, 9, 1, 0, 0, 0, 0]
+
+PART B  the thesis algorithm on exhaustive families (level 2, top a written 0 or 1)
+  base 2, 1 column(s): 128 instances in the FUN model; 63 legal in the thesis model (43 of them with a level-2 blank)
+      my T1 / my printed vs the project's thesis_level2 / printed_level2: 0 differences
+      FUN algorithm as printed: 0 wrong yes, 0 wrong no
+      FUN model                            T1: 0 wrong yes, 7 wrong no   (with a level-2 blank: 0, 0)
+      FUN model                            T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      FUN model                            T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T1: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T1: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      [0s]
+  base 3, 1 column(s): 250 instances in the FUN model; 144 legal in the thesis model (81 of them with a level-2 blank)
+      my T1 / my printed vs the project's thesis_level2 / printed_level2: 0 differences
+      FUN algorithm as printed: 0 wrong yes, 0 wrong no
+      FUN model                            T1: 0 wrong yes, 6 wrong no   (with a level-2 blank: 0, 0)
+      FUN model                            T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      FUN model                            T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T1: 0 wrong yes, 3 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model                         T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T1: 0 wrong yes, 3 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T2: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      thesis model, informal definition    T3: 0 wrong yes, 0 wrong no   (with a level-2 blank: 0, 0)
+      [0s]
+  base 2, 2 column(s): 8192 instances in the FUN model; 4032 legal in the thesis model (3492 of them with a level-2 blank)
+      my T1 / my printed vs the project's thesis_level2 / printed_level2: 0 differences
+      FUN algorithm as printed: 106 wrong yes, 0 wrong no
+      FUN model                            T1: 18 wrong yes, 795 wrong no   (with a level-2 blank: 18, 592)
+      FUN model                            T2: 42 wrong yes, 140 wrong no   (with a level-2 blank: 42, 140)
+      FUN model                            T3: 70 wrong yes, 140 wrong no   (with a level-2 blank: 42, 140)
+      thesis model                         T1: 27 wrong yes, 99 wrong no   (with a level-2 blank: 27, 71)
+      thesis model                         T2: 27 wrong yes, 36 wrong no   (with a level-2 blank: 27, 36)
+      thesis model                         T3: 27 wrong yes, 36 wrong no   (with a level-2 blank: 27, 36)
+      thesis model, informal definition    T1: 27 wrong yes, 99 wrong no   (with a level-2 blank: 27, 71)
+      thesis model, informal definition    T2: 27 wrong yes, 36 wrong no   (with a level-2 blank: 27, 36)
+      thesis model, informal definition    T3: 27 wrong yes, 36 wrong no   (with a level-2 blank: 27, 36)
+        thesis model, first wrong no of T1 with a level-2 blank: base 2: 11 + 1_ = 1A_
+        thesis model, first wrong yes of T1 with a level-2 blank: base 2: 1_ + 1_ = 1_A
+        thesis model, first wrong no of T2 with a level-2 blank: base 2: 11 + 1_ = 1A_
+        thesis model, first wrong yes of T2 with a level-2 blank: base 2: 1_ + 1_ = 1_A
+        thesis model, first wrong no of T3 with a level-2 blank: base 2: 11 + 1_ = 1A_
+        thesis model, first wrong yes of T3 with a level-2 blank: base 2: 1_ + 1_ = 1_A
+      [3s]
+  base 3, 2 column(s): 31250 instances in the FUN model; 18000 legal in the thesis model (13968 of them with a level-2 blank)
+      my T1 / my printed vs the project's thesis_level2 / printed_level2: 0 differences
+      FUN algorithm as printed: 306 wrong yes, 0 wrong no
+      FUN model                            T1: 54 wrong yes, 1248 wrong no   (with a level-2 blank: 54, 906)
+      FUN model                            T2: 72 wrong yes, 300 wrong no   (with a level-2 blank: 72, 300)
+      FUN model                            T3: 90 wrong yes, 300 wrong no   (with a level-2 blank: 72, 300)
+      thesis model                         T1: 39 wrong yes, 516 wrong no   (with a level-2 blank: 39, 375)
+      thesis model                         T2: 45 wrong yes, 138 wrong no   (with a level-2 blank: 45, 138)
+      thesis model                         T3: 63 wrong yes, 138 wrong no   (with a level-2 blank: 51, 138)
+      thesis model, informal definition    T1: 39 wrong yes, 516 wrong no   (with a level-2 blank: 39, 375)
+      thesis model, informal definition    T2: 45 wrong yes, 138 wrong no   (with a level-2 blank: 45, 138)
+      thesis model, informal definition    T3: 63 wrong yes, 138 wrong no   (with a level-2 blank: 51, 138)
+        thesis model, first wrong no of T1 with a level-2 blank: base 3: 10 + _0 = 1_A
+        thesis model, first wrong yes of T1 with a level-2 blank: base 3: 1_ + 2_ = 1_A
+        thesis model, first wrong no of T2 with a level-2 blank: base 3: 11 + 2_ = 1A_
+        thesis model, first wrong yes of T2 with a level-2 blank: base 3: 1_ + 2_ = 1_A
+        thesis model, first wrong no of T3 with a level-2 blank: base 3: 11 + 2_ = 1A_
+        thesis model, first wrong yes of T3 with a level-2 blank: base 3: _2 + A_ = 1__
+      [14s]
+  base 2, 3 column(s): 524288 instances in the FUN model; 258048 legal in the thesis model (243468 of them with a level-2 blank)
+      my T1 / my printed vs the project's thesis_level2 / printed_level2: 0 differences
+      FUN algorithm as printed: 14692 wrong yes, 0 wrong no
+      FUN model                            T1: 2574 wrong yes, 66933 wrong no   (with a level-2 blank: 2574, 62222)
+      FUN model                            T2: 5148 wrong yes, 20752 wrong no   (with a level-2 blank: 5148, 20752)
+      FUN model                            T3: 8396 wrong yes, 20500 wrong no   (with a level-2 blank: 7220, 20500)
+      thesis model                         T1: 2484 wrong yes, 12393 wrong no   (with a level-2 blank: 2484, 11469)
+      thesis model                         T2: 2700 wrong yes, 5994 wrong no   (with a level-2 blank: 2700, 5994)
+      thesis model                         T3: 2952 wrong yes, 5994 wrong no   (with a level-2 blank: 2840, 5994)
+      thesis model, informal definition    T1: 2484 wrong yes, 12393 wrong no   (with a level-2 blank: 2484, 11469)
+      thesis model, informal definition    T2: 2700 wrong yes, 5994 wrong no   (with a level-2 blank: 2700, 5994)
+      thesis model, informal definition    T3: 2952 wrong yes, 5994 wrong no   (with a level-2 blank: 2840, 5994)
+        thesis model, first wrong no of T1 with a level-2 blank: base 2: 110 + 1_0 = 1A_0
+        thesis model, first wrong yes of T1 with a level-2 blank: base 2: 1_0 + 1_0 = 1_A0
+        thesis model, first wrong no of T2 with a level-2 blank: base 2: 110 + 1_0 = 1A_0
+        thesis model, first wrong yes of T2 with a level-2 blank: base 2: 1_0 + 1_0 = 1_A0
+        thesis model, first wrong no of T3 with a level-2 blank: base 2: 110 + 1_0 = 1A_0
+        thesis model, first wrong yes of T3 with a level-2 blank: base 2: 1_0 + 1_0 = 1_A0
+      [249s]
+
+PART C  the paper's Lemma 17, from the cases of its proof, against enumeration
+  bases 2..7, every column pattern and carry pair: 7956 tests, 0 mismatches
+
+total time 249s
+python3 priorwork_checks.py  241.25s user 0.75s system 97% cpu 4:08.89 total

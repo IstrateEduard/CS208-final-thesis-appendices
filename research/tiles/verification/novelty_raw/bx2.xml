@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/d5nD2eidPBR6YBI3szxBHvWl/PM</id>
+  <title>arXiv Query: search_query=abs:Pips AND (abs:NP-complete OR abs:NP-hard OR abs:NP-hardness)&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-11-18T23:28:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:Pips+AND+(abs:NP-complete+OR+(abs:NP-hard+OR+abs:NP-hardness))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10846v1</id>
+    <title>Man, these New York Times games are hard! A computational perspective</title>
+    <updated>2025-09-13T15:05:53Z</updated>
+    <link href="https://arxiv.org/abs/2509.10846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The New York Times (NYT) games have found widespread popularity in recent years and reportedly account for an increasing fraction of the newspaper's readership. In this paper, we bring the computational lens to the study of New York Times games and consider four of them not previously studied: Letter Boxed, Pips, Strands and Tiles. We show that these games can be just as hard as they are fun. In particular, we characterize the hardness of several variants of computational problems related to these popular puzzle games. For Letter Boxed, we show that deciding whether an instance is solvable is in general NP-Complete, while in some parameter settings it can be done in polynomial time. Similarly, for Pips we prove that deciding whether a puzzle has a solution is NP-Complete even in some restricted classes of instances. We then show that one natural computational problem arising from Strands is NP-Complete in most parameter settings. Finally, we demonstrate that deciding whether a Tiles puzzle is solvable with a single, uninterrupted combo requires polynomial time.</summary>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-13T15:05:53Z</published>
+    <arxiv:primary_category term="cs.CC"/>
+    <author>
+      <name>Alessandro Giovanni Alberti</name>
+    </author>
+    <author>
+      <name>Flavio Chierichetti</name>
+    </author>
+    <author>
+      <name>Mirko Giacchini</name>
+    </author>
+    <author>
+      <name>Daniele Muscillo</name>
+    </author>
+    <author>
+      <name>Alessandro Panconesi</name>
+    </author>
+    <author>
+      <name>Erasmo Tani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21066v1</id>
+    <title>Learning to Handle Complex Constraints for Vehicle Routing Problems</title>
+    <updated>2024-10-28T14:26:54Z</updated>
+    <link href="https://arxiv.org/abs/2410.21066v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21066v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vehicle Routing Problems (VRPs) can model many real-world scenarios and often involve complex constraints. While recent neural methods excel in constructing solutions based on feasibility masking, they struggle with handling complex constraints, especially when obtaining the masking itself is NP-hard. In this paper, we propose a novel Proactive Infeasibility Prevention (PIP) framework to advance the capabilities of neural methods towards more complex VRPs. Our PIP integrates the Lagrangian multiplier as a basis to enhance constraint awareness and introduces preventative infeasibility masking to proactively steer the solution construction process. Moreover, we present PIP-D, which employs an auxiliary decoder and two adaptive strategies to learn and predict these tailored masks, potentially enhancing performance while significantly reducing computational costs during training. To verify our PIP designs, we conduct extensive experiments on the highly challenging Traveling Salesman Problem with Time Window (TSPTW), and TSP with Draft Limit (TSPDL) variants under different constraint hardness levels. Notably, our PIP is generic to boost many neural methods, and exhibits both a significant reduction in infeasible rate and a substantial improvement in solution quality.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T14:26:54Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jieyi Bi</name>
+    </author>
+    <author>
+      <name>Yining Ma</name>
+    </author>
+    <author>
+      <name>Jianan Zhou</name>
+    </author>
+    <author>
+      <name>Wen Song</name>
+    </author>
+    <author>
+      <name>Zhiguang Cao</name>
+    </author>
+    <author>
+      <name>Yaoxin Wu</name>
+    </author>
+    <author>
+      <name>Jie Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.06434v2</id>
+    <title>A Practical GPU-Accelerated Implementation of Orthogonal Matching Pursuit</title>
+    <updated>2026-03-31T00:06:26Z</updated>
+    <link href="https://arxiv.org/abs/2407.06434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.06434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Finding the sparsest solution to the underdetermined system $\mathbf{y}=\mathbf{Ax}$, given a tolerance, is known to be NP-hard. Many approximate solutions to this problem exist, and Orthogonal Matching Pursuit (OMP) is one of the most widely used. However, existing OMP implementations don't take full advantage of matrix properties or modern CPU and GPU-based Linear Algebra kernels. For this paper, we implemented an efficient implementation of OMP that leverages Cholesky inverse properties as well as the power of GPUs to deliver up to \textbf{310x speedup over Scikit-Learn} and \textbf{26x over SPAMS}. The package is published on PyPI (\texttt{pip install batched-omp}) and is fully scikit-learn compatible.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-08T22:37:31Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Ariel Lubonja</name>
+    </author>
+    <author>
+      <name>Sebastian Kazmarek Praesius</name>
+    </author>
+    <author>
+      <name>Trac Duy Tran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.14552v2</id>
+    <title>On $k$-Plane Insertion into Plane Drawings</title>
+    <updated>2024-09-06T17:50:18Z</updated>
+    <link href="https://arxiv.org/abs/2402.14552v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.14552v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the $k$-Plane Insertion into Plane drawing ($k$-PIP) problem: given a plane drawing of a planar graph $G$ and a set $F$ of edges, insert the edges in $F$ into the drawing such that the resulting drawing is $k$-plane. In this paper, we show that the problem is NP-complete for every $k\ge 1$, even when $G$ is biconnected and the set $F$ of edges forms a matching or a path. On the positive side, we present a linear-time algorithm for the case that $k=1$ and $G$ is a triangulation.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-22T13:47:44Z</published>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Julia Katheder</name>
+    </author>
+    <author>
+      <name>Philipp Kindermann</name>
+    </author>
+    <author>
+      <name>Fabian Klute</name>
+    </author>
+    <author>
+      <name>Irene Parada</name>
+    </author>
+    <author>
+      <name>Ignaz Rutter</name>
+    </author>
+  </entry>
+</feed>

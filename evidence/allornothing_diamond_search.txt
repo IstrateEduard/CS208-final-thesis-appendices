@@ -1,0 +1,7 @@
+tile 7x7: diamond has 37 cells (16 of port colour, 21 of rim colour); 6 holes to choose among 9 inner rim-colour cells: 84 candidates
+84 hole sets tried, 2 connected without dead ends, 0 tiles found [0s]
+
+tile 9x9: diamond has 57 cells (25 of port colour, 32 of rim colour); 8 holes to choose among 16 inner rim-colour cells: 12870 candidates
+12870 hole sets tried, 371 connected without dead ends, 0 tiles found [0s]
+
+python3 -m checker.experiments.allornothing_diamond_search 7 9  0.16s user 0.01s system 83% cpu 0.197 total

@@ -1,0 +1,5 @@
+hand example 10_ + 10_ = 2_0 (base 10): number of solutions = 10; truth 'has a unique solution' = False; tower DP = False; printed level-2 algorithm = True
+level 1: 5998 random instances, 4749 yes-instances, tower-DP mismatches: 0
+level 2: 6000 random instances, 3907 yes-instances, tower-DP mismatches: 0; printed level-2 algorithm wrong on 271 (271 wrongly 'yes', 0 wrongly 'no')
+level 3: 6000 random instances, 3408 yes-instances, tower-DP mismatches: 0
+level 4: 1000 random instances, 590 yes-instances, tower-DP mismatches: 0

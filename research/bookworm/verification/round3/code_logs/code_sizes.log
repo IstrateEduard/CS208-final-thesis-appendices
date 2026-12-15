@@ -1,0 +1,29 @@
+Part 1: all 343 patterns of cells, lifts for levels 1..6
+  base        2:  26754 end points, in [-4, 4], outside [-2n, 2n]: 0; numbers formed in lift in [-5, 5]; max pieces 9; ok
+  base        3:  34692 end points, in [-6, 6], outside [-2n, 2n]: 0; numbers formed in lift in [-7, 7]; max pieces 13; ok
+  base        4:  40488 end points, in [-8, 8], outside [-2n, 2n]: 0; numbers formed in lift in [-9, 9]; max pieces 17; ok
+  base        5:  46284 end points, in [-10, 10], outside [-2n, 2n]: 0; numbers formed in lift in [-11, 11]; max pieces 21; ok
+  base        6:  49224 end points, in [-12, 12], outside [-2n, 2n]: 0; numbers formed in lift in [-13, 13]; max pieces 25; ok
+  base        7:  50064 end points, in [-14, 14], outside [-2n, 2n]: 0; numbers formed in lift in [-15, 15]; max pieces 27; ok
+  base        8:  50904 end points, in [-16, 16], outside [-2n, 2n]: 0; numbers formed in lift in [-17, 17]; max pieces 29; ok
+  base        9:  50904 end points, in [-18, 18], outside [-2n, 2n]: 0; numbers formed in lift in [-19, 19]; max pieces 29; ok
+  base       10:  50904 end points, in [-20, 20], outside [-2n, 2n]: 0; numbers formed in lift in [-21, 21]; max pieces 29; ok
+  base  1000000:  50904 end points, in [-2n+0, 2n+0], outside [-2n, 2n]: 0; numbers formed in lift in [-2n-1, 2n+1]; max pieces 29; ok
+  base    ~2^59:  50904 end points, in [-2n+0, 2n+0], outside [-2n, 2n]: 0; numbers formed in lift in [-2n-1, 2n+1]; max pieces 29; ok
+  base  ~2^1024:  50904 end points, in [-2n+0, 2n+0], outside [-2n, 2n]: 0; numbers formed in lift in [-2n-1, 2n+1]; max pieces 29; ok
+  base  ~2^2000:  50904 end points, in [-2n+0, 2n+0], outside [-2n, 2n]: 0; numbers formed in lift in [-2n-1, 2n+1]; max pieces 29; ok
+Part 2: random instances through solve_fast (k = 1..6) and exactly_one_fast; all numbers formed anywhere
+  base        2: 600 instances, 2119211 recorded operations; end points in [-4, 4], outside [-2n, 2n]: 0; in lift [-5, 5]; elsewhere in the program [-2, 3]; ok
+  base        3: 600 instances, 2907192 recorded operations; end points in [-6, 6], outside [-2n, 2n]: 0; in lift [-7, 7]; elsewhere in the program [-4, 4]; ok
+  base        4: 600 instances, 3369569 recorded operations; end points in [-8, 8], outside [-2n, 2n]: 0; in lift [-9, 9]; elsewhere in the program [-5, 6]; ok
+  base        5: 600 instances, 3582679 recorded operations; end points in [-10, 10], outside [-2n, 2n]: 0; in lift [-11, 11]; elsewhere in the program [-6, 8]; ok
+  base        6: 600 instances, 4124036 recorded operations; end points in [-12, 12], outside [-2n, 2n]: 0; in lift [-13, 13]; elsewhere in the program [-7, 10]; ok
+  base        7: 600 instances, 4102281 recorded operations; end points in [-14, 14], outside [-2n, 2n]: 0; in lift [-15, 15]; elsewhere in the program [-8, 12]; ok
+  base        8: 600 instances, 3944007 recorded operations; end points in [-16, 16], outside [-2n, 2n]: 0; in lift [-17, 17]; elsewhere in the program [-9, 14]; ok
+  base        9: 600 instances, 4230701 recorded operations; end points in [-18, 18], outside [-2n, 2n]: 0; in lift [-19, 19]; elsewhere in the program [-10, 16]; ok
+  base       10: 600 instances, 3989958 recorded operations; end points in [-20, 20], outside [-2n, 2n]: 0; in lift [-21, 21]; elsewhere in the program [-11, 18]; ok
+  base  1000000: 600 instances, 4257051 recorded operations; end points in [-2n+0, 2n+0], outside [-2n, 2n]: 0; in lift [-2n-1, 2n+1]; elsewhere in the program [-1n-1, 2n-2]; ok
+  base    ~2^59: 600 instances, 4090327 recorded operations; end points in [-2n+0, 2n+0], outside [-2n, 2n]: 0; in lift [-2n-1, 2n+1]; elsewhere in the program [-1n-1, 2n-2]; ok
+  base  ~2^1024: 600 instances, 4340336 recorded operations; end points in [-2n+0, 2n+0], outside [-2n, 2n]: 0; in lift [-2n-1, 2n+1]; elsewhere in the program [-1n-1, 2n-2]; ok
+  base  ~2^2000: 600 instances, 4310196 recorded operations; end points in [-2n+0, 2n+0], outside [-2n, 2n]: 0; in lift [-2n-1, 2n+1]; elsewhere in the program [-1n-1, 2n-2]; ok
+VIOLATIONS: 0

@@ -1,0 +1,3 @@
+Theorem 7: 20000 boards with at most 2 features per tile, 7939 solvable, 12061 not; mismatches with the prediction: 0
+Theorem 8: 20000 boards with sharing number at most 1; minimum number of teleports -> number of boards: {0: 13605, 1: 5910, 2: 485}; mismatches with the formula: 0
+time: 3s

@@ -1,0 +1,6 @@
+cube           n= 8 m=12 maxdeg=3 tiles=24 closed_trail=True  search=True  OK        [SOLVABLE moves=40 visited=15640 time=0.0]
+Wagner         n= 8 m=12 maxdeg=3 tiles=24 closed_trail=True  search=True  OK        [SOLVABLE moves=40 visited=77632 time=0.2]
+Petersen       n=10 m=15 maxdeg=3 tiles=30 closed_trail=False search=None  UNDECIDED [UNDECIDED (time limit) start_tiles_done=0 visited=685768704 time=1200.6]
+bridged-10     n=10 m=15 maxdeg=3 tiles=30 closed_trail=False search=None  UNDECIDED [UNDECIDED (time limit) start_tiles_done=3 visited=514850816 time=1201.3]
+
+part: named   prune level: 3   graphs: 4   decided: 2   solvable: 2   mismatches: 0   undecided (time limit 1200s): 2   time: 2415.8s

@@ -1,0 +1,4 @@
+base 2, 1 column(s): my literal transcription (T1) vs the novelty check's transcription of the thesis algorithm: 128 instances, 0 differences
+base 2, 2 column(s): my literal transcription (T1) vs the novelty check's transcription of the thesis algorithm: 8192 instances, 0 differences
+base 3, 1 column(s): my literal transcription (T1) vs the novelty check's transcription of the thesis algorithm: 250 instances, 0 differences
+base 3, 2 column(s): my literal transcription (T1) vs the novelty check's transcription of the thesis algorithm: 31250 instances, 0 differences

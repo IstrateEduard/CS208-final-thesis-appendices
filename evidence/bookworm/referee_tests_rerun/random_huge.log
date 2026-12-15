@@ -1,0 +1,6 @@
+mode huge, level 1: {'n': 8000, 'yes': 6034, 'bad': 0, 'bad2': 0, 'fills': 6034, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 13, 'widest': 1}
+mode huge, level 2: {'n': 8000, 'yes': 2866, 'bad': 0, 'bad2': 0, 'fills': 2866, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 13, 'widest': 6}
+mode huge, level 3: {'n': 8000, 'yes': 1853, 'bad': 0, 'bad2': 0, 'fills': 1853, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 25, 'widest': 37}
+mode huge, level 4: {'n': 8000, 'yes': 1452, 'bad': 0, 'bad2': 0, 'fills': 1452, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 29, 'widest': 313}
+mode huge, level 5: {'n': 8000, 'yes': 1325, 'bad': 0, 'bad2': 0, 'fills': 1325, 'bad_fill': 0, 'bad_cross': 0, 'bad_unique': 0, 'lit': 0, 'bad_lit': 0, 'max_pieces': 29, 'widest': 944}
+mode huge: 40000 instances, time 27s

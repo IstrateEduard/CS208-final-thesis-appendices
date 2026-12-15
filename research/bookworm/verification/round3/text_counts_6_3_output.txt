@@ -1,0 +1,4 @@
+base 2, 2 columns, level 2, paper's model: 8192 instances; FUN as printed: 106 wrong yes, 0 wrong no; thesis literal: 18 wrong yes, 795 wrong no
+base 2, 2 columns, level 2, thesis's own model: 4032 legal instances; thesis literal: 27 wrong yes, 99 wrong no
+base 3, 2 columns, level 2, paper's model: 31250 instances; FUN as printed: 306 wrong yes, 0 wrong no; thesis literal: 54 wrong yes, 1248 wrong no
+base 3, 2 columns, level 2, thesis's own model: 18000 legal instances; thesis literal: 39 wrong yes, 516 wrong no

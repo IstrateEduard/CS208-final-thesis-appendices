@@ -1,0 +1,8 @@
+seed=20261119 N=4000  solvable(mine)=3443 solvable(theirs)=3443  yes/no disagreements=0  their walks rejected by my referee=0  my walks rejected=0  secs=1.9
+  tiles: [(3, 786), (4, 806), (5, 796), (6, 813), (7, 799)]
+  features: [(2, 556), (3, 595), (4, 548), (5, 606), (6, 559), (7, 547), (8, 589)]
+  sharing number: [(1, 322), (2, 1085), (3, 1075), (4, 767), (5, 448), (6, 223), (7, 72), (8, 8)]
+  instances with two equal tiles: 2029
+sparse batch: N=3000 solvable(mine)=2463 solvable(theirs)=2463 yes/no disagreements=0 their walks rejected by my referee=0 secs=0.8
+  sharing number: [(1, 244), (2, 903), (3, 951), (4, 549), (5, 247), (6, 85), (7, 19), (8, 2)]  with equal tiles: 1158
+I(G) batch (my builder, both solvers): 17 graphs, yes/no disagreements=0, their walks rejected by my referee=0 secs=11.6

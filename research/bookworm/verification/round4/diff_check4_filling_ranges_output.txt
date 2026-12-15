@@ -1,0 +1,2 @@
+is_valid accepts the non-digit 10 in base 10 ('10' + 1 = 11 in one column): True
+instances 184820; fillings 208116; fillings that do not assign exactly the level-k blanks, or with a value outside 0..n-1: 0

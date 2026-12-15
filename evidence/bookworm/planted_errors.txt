@@ -1,0 +1,34 @@
+     change to fast.py                                              | fast_unit.py        | smoke.py            | exhaustive_small.py
+M0   nothing (control)                                              | NOT noticed         | NOT noticed         | NOT noticed        
+W1   wrong sign in lift (hi - dlo)                                  | noticed (stops)     | noticed (stops)     | noticed (90 lines) 
+W2   wrong sign in capped_hits (lo - dhi)                           | noticed (stops)     | noticed (stops)     | noticed (stops)    
+W3   wrong sign in capped_hits (hi - dlo)                           | noticed (stops)     | noticed (stops)     | noticed (46181 lines)
+W4   wrong sign in lift (lo - dhi)                                  | noticed (stops)     | NOT noticed         | noticed (stops)    
+W5   sign of the sum cell                                           | noticed (stops)     | noticed (stops)     | noticed (113008 lines)
+O1   off by one in the four special values                          | noticed (stops)     | noticed (stops)     | noticed (stops)    
+O2   off by one in capped_hits (lower end)                          | noticed (stops)     | noticed (stops)     | noticed (stops)    
+O3   off by one in solve_fast (upper end of the reachable interval) | NOT noticed         | noticed (stops)     | noticed (95800 lines)
+O4   off by one in solve_fast (lower end of the reachable interval) | NOT noticed         | noticed (stops)     | noticed (92016 lines)
+D1   capped_hits: case x = lo - dhi dropped                         | noticed (stops)     | NOT noticed         | noticed (12118 lines)
+D2   capped_hits: case r = 1 dropped                                | noticed (stops)     | NOT noticed         | noticed (152 lines)
+D3   lift: cut point lo - dhi + 1 dropped                           | noticed (stops)     | NOT noticed         | noticed (826 lines)
+D4   capped_hits: case x = hi - dlo dropped                         | noticed (stops)     | noticed (stops)     | noticed (10007 lines)
+D5   capped_hits: case r >= 2 dropped                               | noticed (stops)     | noticed (stops)     | noticed (31413 lines)
+D6   lift: cut point hi - dlo + 1 dropped                           | noticed (stops)     | NOT noticed         | NOT noticed        
+D7   lift: cut point lo - dhi dropped                               | noticed (stops)     | NOT noticed         | noticed (441 lines)
+D8   lift: cut point hi - dlo dropped                               | noticed (stops)     | NOT noticed         | NOT noticed        
+D9   capped_hits: case x < lo - dhi dropped                         | noticed (stops)     | noticed (stops)     | noticed (stops)    
+D10  capped_hits: case x > hi - dlo dropped                         | noticed (stops)     | noticed (stops)     | noticed (stops)    
+D11  lift: 'no carry pair' is counted at level 1                    | noticed (stops)     | noticed (stops)     | noticed (stops)    
+A1   capped_hits: single hit one place too high                     | noticed (stops)     | noticed (stops)     | noticed (stops)    
+A2   capped_hits: r = 1 always counted as two hits                  | noticed (stops)     | noticed (stops)     | noticed (8584 lines)
+C3a  cap 3 instead of 2 in lift (changes no answer)                 | noticed (stops)     | NOT noticed         | NOT noticed        
+C3b  cap 3 instead of 2 in apply (changes no answer)                | NOT noticed         | NOT noticed         | NOT noticed        
+
+changes that make the program wrong: 22
+  noticed by fast_unit.py       : 20 of 22   missed: O3, O4
+  noticed by smoke.py           : 15 of 22   missed: W4, D1, D2, D3, D6, D7, D8
+  noticed by exhaustive_small.py: 20 of 22   missed: D6, D8
+  noticed by at least one script: 22 of 22   by all three: 13
+control (unchanged program) passes all three scripts: True
+unclear results: none

@@ -1,0 +1,17 @@
+one bit-level transition table for all bases, against the definition (brute force):
+  level 1: 2500 instances, bases 2..9 (1833 yes): 0 mismatches   [35s, table entries so far: 2206]
+  level 2: 2500 instances, bases 2..9 (1454 yes): 0 mismatches   [542s, table entries so far: 17178]
+Traceback (most recent call last):
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/research/bookworm/verification/round2/priorwork_bitserial.py", line 210, in <module>
+    main()
+    ~~~~^^
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/research/bookworm/verification/round2/priorwork_bitserial.py", line 177, in main
+    got = decide_bits(inst, k)
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/research/bookworm/verification/round2/priorwork_bitserial.py", line 152, in decide_bits
+    nxt.add(step(k - 1, st, letter, f))
+            ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/eduardistrate/Documents/coding in plain english/final project/research/bookworm/verification/round2/priorwork_bitserial.py", line 116, in step
+    f2 = tuple(sorted(dict(fixed, **o).items()))
+                      ~~~~^^^^^^^^^^^^
+TypeError: keywords must be strings
+python3 priorwork_bitserial.py  513.34s user 3.69s system 95% cpu 9:02.05 total

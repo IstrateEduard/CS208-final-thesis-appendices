@@ -1,0 +1,4 @@
+base 3, 1 column(s), level 4: 2401 instances (1281 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 0s
+base 3, 2 column(s), level 1: 16384 instances (4764 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; 2s
+base 3, 2 column(s), level 2: 78125 instances (34123 yes); a1-vs-a2 mismatches: 0; integer-vs-carry validity mismatches: 0; tower-vs-definition mismatches: 0; uniqueness-test mismatches: 0; printed Sec.6.2 algorithm on the 31250 instances with top cell a written 0/1: wrong yes 306, wrong no 0; 19s
+TOTAL instances 96910, total mismatches 0
